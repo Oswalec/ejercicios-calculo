@@ -5,6 +5,17 @@ seccion: "dominio"
 dificultad: "basico"
 metodo: "Radicando no negativo en raíces de índice par"
 orden: 2
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [-2, 6]
+  marcas: [3]
+  filas:
+    - etiqueta: "6 − 2x ≥ 0  ⇒  x ≤ 3"
+      resultado: true
+      tramos:
+          - { hasta: 3, cerrado: [false, true] }
+  descripcion: "Recta numérica: el dominio es la semirrecta (−∞, 3], con el 3 incluido (punto lleno)."
 ---
 
 ## Enunciado

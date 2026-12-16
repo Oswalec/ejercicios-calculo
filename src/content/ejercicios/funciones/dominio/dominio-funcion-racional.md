@@ -5,6 +5,26 @@ seccion: "dominio"
 dificultad: "basico"
 metodo: "Exclusión de los ceros del denominador"
 orden: 1
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [0, 5]
+  marcas: [2, 3]
+  filas:
+    - etiqueta: "x − 2 ≠ 0  ⇒  x ≠ 2"
+      tramos:
+          - {}
+      excluye: [2]
+    - etiqueta: "x − 3 ≠ 0  ⇒  x ≠ 3"
+      tramos:
+          - {}
+      excluye: [3]
+    - etiqueta: "Dom f:  x ≠ 2 y x ≠ 3"
+      resultado: true
+      tramos:
+          - {}
+      excluye: [2, 3]
+  descripcion: "Recta numérica: cada factor del denominador quita un punto; el dominio es toda la recta salvo los huecos en 2 y 3."
 ---
 
 ## Enunciado

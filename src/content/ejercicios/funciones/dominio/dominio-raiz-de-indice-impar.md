@@ -5,6 +5,23 @@ seccion: "dominio"
 dificultad: "basico"
 metodo: "Raíz impar definida en todo ℝ y denominador no nulo"
 orden: 4
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [-2, 7]
+  marcas: [0, 5]
+  filas:
+    - etiqueta: "∛(x − 5): sin restricción"
+      tramos:
+          - {}
+    - etiqueta: "x² + 1 ≠ 0: siempre"
+      tramos:
+          - {}
+    - etiqueta: "Dom f = (−∞, ∞)"
+      resultado: true
+      tramos:
+          - {}
+  descripcion: "Recta numérica: ni la raíz cúbica ni el denominador x² + 1 imponen restricciones; el dominio es toda la recta real."
 ---
 
 ## Enunciado

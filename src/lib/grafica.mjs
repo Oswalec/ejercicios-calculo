@@ -148,6 +148,8 @@ export function compilarExpresion(texto) {
   return resultado;
 }
 
+import { construirRecta } from "./recta.mjs";
+
 // ---------- SVG ----------
 
 const ANCHO = 480;
@@ -177,6 +179,17 @@ function formatear(n) {
 }
 
 export function construirGrafica(spec) {
+  if (spec.tipo === "recta") {
+    const id = `g${Math.abs(hash(JSON.stringify(spec)))}`;
+    return h("figure", { className: ["grafica"] }, [
+      construirRecta(spec, id),
+      h("figcaption", {}, [
+        h("p", { className: ["grafica-descripcion"], id: `${id}-desc` }, [
+          t(spec.descripcion),
+        ]),
+      ]),
+    ]);
+  }
   const [xmin, xmax] = spec.x;
   const [ymin, ymax] = spec.y;
   if (!(xmin < xmax) || !(ymin < ymax)) {

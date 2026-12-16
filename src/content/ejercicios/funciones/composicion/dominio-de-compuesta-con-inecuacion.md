@@ -5,6 +5,26 @@ seccion: "composicion"
 dificultad: "avanzado"
 metodo: "Condición g(x) ∈ Dom f e inecuación racional"
 orden: 7
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [1, 6]
+  marcas: [3, 4]
+  filas:
+    - etiqueta: "Dom g:  x ≠ 3"
+      tramos:
+          - {}
+      excluye: [3]
+    - etiqueta: "signo de (4 − x)/(x − 3)"
+      signos:
+          - { x: 2, texto: "−" }
+          - { x: 3.5, texto: "+" }
+          - { x: 5, texto: "−" }
+    - etiqueta: "Dom (f ∘ g) = (3, 4]"
+      resultado: true
+      tramos:
+          - { desde: 3, hasta: 4, cerrado: [false, true] }
+  descripcion: "Recta numérica: el cociente (4 − x)/(x − 3) es positivo solo entre 3 y 4; el 4 se incluye (cociente 0) y el 3 se excluye (anula el denominador)."
 ---
 
 ## Enunciado

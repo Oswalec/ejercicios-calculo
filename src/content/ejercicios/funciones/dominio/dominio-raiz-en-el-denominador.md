@@ -5,6 +5,22 @@ seccion: "dominio"
 dificultad: "intermedio"
 metodo: "Radicando estrictamente positivo"
 orden: 5
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [-5, 5]
+  marcas: [-3, 3]
+  filas:
+    - etiqueta: "signo de 9 − x²"
+      signos:
+          - { x: -4, texto: "−" }
+          - { x: 0, texto: "+" }
+          - { x: 4, texto: "−" }
+    - etiqueta: "9 − x² > 0"
+      resultado: true
+      tramos:
+          - { desde: -3, hasta: 3 }
+  descripcion: "Recta numérica: 9 − x² es positivo solo entre −3 y 3; como la raíz está en el denominador se excluyen los extremos, y el dominio es (−3, 3)."
 ---
 
 ## Enunciado

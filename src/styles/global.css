@@ -255,6 +255,31 @@ th {
   font-style: italic;
 }
 
+.grafica .guia {
+  stroke: var(--fg-muted);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.grafica .tramo {
+  stroke-width: 4;
+}
+
+.grafica .fila-resultado {
+  fill: var(--primary);
+  fill-opacity: 0.1;
+}
+
+.grafica .nombre-fila {
+  fill: var(--fg);
+  font: 400 13px var(--font-sans);
+}
+
+.grafica .signo {
+  fill: var(--fg-muted);
+  font: 700 14px var(--font-sans);
+}
+
 .grafica .punto {
   fill: var(--fg);
 }

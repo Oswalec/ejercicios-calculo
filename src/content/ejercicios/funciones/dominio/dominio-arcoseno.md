@@ -5,6 +5,23 @@ seccion: "dominio"
 dificultad: "intermedio"
 metodo: "Argumento del arcoseno en [−1, 1]"
 orden: 9
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [-4, 6]
+  marcas: [-2, 4]
+  filas:
+    - etiqueta: "(x − 1)/3 ≥ −1  ⇒  x ≥ −2"
+      tramos:
+          - { desde: -2, cerrado: [true, false] }
+    - etiqueta: "(x − 1)/3 ≤ 1  ⇒  x ≤ 4"
+      tramos:
+          - { hasta: 4, cerrado: [false, true] }
+    - etiqueta: "Dom f = [−2, 4]"
+      resultado: true
+      tramos:
+          - { desde: -2, hasta: 4, cerrado: [true, true] }
+  descripcion: "Recta numérica: la primera condición da x ≥ −2 y la segunda x ≤ 4; la intersección, resaltada abajo, es el intervalo cerrado [−2, 4]."
 ---
 
 ## Enunciado

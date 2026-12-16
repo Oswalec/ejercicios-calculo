@@ -5,6 +5,24 @@ seccion: "dominio"
 dificultad: "intermedio"
 metodo: "Condición x ∈ Dom g y g(x) ∈ Dom f"
 orden: 7
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [-1, 6]
+  marcas: [2]
+  filas:
+    - etiqueta: "Dom g:  x ≠ 2"
+      tramos:
+          - {}
+      excluye: [2]
+    - etiqueta: "g(x) ≥ 0  ⇒  x > 2"
+      tramos:
+          - { desde: 2 }
+    - etiqueta: "Dom (f ∘ g) = (2, ∞)"
+      resultado: true
+      tramos:
+          - { desde: 2 }
+  descripcion: "Recta numérica: el dominio de g excluye x = 2 y la condición g(x) ≥ 0 exige x > 2; la intersección es (2, ∞), con 2 excluido (hueco)."
 ---
 
 ## Enunciado

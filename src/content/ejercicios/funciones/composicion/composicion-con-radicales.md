@@ -5,6 +5,21 @@ seccion: "composicion"
 dificultad: "intermedio"
 metodo: "Composición y dominio de la compuesta"
 orden: 4
+grafica:
+  tipo: "recta"
+  ubicacion: "solucion"
+  x: [-4, 5]
+  marcas: [-2, 0, 2]
+  filas:
+    - etiqueta: "Dom (f ∘ g):  4 − x² ≥ 0"
+      resultado: true
+      tramos:
+          - { desde: -2, hasta: 2, cerrado: [true, true] }
+    - etiqueta: "Dom (g ∘ f):  x ≥ 0"
+      resultado: true
+      tramos:
+          - { desde: 0, cerrado: [true, false] }
+  descripcion: "Recta numérica con los dos dominios: el de f ∘ g es [−2, 2] y el de g ∘ f es [0, ∞), heredado del dominio de f = √x."
 ---
 
 ## Enunciado

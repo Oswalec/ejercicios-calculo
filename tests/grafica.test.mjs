@@ -101,3 +101,28 @@ test("las etiquetas largas del eje y ensanchan el lienzo en lugar de cortarse", 
   const viewBox = figura.children[0].properties.viewBox;
   assert.match(viewBox, /^-\d+ 0 /, `viewBox sin margen extra: ${viewBox}`);
 });
+
+test("la recta numérica dibuja una fila por condición y resalta el dominio", () => {
+  const figura = construirGrafica({
+    tipo: "recta",
+    x: [-5, 7],
+    marcas: [-3, 5],
+    descripcion: "Intersección de x ≥ −3 y x < 5",
+    filas: [
+      { etiqueta: "x ≥ −3", tramos: [{ desde: -3, cerrado: [true, false] }] },
+      { etiqueta: "x < 5", tramos: [{ hasta: 5 }] },
+      {
+        etiqueta: "Dom f",
+        resultado: true,
+        tramos: [{ desde: -3, hasta: 5, cerrado: [true, false] }],
+        excluye: [0],
+      },
+    ],
+  });
+  const json = JSON.stringify(figura);
+  assert.equal((json.match(/"fila-resultado"/g) ?? []).length, 1);
+  assert.equal((json.match(/"guia"/g) ?? []).length, 2, "una guía por marca");
+  // Huecos: extremo abierto en 5 (fila 2), 5 y 0 (fila resultado).
+  assert.equal((json.match(/"punto--abierto"/g) ?? []).length, 3);
+  assert.ok(json.includes("Dom f"));
+});
