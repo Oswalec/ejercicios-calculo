@@ -5,6 +5,18 @@ seccion: "limites-infinitos"
 dificultad: "basico"
 metodo: "Análisis del signo"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 8]
+  y: [-15, 3]
+  curvas:
+    - expr: "(x - 5)/(x - 3)^2"
+      etiqueta: 'f(x) = \dfrac{x - 5}{(x - 3)^2}'
+  segmentos:
+    - de: [3, -15]
+      a: [3, 3]
+      estilo: "referencia"
+  descripcion: "Cerca de x = 3 el numerador es negativo y el denominador positivo y pequeño: la función cae a −∞ por ambos lados."
 ---
 
 ## Enunciado

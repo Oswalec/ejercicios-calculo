@@ -5,6 +5,31 @@ seccion: "inyectividad-sobreyectividad"
 dificultad: "intermedio"
 metodo: "Contraejemplo y análisis del rango"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 4]
+  y: [-1.5, 1.5]
+  curvas:
+    - expr: "sen(x)"
+      etiqueta: '\operatorname{sen} x \text{ en } [0, \pi]'
+      estilo: "principal"
+      desde: 0
+      hasta: 3.141593
+    - expr: "sen(x)"
+      etiqueta: '\operatorname{sen} x \text{ en } [-\tfrac{\pi}{2}, \tfrac{\pi}{2}]'
+      estilo: "secundaria"
+      desde: -1.570796
+      hasta: 1.570796
+    - expr: "0.5"
+      estilo: "referencia"
+  puntos:
+    - x: 0.5236
+      y: 0.5
+      etiqueta: 'π/6'
+    - x: 2.618
+      y: 0.5
+      etiqueta: '5π/6'
+  descripcion: "En [0, π] (verde) el seno toma cada valor entre 0 y 1, pero dos veces: por ejemplo, 1/2 en π/6 y 5π/6. En [−π/2, π/2] (ámbar) recorre [−1, 1] una sola vez."
 ---
 
 ## Enunciado

@@ -5,6 +5,21 @@ seccion: "tipos-de-funciones"
 dificultad: "basico"
 metodo: "Pendiente y ecuación punto-pendiente"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 6]
+  y: [-2, 12]
+  curvas:
+    - expr: "2x + 1"
+      etiqueta: 'f(x) = 2x + 1'
+  puntos:
+    - x: 1
+      y: 3
+      etiqueta: '(1, 3)'
+    - x: 4
+      y: 9
+      etiqueta: '(4, 9)'
+  descripcion: "La recta f(x) = 2x + 1 pasa por (1, 3) y (4, 9)."
 ---
 
 ## Enunciado

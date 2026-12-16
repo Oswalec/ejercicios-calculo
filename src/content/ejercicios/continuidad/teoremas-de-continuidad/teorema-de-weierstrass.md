@@ -5,6 +5,28 @@ seccion: "teoremas-de-continuidad"
 dificultad: "intermedio"
 metodo: "Teorema de Weierstrass y acotación algebraica"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 3]
+  y: [-0.2, 0.7]
+  curvas:
+    - expr: "x/(x^2 + 1)"
+      estilo: "referencia"
+    - expr: "x/(x^2 + 1)"
+      etiqueta: 'f(x) = \dfrac{x}{x^2 + 1}'
+      estilo: "principal"
+      desde: 0
+      hasta: 2
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: 'mín (0, 0)'
+    - x: 1
+      y: 0.5
+      etiqueta: 'máx (1, 1/2)'
+    - x: 2
+      y: 0.4
+  descripcion: "En [0, 2] (tramo resaltado), x/(x² + 1) es continua y alcanza su máximo 1/2 en x = 1 y su mínimo 0 en x = 0."
 ---
 
 ## Enunciado

@@ -5,6 +5,30 @@ seccion: "teoremas-aplicaciones"
 dificultad: "intermedio"
 metodo: "Teorema del encaje en la forma |f(x)| ≤ g(x)"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 1]
+  y: [-1.5, 1.5]
+  curvas:
+    - expr: "sqrt(x^3 + x^2) sen(pi/x)"
+      muestras: 3000
+      etiqueta: 'y = \sqrt{x^3 + x^2}\,\operatorname{sen}\left(\tfrac{\pi}{x}\right)'
+      desde: -1
+      hasta: -0.03
+    - expr: "sqrt(x^3 + x^2) sen(pi/x)"
+      muestras: 3000
+      estilo: "principal"
+      desde: 0.03
+      hasta: 1
+    - expr: "sqrt(x^3 + x^2)"
+      estilo: "referencia"
+      desde: -1
+      hasta: 1
+    - expr: "-sqrt(x^3 + x^2)"
+      estilo: "referencia"
+      desde: -1
+      hasta: 1
+  descripcion: "La función oscila entre −√(x³ + x²) y √(x³ + x²) (punteadas), que se anulan en x = 0: el límite es 0."
 ---
 
 ## Enunciado

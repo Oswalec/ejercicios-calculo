@@ -5,6 +5,41 @@ seccion: "tasas-relacionadas-aproximacion"
 dificultad: "intermedio"
 metodo: "Tasas relacionadas con triángulos semejantes"
 orden: 3
+grafica:
+  x: [-1.5, 11]
+  y: [-0.8, 7]
+  ejes: false
+  segmentos:
+    - de: [-0.5, 0]
+      a: [11, 0]
+      estilo: "referencia"
+    - de: [0, 0]
+      a: [0, 6]
+    - de: [7, 0]
+      a: [7, 1.8]
+    - de: [0, 6]
+      a: [10, 0]
+      estilo: "referencia"
+    - de: [7, 0]
+      a: [10, 0]
+      estilo: "secundaria"
+  textos:
+    - x: -0.7
+      y: 3
+      texto: "6 m"
+    - x: 7.8
+      y: 0.9
+      texto: "1.8 m"
+    - x: 3.5
+      y: -0.45
+      texto: "x"
+    - x: 8.5
+      y: -0.45
+      texto: "s"
+  puntos:
+    - x: 0
+      y: 6
+  descripcion: "Poste de 6 m y persona de 1.8 m a x m del poste; el rayo de luz que pasa por su cabeza marca el extremo de la sombra, de longitud s. Los triángulos semejantes dan 6/(x + s) = 1.8/s."
 ---
 
 ## Enunciado

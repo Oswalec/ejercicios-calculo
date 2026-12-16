@@ -5,6 +5,28 @@ seccion: "fundamentos"
 dificultad: "intermedio"
 metodo: "Definición ε-δ"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [1, 3]
+  y: [3, 7]
+  curvas:
+    - expr: "3x - 1"
+      etiqueta: 'y = 3x - 1'
+  regiones:
+    - arriba: "5.6"
+      abajo: "4.4"
+      desde: 1
+      hasta: 3
+      estilo: "secundaria"
+    - arriba: "7"
+      abajo: "3"
+      desde: 1.8
+      hasta: 2.2
+  puntos:
+    - x: 2
+      y: 5
+      etiqueta: '(2, 5)'
+  descripcion: "Con ε = 0.6 (banda horizontal alrededor de y = 5) basta δ = ε/3 = 0.2 (banda vertical alrededor de x = 2): dentro de la banda vertical, la recta y = 3x − 1 queda dentro de la horizontal."
 ---
 
 ## Enunciado

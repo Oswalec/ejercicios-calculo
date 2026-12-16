@@ -5,6 +5,50 @@ seccion: "optimizacion"
 dificultad: "avanzado"
 metodo: "Optimización con restricciones geométricas"
 orden: 10
+grafica:
+  x: [-0.5, 4.5]
+  y: [-1.2, 1.9]
+  ejes: false
+  segmentos:
+    - de: [-0.5, 1]
+      a: [4.5, 1]
+      estilo: "referencia"
+    - de: [-0.5, 0]
+      a: [4.5, 0]
+      estilo: "referencia"
+    - de: [0, 1]
+      a: [1.5, 0]
+    - de: [1.5, 0]
+      a: [4, 0]
+      estilo: "secundaria"
+    - de: [0, 1]
+      a: [0, 0]
+      estilo: "referencia"
+  textos:
+    - x: 0
+      y: 1.35
+      texto: "planta"
+    - x: 4
+      y: -0.4
+      texto: "pueblo"
+    - x: -0.25
+      y: 0.5
+      texto: "1"
+    - x: 0.75
+      y: -0.4
+      texto: "x"
+    - x: 2.75
+      y: -0.4
+      texto: "4 − x"
+    - x: 2.8
+      y: 0.5
+      texto: "río"
+  puntos:
+    - x: 0
+      y: 1
+    - x: 4
+      y: 0
+  descripcion: "La planta está en una orilla y el pueblo en la opuesta, 4 km río abajo. La tubería cruza el río en diagonal (1 km de ancho) hasta un punto x km río abajo y sigue por tierra los 4 − x km restantes."
 ---
 
 ## Enunciado

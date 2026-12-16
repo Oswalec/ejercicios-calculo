@@ -5,6 +5,18 @@ seccion: "crecimiento"
 dificultad: "intermedio"
 metodo: "Prueba de la primera derivada"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 5]
+  y: [-1.5, 0.6]
+  curvas:
+    - expr: "x e^(-x)"
+      etiqueta: 'f(x) = xe^{-x}'
+  puntos:
+    - x: 1
+      y: 0.3679
+      etiqueta: 'máx (1, 1/e)'
+  descripcion: "f(x) = x e^(−x) crece hasta x = 1 y luego decrece hacia 0: su único extremo local es el máximo (1, 1/e)."
 ---
 
 ## Enunciado

@@ -5,6 +5,24 @@ seccion: "aplicaciones-geometricas"
 dificultad: "avanzado"
 metodo: "Ángulo entre las rectas tangentes"
 orden: 7
+grafica:
+  x: [-0.5, 2]
+  y: [-0.5, 2.5]
+  curvas:
+    - expr: "x^2"
+      etiqueta: 'y = x^2'
+    - expr: "sqrt(x)"
+      etiqueta: 'y = \sqrt{x}'
+      desde: 0
+    - expr: "2x - 1"
+      estilo: "referencia"
+    - expr: "0.5x + 0.5"
+      estilo: "referencia"
+  puntos:
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+  descripcion: "Las curvas y = x² e y = √x se cortan en (1, 1); el ángulo entre ellas es el que forman sus rectas tangentes en ese punto (punteadas)."
 ---
 
 ## Enunciado

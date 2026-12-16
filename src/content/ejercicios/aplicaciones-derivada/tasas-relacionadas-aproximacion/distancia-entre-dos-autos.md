@@ -5,6 +5,38 @@ seccion: "tasas-relacionadas-aproximacion"
 dificultad: "intermedio"
 metodo: "Tasas relacionadas con el teorema de Pitágoras"
 orden: 10
+grafica:
+  x: [-20, 200]
+  y: [-12, 125]
+  ejes: false
+  segmentos:
+    - de: [0, 0]
+      a: [160, 0]
+    - de: [0, 0]
+      a: [0, 120]
+    - de: [0, 120]
+      a: [160, 0]
+      estilo: "secundaria"
+    - de: [0, 8]
+      a: [8, 8]
+      estilo: "referencia"
+    - de: [8, 8]
+      a: [8, 0]
+      estilo: "referencia"
+  textos:
+    - x: 80
+      y: -7
+      texto: "x (este)"
+    - x: -10
+      y: 60
+      texto: "y"
+    - x: 90
+      y: 68
+      texto: "D"
+  puntos:
+    - x: 0
+      y: 0
+  descripcion: "Los autos parten del mismo punto: uno recorre y km hacia el norte y otro x km hacia el este; la distancia D entre ellos es la hipotenusa, D² = x² + y²."
 ---
 
 ## Enunciado

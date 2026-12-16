@@ -5,6 +5,27 @@ seccion: "conceptos-de-continuidad"
 dificultad: "intermedio"
 metodo: "Límites laterales y continuidad lateral"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [-3, 3]
+  y: [-2, 2]
+  curvas:
+    - expr: "-1"
+      etiqueta: 'f(x)'
+      desde: -3
+      hasta: 0
+    - expr: "1"
+      estilo: "principal"
+      desde: 0
+      hasta: 3
+  puntos:
+    - x: 0
+      y: -1
+      abierto: true
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+  descripcion: "f vale −1 a la izquierda de 0 y 1 desde 0 en adelante (f(0) = 1, punto lleno): coincide con el límite por la derecha, no con el de la izquierda."
 ---
 
 ## Enunciado

@@ -5,6 +5,21 @@ seccion: "crecimiento"
 dificultad: "intermedio"
 metodo: "Prueba de la primera derivada"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [-1.5, 4.5]
+  y: [-30, 10]
+  curvas:
+    - expr: "x^4 - 4x^3"
+      etiqueta: 'f(x) = x^4 - 4x^3'
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+    - x: 3
+      y: -27
+      etiqueta: 'mín (3, −27)'
+  descripcion: "f(x) = x⁴ − 4x³ tiene un mínimo local en (3, −27); en x = 0 la derivada se anula pero no cambia de signo, así que no hay extremo."
 ---
 
 ## Enunciado

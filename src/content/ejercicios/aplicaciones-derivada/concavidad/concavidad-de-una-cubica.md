@@ -5,6 +5,18 @@ seccion: "concavidad"
 dificultad: "basico"
 metodo: "Signo de la segunda derivada"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-1.5, 3.5]
+  y: [-2, 6]
+  curvas:
+    - expr: "x^3 - 3x^2 + 4"
+      etiqueta: 'f(x) = x^3 - 3x^2 + 4'
+  puntos:
+    - x: 1
+      y: 2
+      etiqueta: 'inflexión (1, 2)'
+  descripcion: "f(x) = x³ − 3x² + 4 es cóncava hacia abajo a la izquierda de x = 1 y hacia arriba a la derecha; (1, 2) es el punto de inflexión."
 ---
 
 ## Enunciado

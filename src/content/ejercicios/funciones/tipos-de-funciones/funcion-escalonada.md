@@ -5,6 +5,77 @@ seccion: "tipos-de-funciones"
 dificultad: "basico"
 metodo: "Definición del máximo entero"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [-3.5, 4]
+  y: [-4, 4]
+  curvas:
+    - expr: "-3"
+      etiqueta: 'f(x) = \lfloor x \rfloor'
+      estilo: "principal"
+      desde: -3
+      hasta: -2
+    - expr: "-2"
+      estilo: "principal"
+      desde: -2
+      hasta: -1
+    - expr: "-1"
+      estilo: "principal"
+      desde: -1
+      hasta: 0
+    - expr: "0"
+      estilo: "principal"
+      desde: 0
+      hasta: 1
+    - expr: "1"
+      estilo: "principal"
+      desde: 1
+      hasta: 2
+    - expr: "2"
+      estilo: "principal"
+      desde: 2
+      hasta: 3
+    - expr: "3"
+      estilo: "principal"
+      desde: 3
+      hasta: 4
+  puntos:
+    - x: -3
+      y: -3
+    - x: -2
+      y: -3
+      abierto: true
+    - x: -2
+      y: -2
+    - x: -1
+      y: -2
+      abierto: true
+    - x: -1
+      y: -1
+    - x: 0
+      y: -1
+      abierto: true
+    - x: 0
+      y: 0
+    - x: 1
+      y: 0
+      abierto: true
+    - x: 1
+      y: 1
+    - x: 2
+      y: 1
+      abierto: true
+    - x: 2
+      y: 2
+    - x: 3
+      y: 2
+      abierto: true
+    - x: 3
+      y: 3
+    - x: 4
+      y: 3
+      abierto: true
+  descripcion: "⌊x⌋ es una escalera: en [0, 1) vale 0, en [1, 2) vale 1 y en [2, 3) vale 2; cada escalón incluye su extremo izquierdo y no el derecho."
 ---
 
 ## Enunciado

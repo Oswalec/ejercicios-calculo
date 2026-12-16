@@ -5,6 +5,45 @@ seccion: "integrales-definidas"
 dificultad: "avanzado"
 metodo: "Sumas de Riemann por la derecha y fórmula de Σk²"
 orden: 3
+grafica:
+  x: [-0.25, 2.5]
+  y: [-0.5, 4.5]
+  curvas:
+    - expr: "x^2"
+      etiqueta: 'y = x^2'
+      desde: 0
+      hasta: 2.2
+  regiones:
+    - arriba: "0.25"
+      desde: 0
+      hasta: 0.5
+      estilo: "secundaria"
+    - arriba: "1"
+      desde: 0.5
+      hasta: 1
+      estilo: "secundaria"
+    - arriba: "2.25"
+      desde: 1
+      hasta: 1.5
+      estilo: "secundaria"
+    - arriba: "4"
+      desde: 1.5
+      hasta: 2
+      estilo: "secundaria"
+  segmentos:
+    - de: [0.5, 0]
+      a: [0.5, 1]
+      estilo: "referencia"
+    - de: [1, 0]
+      a: [1, 2.25]
+      estilo: "referencia"
+    - de: [1.5, 0]
+      a: [1.5, 4]
+      estilo: "referencia"
+    - de: [2, 0]
+      a: [2, 4]
+      estilo: "referencia"
+  descripcion: "Ejemplo con n = 4: la suma de Riemann por la derecha usa rectángulos cuya altura es el valor de x² en el extremo derecho de cada subintervalo. Al crecer n, la suma tiende al área bajo la parábola."
 ---
 
 ## Enunciado

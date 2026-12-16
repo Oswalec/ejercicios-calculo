@@ -5,6 +5,24 @@ seccion: "otras-propiedades"
 dificultad: "basico"
 metodo: "Período de cos(bx) = 2π/|b|"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 13]
+  y: [-1.5, 1.5]
+  curvas:
+    - expr: "cos(pi x/3)"
+      etiqueta: 'f(x) = \cos\left(\tfrac{\pi x}{3}\right)'
+  puntos:
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+    - x: 6
+      y: 1
+      etiqueta: '(6, 1)'
+    - x: 12
+      y: 1
+      etiqueta: '(12, 1)'
+  descripcion: "cos(πx/3) completa una oscilación entre x = 0 y x = 6 y luego se repite: el período es 6."
 ---
 
 ## Enunciado

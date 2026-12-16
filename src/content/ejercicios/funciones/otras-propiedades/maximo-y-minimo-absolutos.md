@@ -5,6 +5,29 @@ seccion: "otras-propiedades"
 dificultad: "intermedio"
 metodo: "Completación de cuadrados y acotación de |x − h|"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 6]
+  y: [-4, 8]
+  curvas:
+    - expr: "x^2 - 4x + 1"
+      estilo: "referencia"
+    - expr: "x^2 - 4x + 1"
+      etiqueta: 'f(x) = x^2 - 4x + 1'
+      estilo: "principal"
+      desde: 0
+      hasta: 5
+  puntos:
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+    - x: 2
+      y: -3
+      etiqueta: '(2, −3)'
+    - x: 5
+      y: 6
+      etiqueta: '(5, 6)'
+  descripcion: "En [0, 5], la parábola y = x² − 4x + 1 baja hasta su vértice (2, −3), su mínimo, y sube hasta (5, 6), su máximo."
 ---
 
 ## Enunciado

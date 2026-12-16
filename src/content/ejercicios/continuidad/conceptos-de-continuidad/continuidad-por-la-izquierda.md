@@ -5,6 +5,19 @@ seccion: "conceptos-de-continuidad"
 dificultad: "intermedio"
 metodo: "Definición de continuidad lateral"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 6]
+  y: [-1, 3]
+  curvas:
+    - expr: "sqrt(4 - x)"
+      etiqueta: 'f(x) = \sqrt{4 - x}'
+      hasta: 4
+  puntos:
+    - x: 4
+      y: 0
+      etiqueta: '(4, 0)'
+  descripcion: "f(x) = √(4 − x) solo existe para x ≤ 4; la gráfica llega a (4, 0) desde la izquierda, sin puntos a la derecha."
 ---
 
 ## Enunciado

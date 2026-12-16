@@ -5,6 +5,25 @@ seccion: "continuidad-uniforme-aplicaciones"
 dificultad: "avanzado"
 metodo: "Negación de la definición con sucesiones"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-0.1, 1.2]
+  y: [-1, 12]
+  curvas:
+    - expr: "1/x"
+      etiqueta: 'f(x) = \dfrac{1}{x}'
+      desde: 0.08
+      hasta: 1
+  puntos:
+    - x: 0.1
+      y: 10
+    - x: 0.125
+      y: 8
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+      abierto: true
+  descripcion: "En (0, 1), 1/x se vuelve cada vez más empinada cerca de 0: puntos muy próximos en x tienen imágenes muy separadas, y ningún δ sirve para todo el intervalo."
 ---
 
 ## Enunciado

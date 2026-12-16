@@ -5,6 +5,24 @@ seccion: "demostraciones-por-definicion"
 dificultad: "avanzado"
 metodo: "Definición de derivada y teorema del encaje"
 orden: 10
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 0.5]
+  y: [-0.3, 0.3]
+  curvas:
+    - expr: "x^2 sen(1/x)"
+      muestras: 3000
+      etiqueta: 'f(x) = x^2\operatorname{sen}\left(\tfrac{1}{x}\right)'
+    - expr: "x^2"
+      etiqueta: 'y = \pm x^2'
+      estilo: "referencia"
+    - expr: "-x^2"
+      estilo: "referencia"
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+  descripcion: "x² sen(1/x) oscila entre −x² y x² (punteadas); cerca de 0 queda aplastada contra el eje x, y la pendiente en el origen es 0."
 ---
 
 ## Enunciado

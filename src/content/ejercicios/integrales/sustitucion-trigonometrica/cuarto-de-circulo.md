@@ -5,6 +5,27 @@ seccion: "sustitucion-trigonometrica"
 dificultad: "basico"
 metodo: "Sustitución x = sen θ con cambio de límites"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [-0.4, 1.8]
+  y: [-0.15, 1.22]
+  curvas:
+    - expr: "sqrt(1 - x^2)"
+      etiqueta: 'y = \sqrt{1 - x^2}'
+      desde: 0
+      hasta: 1
+  regiones:
+    - arriba: "sqrt(1 - x^2)"
+      desde: 0
+      hasta: 1
+  puntos:
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+    - x: 1
+      y: 0
+      etiqueta: '(1, 0)'
+  descripcion: "La curva y = √(1 − x²) es la mitad superior de la circunferencia de radio 1; entre x = 0 y x = 1 la región sombreada es un cuarto de círculo, de área π/4."
 ---
 
 ## Enunciado

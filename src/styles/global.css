@@ -239,6 +239,22 @@ th {
   stroke-dasharray: 6 5;
 }
 
+.grafica .region {
+  fill: var(--primary);
+  fill-opacity: 0.18;
+  stroke: none;
+}
+
+.grafica .region--secundaria {
+  fill: var(--grafica-2);
+}
+
+.grafica .rotulo {
+  fill: var(--fg);
+  font: 400 13px var(--font-sans);
+  font-style: italic;
+}
+
 .grafica .punto {
   fill: var(--fg);
 }

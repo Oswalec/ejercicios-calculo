@@ -71,3 +71,33 @@ test("cada ejercicio con gráfica la muestra accesible en su página", () => {
     assert.match(html, /class="curva /, `${slug}: sin curvas`);
   }
 });
+
+test("construirGrafica sombrea regiones y dibuja esquemas sin ejes", () => {
+  const figura = construirGrafica({
+    x: [-1, 7],
+    y: [-1, 5],
+    ejes: false,
+    descripcion: "Escalera apoyada en una pared",
+    regiones: [{ arriba: "x^2", desde: 0, hasta: 1 }],
+    segmentos: [{ de: [3, 0], a: [0, 4] }],
+    textos: [{ x: 1.5, y: 2.3, texto: "5 m" }],
+  });
+  const json = JSON.stringify(figura);
+  assert.ok(json.includes('"region"'), "falta la región sombreada");
+  assert.ok(json.includes('"rotulo"'), "falta el rótulo");
+  assert.ok(json.includes("5 m"));
+  assert.ok(!json.includes('"eje"'), "un esquema sin ejes no dibuja ejes");
+  const caminos = json.match(/"tagName":"path"/g) ?? [];
+  assert.equal(caminos.length, 2, "una región y un segmento");
+});
+
+test("las etiquetas largas del eje y ensanchan el lienzo en lugar de cortarse", () => {
+  const figura = construirGrafica({
+    x: [0, 170],
+    y: [-600, 3000],
+    descripcion: "Utilidad",
+    curvas: [{ expr: "-0.5x^2 + 80x - 500" }],
+  });
+  const viewBox = figura.children[0].properties.viewBox;
+  assert.match(viewBox, /^-\d+ 0 /, `viewBox sin margen extra: ${viewBox}`);
+});

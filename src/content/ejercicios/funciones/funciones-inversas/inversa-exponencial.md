@@ -5,6 +5,19 @@ seccion: "funciones-inversas"
 dificultad: "intermedio"
 metodo: "Despeje con logaritmos"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-2.5, 4]
+  y: [-1.6, 2.45]
+  curvas:
+    - expr: "e^(2x) - 1"
+      etiqueta: 'f(x) = e^{2x} - 1'
+    - expr: "0.5ln(x + 1)"
+      etiqueta: 'f^{-1}(x) = \tfrac{1}{2}\ln(x + 1)'
+    - expr: "x"
+      etiqueta: 'y = x'
+      estilo: "referencia"
+  descripcion: "f(x) = e^(2x) − 1 y su inversa (1/2) ln(x + 1) son simétricas respecto de la recta y = x (punteada)."
 ---
 
 ## Enunciado

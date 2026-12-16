@@ -5,6 +5,23 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "basico"
 metodo: "Definición como límite de integrales definidas"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [0, 8]
+  y: [-0.3, 1.5]
+  curvas:
+    - expr: "1/x^2"
+      etiqueta: 'y = \dfrac{1}{x^2}'
+      desde: 0.5
+  regiones:
+    - arriba: "1/x^2"
+      desde: 1
+      hasta: 8
+  puntos:
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+  descripcion: "Bajo y = 1/x², desde x = 1 hacia la derecha, la región sombreada se extiende sin fin, pero su área es finita: vale 1."
 ---
 
 ## Enunciado

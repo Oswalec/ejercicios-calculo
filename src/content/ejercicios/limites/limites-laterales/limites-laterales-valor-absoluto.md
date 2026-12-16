@@ -5,6 +5,27 @@ seccion: "limites-laterales"
 dificultad: "intermedio"
 metodo: "Cálculo de límites laterales"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [-3, 3]
+  y: [-2, 2]
+  curvas:
+    - expr: "-1"
+      etiqueta: 'y = \dfrac{|x|}{x}'
+      desde: -3
+      hasta: 0
+    - expr: "1"
+      estilo: "principal"
+      desde: 0
+      hasta: 3
+  puntos:
+    - x: 0
+      y: -1
+      abierto: true
+    - x: 0
+      y: 1
+      abierto: true
+  descripcion: "|x|/x vale −1 para x < 0 y 1 para x > 0; en x = 0 no está definida y los límites laterales son distintos."
 ---
 
 ## Enunciado

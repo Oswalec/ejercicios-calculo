@@ -5,6 +5,22 @@ seccion: "teoremas-aplicaciones"
 dificultad: "basico"
 metodo: "Teorema del encaje"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [0, 30]
+  y: [-0.5, 3]
+  curvas:
+    - expr: "(2 + sen(x))/x"
+      etiqueta: 'y = \dfrac{2 + \operatorname{sen} x}{x}'
+      desde: 0.6
+    - expr: "1/x"
+      etiqueta: 'y = \dfrac{1}{x},\ \dfrac{3}{x}'
+      estilo: "referencia"
+      desde: 0.3
+    - expr: "3/x"
+      estilo: "referencia"
+      desde: 1
+  descripcion: "(2 + sen x)/x queda entre 1/x y 3/x (punteadas); ambas cotas tienden a 0, y la función también."
 ---
 
 ## Enunciado

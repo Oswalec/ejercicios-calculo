@@ -5,6 +5,17 @@ seccion: "otras-propiedades"
 dificultad: "intermedio"
 metodo: "Definición del valor absoluto y criterio de imparidad"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 2]
+  y: [-2, 2]
+  curvas:
+    - expr: "x abs(x)"
+      etiqueta: 'f(x) = x|x|'
+  puntos:
+    - x: 0
+      y: 0
+  descripcion: "f(x) = x|x| es −x² para x < 0 y x² para x ≥ 0: la gráfica es simétrica respecto del origen."
 ---
 
 ## Enunciado

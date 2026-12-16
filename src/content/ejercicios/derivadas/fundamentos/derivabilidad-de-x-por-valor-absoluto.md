@@ -5,6 +5,18 @@ seccion: "fundamentos"
 dificultad: "intermedio"
 metodo: "Definición de derivada por límite"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 2]
+  y: [-2, 2]
+  curvas:
+    - expr: "x abs(x)"
+      etiqueta: 'f(x) = x|x|'
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+  descripcion: "x|x| es −x² a la izquierda de 0 y x² a la derecha: la gráfica pasa por el origen de forma suave, con tangente horizontal."
 ---
 
 ## Enunciado

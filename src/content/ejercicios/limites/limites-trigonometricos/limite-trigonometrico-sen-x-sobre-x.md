@@ -5,6 +5,19 @@ seccion: "limites-trigonometricos"
 dificultad: "intermedio"
 metodo: "Límite fundamental sen u / u"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [-3, 3]
+  y: [-0.6, 2]
+  curvas:
+    - expr: "sen(5x)/(3x)"
+      etiqueta: 'y = \dfrac{\operatorname{sen}(5x)}{3x}'
+  puntos:
+    - x: 0
+      y: 1.6667
+      etiqueta: '(0, 5/3)'
+      abierto: true
+  descripcion: "sen(5x)/(3x) no está definida en 0, pero sus valores se acercan a 5/3 (hueco en la gráfica)."
 ---
 
 ## Enunciado

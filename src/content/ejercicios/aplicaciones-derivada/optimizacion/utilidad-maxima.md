@@ -5,6 +5,20 @@ seccion: "optimizacion"
 dificultad: "intermedio"
 metodo: "Utilidad = ingreso − costo y primera derivada"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [0, 170]
+  y: [-600, 3000]
+  curvas:
+    - expr: "-0.5x^2 + 80x - 500"
+      etiqueta: 'U(q) = -0.5q^2 + 80q - 500'
+      desde: 0
+      hasta: 160
+  puntos:
+    - x: 80
+      y: 2700
+      etiqueta: 'máx (80, 2700)'
+  descripcion: "La utilidad U(q) = −0.5q² + 80q − 500 es una parábola que abre hacia abajo; su vértice (80, 2700) es la utilidad máxima."
 ---
 
 ## Enunciado

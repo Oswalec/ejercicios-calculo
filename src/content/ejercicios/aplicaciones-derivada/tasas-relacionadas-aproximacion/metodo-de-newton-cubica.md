@@ -5,6 +5,32 @@ seccion: "tasas-relacionadas-aproximacion"
 dificultad: "avanzado"
 metodo: "Método de Newton-Raphson"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [1.2, 1.6]
+  y: [-0.6, 1.6]
+  curvas:
+    - expr: "x^3 - x - 1"
+      etiqueta: 'f(x) = x^3 - x - 1'
+    - expr: "0.875 + 5.75(x - 1.5)"
+      estilo: "referencia"
+    - expr: "0.100764 + 4.449905(x - 1.347826)"
+      estilo: "referencia"
+  segmentos:
+    - de: [1.347826, 0]
+      a: [1.347826, 0.100764]
+      estilo: "referencia"
+  puntos:
+    - x: 1.5
+      y: 0.875
+      etiqueta: 'x₀'
+    - x: 1.3478
+      y: 0
+      etiqueta: 'x₁'
+    - x: 1.3252
+      y: 0
+      etiqueta: 'x₂'
+  descripcion: "Cada paso del método de Newton sigue la recta tangente (punteada) desde el punto de la curva hasta el eje x: de x₀ = 1.5 a x₁ ≈ 1.3478 y luego a x₂ ≈ 1.3252, muy cerca de la raíz."
 ---
 
 ## Enunciado

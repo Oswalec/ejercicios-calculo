@@ -5,6 +5,21 @@ seccion: "concavidad"
 dificultad: "intermedio"
 metodo: "Signo de la segunda derivada"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [-6, 1.5]
+  y: [-0.6, 1.5]
+  curvas:
+    - expr: "x e^x"
+      etiqueta: 'f(x) = xe^{x}'
+  puntos:
+    - x: -2
+      y: -0.2707
+      etiqueta: 'inflexión'
+    - x: -1
+      y: -0.3679
+      etiqueta: 'mín'
+  descripcion: "f(x) = x eˣ es cóncava hacia abajo antes de x = −2 y hacia arriba después; la inflexión está en (−2, −2/e²)."
 ---
 
 ## Enunciado

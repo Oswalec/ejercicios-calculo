@@ -5,6 +5,23 @@ seccion: "crecimiento"
 dificultad: "intermedio"
 metodo: "Signo de la primera derivada"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [-0.3, 6.6]
+  y: [-1.5, 7.5]
+  curvas:
+    - expr: "x - 2sen(x)"
+      etiqueta: 'f(x) = x - 2\operatorname{sen} x'
+      desde: 0
+      hasta: 6.283185
+  puntos:
+    - x: 1.0472
+      y: -0.6849
+      etiqueta: 'mín'
+    - x: 5.236
+      y: 6.968
+      etiqueta: 'máx'
+  descripcion: "En [0, 2π], f(x) = x − 2 sen x decrece hasta π/3, crece hasta 5π/3 y vuelve a decrecer."
 ---
 
 ## Enunciado

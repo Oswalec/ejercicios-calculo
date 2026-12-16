@@ -5,6 +5,26 @@ seccion: "tipos-de-discontinuidad"
 dificultad: "avanzado"
 metodo: "Límites laterales de la exponencial"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [-4, 4]
+  y: [-1, 6]
+  curvas:
+    - expr: "e^(1/x)"
+      etiqueta: 'f(x) = e^{1/x}'
+      desde: -4
+      hasta: -0.01
+    - expr: "e^(1/x)"
+      estilo: "principal"
+      desde: 0.05
+      hasta: 4
+    - expr: "1"
+      estilo: "referencia"
+  puntos:
+    - x: 0
+      y: 0
+      abierto: true
+  descripcion: "e^(1/x) se acerca a 0 por la izquierda de 0 y crece sin límite por la derecha; para |x| grande se acerca a y = 1 (punteada)."
 ---
 
 ## Enunciado

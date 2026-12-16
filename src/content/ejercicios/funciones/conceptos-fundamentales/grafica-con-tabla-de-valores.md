@@ -5,6 +5,30 @@ seccion: "conceptos-fundamentales"
 dificultad: "basico"
 metodo: "Definición por partes del valor absoluto y tabla de valores"
 orden: 10
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 4]
+  y: [-0.5, 3.5]
+  curvas:
+    - expr: "abs(x - 1)"
+      etiqueta: 'f(x) = |x - 1|'
+  puntos:
+    - x: -1
+      y: 2
+      etiqueta: '(−1, 2)'
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+    - x: 1
+      y: 0
+      etiqueta: '(1, 0)'
+    - x: 2
+      y: 1
+      etiqueta: '(2, 1)'
+    - x: 3
+      y: 2
+      etiqueta: '(3, 2)'
+  descripcion: "Gráfica en «V» de f(x) = |x − 1| con vértice en (1, 0), junto con los puntos de la tabla de valores."
 ---
 
 ## Enunciado

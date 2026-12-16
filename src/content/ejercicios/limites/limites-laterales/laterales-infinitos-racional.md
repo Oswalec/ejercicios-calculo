@@ -5,6 +5,20 @@ seccion: "limites-laterales"
 dificultad: "intermedio"
 metodo: "Análisis del signo"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-5, 7]
+  y: [-10, 10]
+  curvas:
+    - expr: "(x + 2)/(x - 1)"
+      etiqueta: 'f(x) = \dfrac{x + 2}{x - 1}'
+    - expr: "1"
+      estilo: "referencia"
+  segmentos:
+    - de: [1, -10]
+      a: [1, 10]
+      estilo: "referencia"
+  descripcion: "En x = 1 (asíntota vertical punteada), (x + 2)/(x − 1) baja a −∞ por la izquierda y sube a +∞ por la derecha."
 ---
 
 ## Enunciado

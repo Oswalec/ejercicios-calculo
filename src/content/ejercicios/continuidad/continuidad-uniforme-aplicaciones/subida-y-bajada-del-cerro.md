@@ -5,6 +5,26 @@ seccion: "continuidad-uniforme-aplicaciones"
 dificultad: "intermedio"
 metodo: "Teorema del valor intermedio aplicado a una diferencia"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [5.5, 12.5]
+  y: [-0.2, 1.2]
+  curvas:
+    - expr: "(1 - cos(pi(x - 6)/6))/2"
+      etiqueta: 's(t)\ \text{(subida)}'
+      estilo: "principal"
+      desde: 6
+      hasta: 12
+    - expr: "1 - (x - 6)/6"
+      etiqueta: 'b(t)\ \text{(bajada)}'
+      estilo: "secundaria"
+      desde: 6
+      hasta: 12
+  puntos:
+    - x: 9
+      y: 0.5
+      etiqueta: 'c'
+  descripcion: "Ejemplo con L = 1: la distancia a la base al subir, s(t), va de 0 a L y al bajar, b(t), de L a 0. Como ambas son continuas, sus gráficas se cruzan en alguna hora c."
 ---
 
 ## Enunciado

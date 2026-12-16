@@ -5,6 +5,31 @@ seccion: "conceptos-de-continuidad"
 dificultad: "avanzado"
 metodo: "Teorema del encaje y definición de continuidad"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 0.5]
+  y: [-0.5, 0.5]
+  curvas:
+    - expr: "x sen(1/x)"
+      muestras: 3000
+      etiqueta: 'f(x) = x\operatorname{sen}\left(\tfrac{1}{x}\right)'
+      desde: -0.5
+      hasta: -0.02
+    - expr: "x sen(1/x)"
+      muestras: 3000
+      estilo: "principal"
+      desde: 0.02
+      hasta: 0.5
+    - expr: "abs(x)"
+      etiqueta: 'y = \pm|x|'
+      estilo: "referencia"
+    - expr: "-abs(x)"
+      estilo: "referencia"
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+  descripcion: "x sen(1/x) oscila entre −|x| y |x| (punteadas); ambas cotas valen 0 en el origen, que coincide con f(0) = 0."
 ---
 
 ## Enunciado

@@ -5,6 +5,25 @@ seccion: "tipos-de-discontinuidad"
 dificultad: "intermedio"
 metodo: "Factorización y límite en cada cero del denominador"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-7, 5]
+  y: [-6, 6]
+  curvas:
+    - expr: "(x^2 - x - 2)/(x^2 - 4)"
+      etiqueta: 'f(x) = \dfrac{x^2 - x - 2}{x^2 - 4}'
+    - expr: "1"
+      estilo: "referencia"
+  segmentos:
+    - de: [-2, -6]
+      a: [-2, 6]
+      estilo: "referencia"
+  puntos:
+    - x: 2
+      y: 0.75
+      etiqueta: '(2, 3/4)'
+      abierto: true
+  descripcion: "Tras simplificar, f(x) = (x + 1)/(x + 2): hueco en (2, 3/4) (removible) y asíntota vertical en x = −2 (infinita)."
 ---
 
 ## Enunciado

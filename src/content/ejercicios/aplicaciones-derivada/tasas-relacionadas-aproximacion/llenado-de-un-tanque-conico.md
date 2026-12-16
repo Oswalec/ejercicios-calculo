@@ -5,6 +5,44 @@ seccion: "tasas-relacionadas-aproximacion"
 dificultad: "intermedio"
 metodo: "Tasas relacionadas con volumen y semejanza"
 orden: 4
+grafica:
+  x: [-4, 4]
+  y: [-0.3, 4.7]
+  ejes: false
+  regiones:
+    - arriba: "3"
+      abajo: "2abs(x)"
+      desde: -1.5
+      hasta: 1.5
+      estilo: "secundaria"
+  segmentos:
+    - de: [-2, 4]
+      a: [0, 0]
+    - de: [0, 0]
+      a: [2, 4]
+    - de: [-2, 4]
+      a: [2, 4]
+      estilo: "referencia"
+    - de: [0, 0]
+      a: [0, 4]
+      estilo: "referencia"
+    - de: [-1.5, 3]
+      a: [1.5, 3]
+      estilo: "secundaria"
+  textos:
+    - x: 1
+      y: 4.3
+      texto: "2 m"
+    - x: 2.7
+      y: 2
+      texto: "4 m"
+    - x: 0.25
+      y: 1.5
+      texto: "h"
+    - x: 0.75
+      y: 3.3
+      texto: "r"
+  descripcion: "Corte del tanque: cono invertido de radio 2 m y altura 4 m. El agua (sombreada) llega a la altura h y su superficie tiene radio r; por semejanza, r/h = 2/4."
 ---
 
 ## Enunciado

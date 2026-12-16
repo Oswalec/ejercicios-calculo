@@ -5,6 +5,19 @@ seccion: "optimizacion"
 dificultad: "basico"
 metodo: "Minimización del costo promedio"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [0, 40]
+  y: [0, 60]
+  curvas:
+    - expr: "x + 4 + 100/x"
+      etiqueta: '\overline{C}(x) = x + 4 + \dfrac{100}{x}'
+      desde: 1.5
+  puntos:
+    - x: 10
+      y: 24
+      etiqueta: 'mín (10, 24)'
+  descripcion: "El costo promedio C(x)/x = x + 4 + 100/x baja y luego sube; su mínimo está en x = 10, con S/ 24 por unidad."
 ---
 
 ## Enunciado

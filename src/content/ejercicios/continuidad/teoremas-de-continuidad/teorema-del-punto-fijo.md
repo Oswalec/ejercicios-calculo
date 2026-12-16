@@ -5,6 +5,33 @@ seccion: "teoremas-de-continuidad"
 dificultad: "avanzado"
 metodo: "Teorema de Bolzano aplicado a g(x) = f(x) − x"
 orden: 10
+grafica:
+  ubicacion: "solucion"
+  x: [-0.2, 1.4]
+  y: [-0.1, 1.1]
+  curvas:
+    - expr: "0.5 + 0.4cos(3x)"
+      etiqueta: 'y = f(x)\ \text{(ejemplo)}'
+      estilo: "principal"
+      desde: 0
+      hasta: 1
+    - expr: "x"
+      etiqueta: 'y = x'
+      estilo: "referencia"
+      desde: 0
+      hasta: 1
+  segmentos:
+    - de: [0, 1]
+      a: [1, 1]
+      estilo: "referencia"
+    - de: [1, 0]
+      a: [1, 1]
+      estilo: "referencia"
+  puntos:
+    - x: 0.5128
+      y: 0.5128
+      etiqueta: 'f(c) = c'
+  descripcion: "Ejemplo: una función continua de [0, 1] en [0, 1] va de un lado al otro del cuadrado y por eso cruza la diagonal y = x; el cruce es un punto fijo f(c) = c."
 ---
 
 ## Enunciado

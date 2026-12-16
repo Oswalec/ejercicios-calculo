@@ -5,6 +5,20 @@ seccion: "funciones-inversas"
 dificultad: "basico"
 metodo: "Despeje con la exponencial"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 9]
+  y: [-0.5, 5.7]
+  curvas:
+    - expr: "ln(x - 2) + 3"
+      etiqueta: 'f(x) = \ln(x - 2) + 3'
+      desde: 2.001
+    - expr: "e^(x - 3) + 2"
+      etiqueta: 'f^{-1}(x) = e^{x - 3} + 2'
+    - expr: "x"
+      etiqueta: 'y = x'
+      estilo: "referencia"
+  descripcion: "f(x) = ln(x − 2) + 3 y su inversa e^(x − 3) + 2 son simétricas respecto de y = x; sus asíntotas son x = 2 e y = 2."
 ---
 
 ## Enunciado

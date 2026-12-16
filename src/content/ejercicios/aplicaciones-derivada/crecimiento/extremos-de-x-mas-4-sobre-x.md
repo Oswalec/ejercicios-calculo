@@ -5,6 +5,30 @@ seccion: "crecimiento"
 dificultad: "basico"
 metodo: "Método del intervalo cerrado"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [0, 5]
+  y: [0, 7]
+  curvas:
+    - expr: "x + 4/x"
+      estilo: "referencia"
+      desde: 0.6
+    - expr: "x + 4/x"
+      etiqueta: 'f(x) = x + \dfrac{4}{x}'
+      estilo: "principal"
+      desde: 1
+      hasta: 4
+  puntos:
+    - x: 1
+      y: 5
+      etiqueta: '(1, 5)'
+    - x: 2
+      y: 4
+      etiqueta: '(2, 4)'
+    - x: 4
+      y: 5
+      etiqueta: '(4, 5)'
+  descripcion: "En [1, 4], f(x) = x + 4/x tiene su mínimo absoluto 4 en x = 2 y su máximo absoluto 5 en ambos extremos."
 ---
 
 ## Enunciado

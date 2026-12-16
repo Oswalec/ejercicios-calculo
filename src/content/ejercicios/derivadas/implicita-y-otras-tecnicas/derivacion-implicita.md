@@ -5,6 +5,27 @@ seccion: "implicita-y-otras-tecnicas"
 dificultad: "intermedio"
 metodo: "Derivación implícita"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [-8.5, 8.5]
+  y: [-5.3, 5.3]
+  curvas:
+    - expr: "sqrt(25 - x^2)"
+      etiqueta: 'x^2 + y^2 = 25'
+      desde: -5
+      hasta: 5
+    - expr: "-sqrt(25 - x^2)"
+      estilo: "principal"
+      desde: -5
+      hasta: 5
+    - expr: "-0.75x + 6.25"
+      etiqueta: '\text{tangente}'
+      estilo: "secundaria"
+  puntos:
+    - x: 3
+      y: 4
+      etiqueta: '(3, 4)'
+  descripcion: "Circunferencia x² + y² = 25 y su tangente en (3, 4), de pendiente −3/4."
 ---
 
 ## Enunciado

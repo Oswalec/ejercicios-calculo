@@ -5,6 +5,27 @@ seccion: "teoremas-de-continuidad"
 dificultad: "intermedio"
 metodo: "Teorema del valor intermedio"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 3.5]
+  y: [-2, 11]
+  curvas:
+    - expr: "x^2 + cos(x)"
+      etiqueta: 'g(x) = x^2 + \cos x'
+    - expr: "2"
+      etiqueta: 'y = 2'
+      estilo: "referencia"
+  puntos:
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+    - x: 3.1416
+      y: 8.8696
+      etiqueta: '(π, π² − 1)'
+    - x: 1.3264
+      y: 2
+      etiqueta: 'c'
+  descripcion: "g(x) = x² + cos x es continua, vale 1 en x = 0 y π² − 1 en x = π; como 2 está entre esos valores, la gráfica cruza la recta y = 2 en algún c ∈ (0, π)."
 ---
 
 ## Enunciado

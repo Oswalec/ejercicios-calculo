@@ -5,6 +5,18 @@ seccion: "concavidad"
 dificultad: "intermedio"
 metodo: "Prueba de la primera derivada como alternativa"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-1.5, 1.5]
+  y: [-0.5, 2.5]
+  curvas:
+    - expr: "x^4"
+      etiqueta: 'f(x) = x^4'
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: 'mín (0, 0)'
+  descripcion: "f(x) = x⁴ es muy plana cerca de 0 (f''(0) = 0), pero claramente tiene un mínimo en el origen."
 ---
 
 ## Enunciado

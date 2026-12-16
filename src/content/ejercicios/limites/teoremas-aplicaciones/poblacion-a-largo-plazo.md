@@ -5,6 +5,18 @@ seccion: "teoremas-aplicaciones"
 dificultad: "basico"
 metodo: "Límite al infinito de una función racional"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [0, 60]
+  y: [0, 1400]
+  curvas:
+    - expr: "1200x/(x + 3)"
+      etiqueta: 'P(t) = \dfrac{1200\,t}{t + 3}'
+      desde: 0
+    - expr: "1200"
+      etiqueta: 'P = 1200'
+      estilo: "referencia"
+  descripcion: "P(t) = 1200t/(t + 3) crece rápido al inicio y se acerca a la asíntota P = 1200 (punteada) a largo plazo."
 ---
 
 ## Enunciado

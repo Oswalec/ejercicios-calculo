@@ -5,6 +5,32 @@ seccion: "optimizacion"
 dificultad: "avanzado"
 metodo: "Modelación geométrica y maximización de una función auxiliar"
 orden: 8
+grafica:
+  x: [-6.5, 6.5]
+  y: [-1, 7.1]
+  curvas:
+    - expr: "sqrt(25 - x^2)"
+      etiqueta: 'y = \sqrt{25 - x^2}'
+      desde: -5
+      hasta: 5
+  segmentos:
+    - de: [-3, 0]
+      a: [-3, 4]
+      estilo: "secundaria"
+    - de: [-3, 4]
+      a: [3, 4]
+      estilo: "secundaria"
+    - de: [3, 4]
+      a: [3, 0]
+      estilo: "secundaria"
+    - de: [-3, 0]
+      a: [3, 0]
+      estilo: "secundaria"
+  puntos:
+    - x: 3
+      y: 4
+      etiqueta: '(x, √(25 − x²))'
+  descripcion: "Rectángulo inscrito en la semicircunferencia, con base sobre el eje x: sus vértices son (±x, 0) y (±x, √(25 − x²)); la base mide 2x y la altura √(25 − x²)."
 ---
 
 ## Enunciado

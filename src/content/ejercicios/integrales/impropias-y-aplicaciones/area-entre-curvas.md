@@ -5,6 +5,27 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "intermedio"
 metodo: "Integral de la diferencia de las curvas"
 orden: 1
+grafica:
+  x: [-0.5, 1.5]
+  y: [-0.5, 1.5]
+  curvas:
+    - expr: "x"
+      etiqueta: 'y = x'
+    - expr: "x^2"
+      etiqueta: 'y = x^2'
+  regiones:
+    - arriba: "x"
+      abajo: "x^2"
+      desde: 0
+      hasta: 1
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+  descripcion: "La recta y = x y la parábola y = x² se cortan en (0, 0) y (1, 1); la región sombreada entre ellas es la que se pide medir."
 ---
 
 ## Enunciado

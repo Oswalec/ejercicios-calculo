@@ -5,6 +5,19 @@ seccion: "crecimiento"
 dificultad: "intermedio"
 metodo: "Signo de la primera derivada"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [0, 10]
+  y: [-1, 0.6]
+  curvas:
+    - expr: "ln(x)/x"
+      etiqueta: 'f(x) = \dfrac{\ln x}{x}'
+      desde: 0.3
+  puntos:
+    - x: 2.7183
+      y: 0.3679
+      etiqueta: 'máx (e, 1/e)'
+  descripcion: "f(x) = ln x / x crece hasta x = e y luego decrece; su máximo absoluto es 1/e."
 ---
 
 ## Enunciado

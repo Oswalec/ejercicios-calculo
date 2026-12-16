@@ -5,6 +5,30 @@ seccion: "otras-propiedades"
 dificultad: "basico"
 metodo: "Construcción y evaluación de una función por partes"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [0, 8]
+  y: [0, 5]
+  curvas:
+    - expr: "2"
+      etiqueta: 'C(t)'
+      desde: 0
+      hasta: 3
+    - expr: "2 + 0.5(x - 3)"
+      estilo: "principal"
+      desde: 3
+      hasta: 8
+  puntos:
+    - x: 0
+      y: 2
+      abierto: true
+    - x: 2
+      y: 2
+      etiqueta: '(2, 2)'
+    - x: 5
+      y: 3
+      etiqueta: '(5, 3)'
+  descripcion: "El costo es fijo (S/ 2) durante las primeras 3 horas y luego sube S/ 0.50 por hora."
 ---
 
 ## Enunciado

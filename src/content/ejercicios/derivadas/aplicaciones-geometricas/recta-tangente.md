@@ -5,6 +5,20 @@ seccion: "aplicaciones-geometricas"
 dificultad: "basico"
 metodo: "Ecuación punto-pendiente con la derivada"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [-2.5, 3]
+  y: [-5, 5]
+  curvas:
+    - expr: "x^3 - 2x"
+      etiqueta: 'f(x) = x^3 - 2x'
+    - expr: "x - 2"
+      etiqueta: 'y = x - 2'
+  puntos:
+    - x: 1
+      y: -1
+      etiqueta: '(1, −1)'
+  descripcion: "La recta y = x − 2 toca a y = x³ − 2x en (1, −1) con la misma pendiente, 1."
 ---
 
 ## Enunciado

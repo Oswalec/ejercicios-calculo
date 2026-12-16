@@ -5,6 +5,27 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "intermedio"
 metodo: "Método de capas: V = 2π∫x f(x) dx"
 orden: 8
+grafica:
+  x: [-1.25, 1.25]
+  y: [-0.1, 0.4]
+  curvas:
+    - expr: "x - x^2"
+      etiqueta: 'y = x - x^2'
+      desde: 0
+      hasta: 1
+    - expr: "-x - x^2"
+      estilo: "referencia"
+      desde: -1
+      hasta: 0
+  regiones:
+    - arriba: "x - x^2"
+      desde: 0
+      hasta: 1
+    - arriba: "-x - x^2"
+      desde: -1
+      hasta: 0
+      estilo: "secundaria"
+  descripcion: "La región bajo y = x − x² en [0, 1] gira alrededor del eje y; su reflejo a la izquierda muestra el perfil del sólido. Una franja vertical a distancia x del eje genera una capa cilíndrica de radio x y altura x − x²."
 ---
 
 ## Enunciado

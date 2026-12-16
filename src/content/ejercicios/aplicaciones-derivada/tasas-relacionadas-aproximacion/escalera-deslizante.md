@@ -5,6 +5,35 @@ seccion: "tasas-relacionadas-aproximacion"
 dificultad: "basico"
 metodo: "Tasas relacionadas con el teorema de Pitágoras"
 orden: 2
+grafica:
+  x: [-1.5, 6]
+  y: [-0.4, 4.27]
+  ejes: false
+  segmentos:
+    - de: [-0.5, 0]
+      a: [5.5, 0]
+      estilo: "referencia"
+    - de: [0, 0]
+      a: [0, 4.25]
+      estilo: "referencia"
+    - de: [3, 0]
+      a: [0, 4]
+  textos:
+    - x: 1.5
+      y: -0.25
+      texto: "x"
+    - x: -0.3
+      y: 2
+      texto: "y"
+    - x: 1.95
+      y: 2.35
+      texto: "5 m"
+  puntos:
+    - x: 3
+      y: 0
+    - x: 0
+      y: 4
+  descripcion: "La escalera de 5 m forma un triángulo rectángulo con la pared y el suelo: la base está a x m de la pared y el extremo superior a y m de altura, con x² + y² = 25."
 ---
 
 ## Enunciado

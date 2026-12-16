@@ -5,6 +5,24 @@ seccion: "limites-laterales"
 dificultad: "basico"
 metodo: "Igualdad de límites laterales"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 5]
+  y: [-5, 10]
+  curvas:
+    - expr: "x^2 - 4"
+      etiqueta: 'y = x^2 - 4'
+      desde: -1
+      hasta: 3
+    - expr: "2x - 1"
+      etiqueta: 'y = 2x - 1'
+      desde: 3
+      hasta: 5
+  puntos:
+    - x: 3
+      y: 5
+      etiqueta: '(3, 5)'
+  descripcion: "Los dos tramos llegan a la misma altura en x = 3: x² − 4 → 5 por la izquierda y 2x − 1 → 5 por la derecha; el límite existe y vale 5."
 ---
 
 ## Enunciado

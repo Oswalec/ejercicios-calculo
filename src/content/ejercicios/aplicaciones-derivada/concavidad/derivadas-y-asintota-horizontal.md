@@ -5,6 +5,26 @@ seccion: "concavidad"
 dificultad: "intermedio"
 metodo: "Asíntotas, primera y segunda derivada"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [-5, 5]
+  y: [-0.5, 2.5]
+  curvas:
+    - expr: "2x^2/(x^2 + 1)"
+      etiqueta: 'f(x) = \dfrac{2x^2}{x^2 + 1}'
+    - expr: "2"
+      etiqueta: 'y = 2'
+      estilo: "referencia"
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: 'mín'
+    - x: -0.5774
+      y: 0.5
+    - x: 0.5774
+      y: 0.5
+      etiqueta: 'inflexión'
+  descripcion: "f(x) = 2x²/(x² + 1) tiene mínimo en (0, 0), inflexiones en (±1/√3, 1/2) y se acerca a la asíntota y = 2 (punteada)."
 ---
 
 ## Enunciado

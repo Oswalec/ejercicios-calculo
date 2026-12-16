@@ -5,6 +5,26 @@ seccion: "tipos-de-discontinuidad"
 dificultad: "intermedio"
 metodo: "Criterio de sucesiones"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 1]
+  y: [-1.5, 1.5]
+  curvas:
+    - expr: "sen(1/x)"
+      muestras: 3000
+      etiqueta: 'f(x) = \operatorname{sen}\left(\tfrac{1}{x}\right)'
+      desde: -1
+      hasta: -0.05
+    - expr: "sen(1/x)"
+      muestras: 3000
+      estilo: "principal"
+      desde: 0.05
+      hasta: 1
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: 'f(0) = 0'
+  descripcion: "sen(1/x) oscila infinitas veces entre −1 y 1 cerca de 0; no hay límite lateral, así que la discontinuidad es esencial (oscilatoria)."
 ---
 
 ## Enunciado

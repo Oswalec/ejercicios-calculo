@@ -5,6 +5,20 @@ seccion: "teoremas-de-continuidad"
 dificultad: "intermedio"
 metodo: "Teorema de Bolzano aplicado a la diferencia"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 2]
+  y: [-0.5, 4]
+  curvas:
+    - expr: "e^x"
+      etiqueta: 'y = e^x'
+    - expr: "3 - x"
+      etiqueta: 'y = 3 - x'
+  puntos:
+    - x: 0.7921
+      y: 2.2079
+      etiqueta: 'c'
+  descripcion: "Las gráficas de y = eˣ e y = 3 − x se cortan en un punto con abscisa c entre 0 y 1: allí eˣ = 3 − x."
 ---
 
 ## Enunciado

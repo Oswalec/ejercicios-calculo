@@ -5,6 +5,24 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "intermedio"
 metodo: "Límite lateral en el extremo de la discontinuidad"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 3]
+  y: [-0.5, 6]
+  curvas:
+    - expr: "1/sqrt(x)"
+      etiqueta: 'y = \dfrac{1}{\sqrt{x}}'
+      desde: 0.01
+      hasta: 3
+  regiones:
+    - arriba: "1/sqrt(x)"
+      desde: 0.0001
+      hasta: 1
+  puntos:
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+  descripcion: "La curva y = 1/√x crece sin límite cuando x → 0⁺, pero el área sombreada entre x = 0 y x = 1 es finita: vale 2."
 ---
 
 ## Enunciado

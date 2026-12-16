@@ -5,6 +5,23 @@ seccion: "limites-infinitos"
 dificultad: "avanzado"
 metodo: "Análisis del signo de cada factor del denominador"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [-8, 8]
+  y: [-10, 10]
+  curvas:
+    - expr: "2x^2/(x^2 - 9)"
+      etiqueta: 'f(x) = \dfrac{2x^2}{x^2 - 9}'
+    - expr: "2"
+      estilo: "referencia"
+  segmentos:
+    - de: [-3, -10]
+      a: [-3, 10]
+      estilo: "referencia"
+    - de: [3, -10]
+      a: [3, 10]
+      estilo: "referencia"
+  descripcion: "f(x) = 2x²/(x² − 9) tiene asíntotas verticales en x = −3 y x = 3, y se acerca a y = 2 cuando |x| crece."
 ---
 
 ## Enunciado

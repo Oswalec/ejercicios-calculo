@@ -5,6 +5,21 @@ seccion: "integrales-definidas"
 dificultad: "basico"
 metodo: "Teorema fundamental del cálculo (regla de Barrow)"
 orden: 1
+grafica:
+  x: [-0.5, 2.5]
+  y: [-1, 14]
+  curvas:
+    - expr: "3x^2 + 1"
+      etiqueta: 'y = 3x^2 + 1'
+  regiones:
+    - arriba: "3x^2 + 1"
+      desde: 0
+      hasta: 2
+  puntos:
+    - x: 2
+      y: 13
+      etiqueta: '(2, 13)'
+  descripcion: "La integral es el área sombreada bajo y = 3x² + 1 entre x = 0 y x = 2."
 ---
 
 ## Enunciado

@@ -5,6 +5,32 @@ seccion: "tasas-relacionadas-aproximacion"
 dificultad: "intermedio"
 metodo: "Método de Newton-Raphson"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [0.8, 2]
+  y: [-1.5, 2]
+  curvas:
+    - expr: "x^2 - 2"
+      etiqueta: 'f(x) = x^2 - 2'
+    - expr: "2x - 3"
+      estilo: "referencia"
+    - expr: "3x - 4.25"
+      estilo: "referencia"
+  segmentos:
+    - de: [1.5, 0]
+      a: [1.5, 0.25]
+      estilo: "referencia"
+  puntos:
+    - x: 1
+      y: -1
+      etiqueta: 'x₀'
+    - x: 1.5
+      y: 0
+      etiqueta: 'x₁'
+    - x: 1.4167
+      y: 0
+      etiqueta: 'x₂'
+  descripcion: "Desde x₀ = 1, la tangente a y = x² − 2 corta al eje x en x₁ = 1.5; la tangente en x₁ lo corta en x₂ ≈ 1.4167, y así las aproximaciones se acercan a √2."
 ---
 
 ## Enunciado

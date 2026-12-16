@@ -5,6 +5,24 @@ seccion: "fundamentos"
 dificultad: "avanzado"
 metodo: "Continuidad e igualdad de derivadas laterales"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 4]
+  y: [-1, 10]
+  curvas:
+    - expr: "x^2"
+      etiqueta: 'y = x^2'
+      desde: -1
+      hasta: 2
+    - expr: "4x - 4"
+      etiqueta: 'y = 4x - 4'
+      desde: 2
+      hasta: 4
+  puntos:
+    - x: 2
+      y: 4
+      etiqueta: '(2, 4)'
+  descripcion: "Con a = 4 y b = −4, la recta 4x − 4 es tangente a y = x² en (2, 4) y la unión no tiene pico."
 ---
 
 ## Enunciado

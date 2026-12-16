@@ -5,6 +5,27 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "basico"
 metodo: "Definición como límite de integrales definidas"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [0, 10]
+  y: [-0.3, 2]
+  curvas:
+    - expr: "1/x"
+      etiqueta: 'y = \dfrac{1}{x}'
+      desde: 0.4
+    - expr: "1/x^2"
+      etiqueta: 'y = \dfrac{1}{x^2}'
+      estilo: "referencia"
+      desde: 0.6
+  regiones:
+    - arriba: "1/x"
+      desde: 1
+      hasta: 10
+  puntos:
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+  descripcion: "La región bajo y = 1/x desde x = 1 tiene área infinita (ln b → ∞), aunque la curva se acerque al eje x; la curva punteada y = 1/x² baja más rápido y su área sí es finita."
 ---
 
 ## Enunciado

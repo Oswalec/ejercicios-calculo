@@ -5,6 +5,26 @@ seccion: "optimizacion"
 dificultad: "intermedio"
 metodo: "Minimización del cuadrado de la distancia"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 6]
+  y: [-0.8, 3.25]
+  curvas:
+    - expr: "sqrt(x)"
+      etiqueta: 'y = \sqrt{x}'
+      desde: 0
+  segmentos:
+    - de: [4, 0]
+      a: [3.5, 1.870829]
+      estilo: "secundaria"
+  puntos:
+    - x: 4
+      y: 0
+      etiqueta: '(4, 0)'
+    - x: 3.5
+      y: 1.8708
+      etiqueta: '(7/2, √(7/2))'
+  descripcion: "El segmento más corto desde (4, 0) hasta la curva y = √x llega al punto (7/2, √(7/2)) y mide √15/2."
 ---
 
 ## Enunciado

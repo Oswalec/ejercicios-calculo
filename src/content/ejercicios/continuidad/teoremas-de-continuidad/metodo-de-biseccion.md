@@ -5,6 +5,29 @@ seccion: "teoremas-de-continuidad"
 dificultad: "intermedio"
 metodo: "Bisección basada en el teorema de Bolzano"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [0.9, 2.1]
+  y: [-2, 6]
+  curvas:
+    - expr: "x^3 - x - 1"
+      etiqueta: 'f(x) = x^3 - x - 1'
+  regiones:
+    - arriba: "6"
+      abajo: "-2"
+      desde: 1.3125
+      hasta: 1.375
+      estilo: "secundaria"
+  puntos:
+    - x: 1
+      y: -1
+      etiqueta: '(1, −1)'
+    - x: 2
+      y: 5
+      etiqueta: '(2, 5)'
+    - x: 1.3247
+      y: 0
+  descripcion: "f(x) = x³ − x − 1 cambia de signo en [1, 2]; tras varias bisecciones, la raíz queda en la franja (1.3125, 1.375)."
 ---
 
 ## Enunciado

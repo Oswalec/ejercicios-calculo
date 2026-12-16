@@ -5,6 +5,22 @@ seccion: "aplicaciones-geometricas"
 dificultad: "intermedio"
 metodo: "Derivada infinita y función continua"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 6]
+  y: [-2, 2]
+  curvas:
+    - expr: "cbrt(x - 2)"
+      etiqueta: 'f(x) = \sqrt[3]{x - 2}'
+  segmentos:
+    - de: [2, -2]
+      a: [2, 2]
+      estilo: "secundaria"
+  puntos:
+    - x: 2
+      y: 0
+      etiqueta: '(2, 0)'
+  descripcion: "La gráfica de ∛(x − 2) se vuelve vertical al pasar por (2, 0): su recta tangente ahí es x = 2."
 ---
 
 ## Enunciado

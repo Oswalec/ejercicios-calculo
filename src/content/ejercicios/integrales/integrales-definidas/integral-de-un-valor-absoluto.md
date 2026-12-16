@@ -5,6 +5,28 @@ seccion: "integrales-definidas"
 dificultad: "intermedio"
 metodo: "Partición del intervalo según el signo"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 3.5]
+  y: [-0.5, 2.5]
+  curvas:
+    - expr: "abs(x - 1)"
+      etiqueta: 'y = |x - 1|'
+  regiones:
+    - arriba: "abs(x - 1)"
+      desde: 0
+      hasta: 3
+  puntos:
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+    - x: 1
+      y: 0
+      etiqueta: '(1, 0)'
+    - x: 3
+      y: 2
+      etiqueta: '(3, 2)'
+  descripcion: "La región bajo y = |x − 1| en [0, 3] está formada por dos triángulos: uno de área 1/2 sobre [0, 1] y otro de área 2 sobre [1, 3]; en total, 5/2."
 ---
 
 ## Enunciado

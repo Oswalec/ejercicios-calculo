@@ -5,6 +5,23 @@ seccion: "aplicaciones-geometricas"
 dificultad: "intermedio"
 metodo: "Derivada y ecuación punto-pendiente"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 2]
+  y: [-0.5, 2]
+  curvas:
+    - expr: "e^(2x)"
+      etiqueta: 'f(x) = e^{2x}'
+    - expr: "2x + 1"
+      etiqueta: '\text{tangente}'
+    - expr: "-0.5x + 1"
+      etiqueta: '\text{normal}'
+      estilo: "referencia"
+  puntos:
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+  descripcion: "En (0, 1), la tangente a y = e^(2x) tiene pendiente 2 y la normal, perpendicular a ella, pendiente −1/2."
 ---
 
 ## Enunciado

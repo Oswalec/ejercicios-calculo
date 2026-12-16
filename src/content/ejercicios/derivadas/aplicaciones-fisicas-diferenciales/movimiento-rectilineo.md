@@ -5,6 +5,22 @@ seccion: "aplicaciones-fisicas-diferenciales"
 dificultad: "intermedio"
 metodo: "Signo de la velocidad"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-0.3, 5]
+  y: [-1, 8]
+  curvas:
+    - expr: "x^3 - 6x^2 + 9x"
+      etiqueta: 's(t) = t^3 - 6t^2 + 9t'
+      desde: 0
+  puntos:
+    - x: 1
+      y: 4
+      etiqueta: 't = 1'
+    - x: 3
+      y: 0
+      etiqueta: 't = 3'
+  descripcion: "La posición s(t) = t³ − 6t² + 9t sube hasta t = 1, baja hasta t = 3 (la partícula retrocede) y luego vuelve a subir."
 ---
 
 ## Enunciado

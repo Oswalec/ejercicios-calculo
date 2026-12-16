@@ -5,6 +5,22 @@ seccion: "fundamentos"
 dificultad: "avanzado"
 metodo: "Criterio de sucesiones"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 1]
+  y: [-1.5, 1.5]
+  curvas:
+    - expr: "sen(1/x)"
+      muestras: 3000
+      etiqueta: 'y = \operatorname{sen}\left(\tfrac{1}{x}\right)'
+      desde: -1
+      hasta: -0.05
+    - expr: "sen(1/x)"
+      muestras: 3000
+      estilo: "principal"
+      desde: 0.05
+      hasta: 1
+  descripcion: "Cerca de 0, sen(1/x) oscila cada vez más rápido entre −1 y 1 sin acercarse a ningún valor."
 ---
 
 ## Enunciado

@@ -5,6 +5,23 @@ seccion: "aplicaciones-geometricas"
 dificultad: "basico"
 metodo: "Igualdad de pendientes"
 orden: 8
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 6]
+  y: [-6, 20]
+  curvas:
+    - expr: "x^2 - 3x"
+      etiqueta: 'f(x) = x^2 - 3x'
+    - expr: "5x - 16"
+      etiqueta: 'y = 5x - 16'
+    - expr: "5x + 2"
+      etiqueta: 'y = 5x + 2'
+      estilo: "referencia"
+  puntos:
+    - x: 4
+      y: 4
+      etiqueta: '(4, 4)'
+  descripcion: "En (4, 4) la tangente a y = x² − 3x tiene pendiente 5, igual que la recta y = 5x + 2 (punteada)."
 ---
 
 ## Enunciado

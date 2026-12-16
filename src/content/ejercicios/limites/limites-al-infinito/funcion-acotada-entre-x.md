@@ -5,6 +5,22 @@ seccion: "limites-al-infinito"
 dificultad: "basico"
 metodo: "Teorema del encaje"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [0, 30]
+  y: [-0.4, 1.1]
+  curvas:
+    - expr: "sen(x)/x"
+      etiqueta: 'y = \dfrac{\operatorname{sen} x}{x}'
+      desde: 0.01
+    - expr: "1/x"
+      etiqueta: 'y = \pm\dfrac{1}{x}'
+      estilo: "referencia"
+      desde: 0.9
+    - expr: "-1/x"
+      estilo: "referencia"
+      desde: 0.9
+  descripcion: "sen x / x oscila entre −1/x y 1/x (punteadas), que tienden a 0; por eso el límite al infinito es 0."
 ---
 
 ## Enunciado

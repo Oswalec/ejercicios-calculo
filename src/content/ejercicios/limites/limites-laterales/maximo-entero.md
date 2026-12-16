@@ -5,6 +5,49 @@ seccion: "limites-laterales"
 dificultad: "intermedio"
 metodo: "Definición del máximo entero en cada lado"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 4]
+  y: [-0.5, 1.5]
+  curvas:
+    - expr: "x"
+      etiqueta: 'f(x) = x - \lfloor x \rfloor'
+      estilo: "principal"
+      desde: 0
+      hasta: 1
+    - expr: "x - 1"
+      estilo: "principal"
+      desde: 1
+      hasta: 2
+    - expr: "x - 2"
+      estilo: "principal"
+      desde: 2
+      hasta: 3
+    - expr: "x - 3"
+      estilo: "principal"
+      desde: 3
+      hasta: 4
+  puntos:
+    - x: 1
+      y: 1
+      abierto: true
+    - x: 1
+      y: 0
+    - x: 2
+      y: 1
+      etiqueta: '(2, 1)'
+      abierto: true
+    - x: 2
+      y: 0
+      etiqueta: '(2, 0)'
+    - x: 3
+      y: 1
+      abierto: true
+    - x: 3
+      y: 0
+    - x: 0
+      y: 0
+  descripcion: "x − ⌊x⌋ sube de 0 hacia 1 en cada intervalo [n, n + 1) y vuelve a 0 en cada entero: en x = 2 el límite por la izquierda es 1 y por la derecha 0."
 ---
 
 ## Enunciado

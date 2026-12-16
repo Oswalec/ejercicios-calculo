@@ -5,6 +5,26 @@ seccion: "fundamentos"
 dificultad: "basico"
 metodo: "Teorema del encaje"
 orden: 10
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 2]
+  y: [0, 7]
+  curvas:
+    - expr: "3 - x^2"
+      etiqueta: 'y = 3 - x^2'
+    - expr: "3 + x^2"
+      etiqueta: 'y = 3 + x^2'
+  regiones:
+    - arriba: "3 + x^2"
+      abajo: "3 - x^2"
+      desde: -2
+      hasta: 2
+      estilo: "secundaria"
+  puntos:
+    - x: 0
+      y: 3
+      etiqueta: '(0, 3)'
+  descripcion: "f queda atrapada en la región sombreada entre y = 3 − x² e y = 3 + x²; ambas cotas valen 3 en x = 0, así que f(x) → 3."
 ---
 
 ## Enunciado

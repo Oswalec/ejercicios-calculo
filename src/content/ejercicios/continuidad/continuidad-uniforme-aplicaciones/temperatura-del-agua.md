@@ -5,6 +5,27 @@ seccion: "continuidad-uniforme-aplicaciones"
 dificultad: "basico"
 metodo: "Continuidad en el punto de cambio del modelo"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [0, 30]
+  y: [0, 110]
+  curvas:
+    - expr: "20 + 4x"
+      etiqueta: 'T(t)'
+      desde: 0
+      hasta: 20
+    - expr: "100"
+      estilo: "principal"
+      desde: 20
+      hasta: 30
+  puntos:
+    - x: 20
+      y: 100
+      etiqueta: '(20, 100)'
+    - x: 12
+      y: 68
+      etiqueta: '(12, 68)'
+  descripcion: "La temperatura sube linealmente de 20 °C a 100 °C en 20 minutos y luego se mantiene; los tramos se unen en (20, 100)."
 ---
 
 ## Enunciado

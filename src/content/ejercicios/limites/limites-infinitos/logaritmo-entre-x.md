@@ -5,6 +5,15 @@ seccion: "limites-infinitos"
 dificultad: "intermedio"
 metodo: "Producto de límites infinitos"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 5]
+  y: [-8, 1]
+  curvas:
+    - expr: "ln(x)/x"
+      etiqueta: 'y = \dfrac{\ln x}{x}'
+      desde: 0.05
+  descripcion: "Cuando x → 0⁺, ln x → −∞ y x → 0⁺, así que ln x / x cae sin límite."
 ---
 
 ## Enunciado

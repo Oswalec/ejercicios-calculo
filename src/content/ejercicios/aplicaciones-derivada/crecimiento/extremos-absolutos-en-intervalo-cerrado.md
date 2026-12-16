@@ -5,6 +5,32 @@ seccion: "crecimiento"
 dificultad: "basico"
 metodo: "Método del intervalo cerrado"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-1.5, 4.5]
+  y: [-5, 18]
+  curvas:
+    - expr: "x^3 - 3x^2 + 1"
+      estilo: "referencia"
+    - expr: "x^3 - 3x^2 + 1"
+      etiqueta: 'f(x) = x^3 - 3x^2 + 1'
+      estilo: "principal"
+      desde: -1
+      hasta: 4
+  puntos:
+    - x: -1
+      y: -3
+      etiqueta: '(−1, −3)'
+    - x: 0
+      y: 1
+      etiqueta: '(0, 1)'
+    - x: 2
+      y: -3
+      etiqueta: '(2, −3)'
+    - x: 4
+      y: 17
+      etiqueta: '(4, 17)'
+  descripcion: "En [−1, 4], f(x) = x³ − 3x² + 1 alcanza su máximo absoluto 17 en x = 4 y su mínimo absoluto −3 en x = −1 y en x = 2."
 ---
 
 ## Enunciado

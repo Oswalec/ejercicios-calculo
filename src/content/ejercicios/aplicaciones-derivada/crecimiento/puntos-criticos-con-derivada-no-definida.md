@@ -5,6 +5,21 @@ seccion: "crecimiento"
 dificultad: "intermedio"
 metodo: "Definición de número crítico"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 7]
+  y: [-6, 4]
+  curvas:
+    - expr: "cbrt(x)^2 (x - 5)"
+      etiqueta: 'f(x) = x^{2/3}(x - 5)'
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+    - x: 2
+      y: -4.7622
+      etiqueta: '(2, −3∛4)'
+  descripcion: "f(x) = x^(2/3)(x − 5) tiene un pico en x = 0 (tangente vertical, derivada no definida) y una tangente horizontal en x = 2."
 ---
 
 ## Enunciado

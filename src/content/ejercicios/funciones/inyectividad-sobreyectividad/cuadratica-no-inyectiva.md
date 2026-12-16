@@ -5,6 +5,21 @@ seccion: "inyectividad-sobreyectividad"
 dificultad: "basico"
 metodo: "Contraejemplo"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 4]
+  y: [-2, 6]
+  curvas:
+    - expr: "x^2 - 2x"
+      etiqueta: 'f(x) = x^2 - 2x'
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+    - x: 2
+      y: 0
+      etiqueta: '(2, 0)'
+  descripcion: "La recta y = 0 corta a la parábola y = x² − 2x en dos puntos, (0, 0) y (2, 0): dos entradas con la misma imagen."
 ---
 
 ## Enunciado

@@ -5,6 +5,27 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "intermedio"
 metodo: "Fórmula L = ∫√(1 + (y')²) dx"
 orden: 9
+grafica:
+  x: [-0.5, 4]
+  y: [-0.5, 4.5]
+  curvas:
+    - expr: "2/3 x^(3/2)"
+      estilo: "referencia"
+      desde: 0
+      hasta: 4
+    - expr: "2/3 x^(3/2)"
+      etiqueta: 'y = \tfrac{2}{3}x^{3/2}'
+      estilo: "principal"
+      desde: 0
+      hasta: 3
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+    - x: 3
+      y: 3.4641
+      etiqueta: '(3, 2√3)'
+  descripcion: "Arco de la curva y = (2/3)x^(3/2) entre (0, 0) y (3, 2√3): es la longitud que se pide."
 ---
 
 ## Enunciado

@@ -5,6 +5,19 @@ seccion: "fundamentos"
 dificultad: "basico"
 metodo: "Tabla de valores y confirmación algebraica"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 4]
+  y: [-2, 30]
+  curvas:
+    - expr: "x^2 + 2x + 4"
+      etiqueta: 'y = \dfrac{x^3 - 8}{x - 2}'
+  puntos:
+    - x: 2
+      y: 12
+      etiqueta: '(2, 12)'
+      abierto: true
+  descripcion: "Para x ≠ 2, el cociente es x² + 2x + 4: su gráfica es una parábola con un hueco en (2, 12), y los valores se acercan a 12."
 ---
 
 ## Enunciado

@@ -5,6 +5,24 @@ seccion: "fundamentos"
 dificultad: "intermedio"
 metodo: "Continuidad y derivadas laterales en el empalme"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 3]
+  y: [-1, 6]
+  curvas:
+    - expr: "x^2"
+      etiqueta: 'y = x^2'
+      desde: -1
+      hasta: 1
+    - expr: "2x - 1"
+      etiqueta: 'y = 2x - 1'
+      desde: 1
+      hasta: 3
+  puntos:
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+  descripcion: "En x = 1 el tramo recto 2x − 1 continúa a la parábola x² con la misma pendiente 2: la gráfica no tiene pico."
 ---
 
 ## Enunciado

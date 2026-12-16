@@ -5,6 +5,25 @@ seccion: "teoremas-de-continuidad"
 dificultad: "intermedio"
 metodo: "Contraejemplo a las hipótesis del teorema"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-0.2, 2]
+  y: [-1, 12]
+  curvas:
+    - expr: "1/x"
+      etiqueta: 'f(x) = \dfrac{1}{x}'
+      estilo: "principal"
+      desde: 0.08
+      hasta: 1
+    - expr: "1/x"
+      estilo: "referencia"
+      desde: 1
+      hasta: 2
+  puntos:
+    - x: 1
+      y: 1
+      etiqueta: '(1, 1)'
+  descripcion: "En (0, 1], 1/x es continua pero crece sin límite al acercarse a 0: no tiene máximo. El intervalo no es cerrado, así que Weierstrass no se aplica."
 ---
 
 ## Enunciado

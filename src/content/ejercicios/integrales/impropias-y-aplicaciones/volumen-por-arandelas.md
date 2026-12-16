@@ -5,6 +5,37 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "intermedio"
 metodo: "Método de arandelas: V = π∫(R² − r²) dx"
 orden: 7
+grafica:
+  x: [-0.5, 1.5]
+  y: [-1.25, 1.25]
+  curvas:
+    - expr: "x"
+      etiqueta: 'y = x'
+      desde: -0.2
+      hasta: 1.3
+    - expr: "x^2"
+      etiqueta: 'y = x^2'
+      desde: -0.2
+      hasta: 1.15
+    - expr: "-x"
+      estilo: "referencia"
+      desde: 0
+      hasta: 1
+    - expr: "-x^2"
+      estilo: "referencia"
+      desde: 0
+      hasta: 1
+  regiones:
+    - arriba: "x"
+      abajo: "x^2"
+      desde: 0
+      hasta: 1
+    - arriba: "-x^2"
+      abajo: "-x"
+      desde: 0
+      hasta: 1
+      estilo: "secundaria"
+  descripcion: "La región entre y = x e y = x² en [0, 1] (arriba) gira alrededor del eje x; su reflejo (abajo) completa el corte del sólido: cada sección vertical es una arandela de radio exterior x y radio interior x²."
 ---
 
 ## Enunciado

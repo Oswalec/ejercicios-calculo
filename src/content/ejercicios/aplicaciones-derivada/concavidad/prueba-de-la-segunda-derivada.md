@@ -5,6 +5,21 @@ seccion: "concavidad"
 dificultad: "basico"
 metodo: "Prueba de la segunda derivada"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-2.5, 3.5]
+  y: [-25, 12]
+  curvas:
+    - expr: "2x^3 - 3x^2 - 12x"
+      etiqueta: 'f(x) = 2x^3 - 3x^2 - 12x'
+  puntos:
+    - x: -1
+      y: 7
+      etiqueta: 'máx (−1, 7)'
+    - x: 2
+      y: -20
+      etiqueta: 'mín (2, −20)'
+  descripcion: "f(x) = 2x³ − 3x² − 12x tiene un máximo local en (−1, 7) y un mínimo local en (2, −20)."
 ---
 
 ## Enunciado

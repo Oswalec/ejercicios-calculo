@@ -5,6 +5,32 @@ seccion: "conceptos-fundamentales"
 dificultad: "intermedio"
 metodo: "Criterio de la recta vertical"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-8.5, 8.5]
+  y: [-5.3, 5.3]
+  curvas:
+    - expr: "sqrt(25 - x^2)"
+      etiqueta: 'y = \sqrt{25 - x^2}'
+      desde: -5
+      hasta: 5
+    - expr: "-sqrt(25 - x^2)"
+      etiqueta: 'y = -\sqrt{25 - x^2}'
+      estilo: "secundaria"
+      desde: -5
+      hasta: 5
+  segmentos:
+    - de: [3, -5.3]
+      a: [3, 5.3]
+      estilo: "referencia"
+  puntos:
+    - x: 3
+      y: 4
+      etiqueta: '(3, 4)'
+    - x: 3
+      y: -4
+      etiqueta: '(3, −4)'
+  descripcion: "La recta vertical x = 3 corta a la circunferencia x² + y² = 25 en dos puntos, (3, 4) y (3, −4): no es función de x. La semicircunferencia superior (verde) sí lo es."
 ---
 
 ## Enunciado

@@ -5,6 +5,19 @@ seccion: "limites-laterales"
 dificultad: "intermedio"
 metodo: "Análisis del dominio y simplificación de radicales"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [-5, 5]
+  y: [-3, 2]
+  curvas:
+    - expr: "(x - 1)/sqrt(x^2 - 1)"
+      etiqueta: 'f(x) = \dfrac{x - 1}{\sqrt{x^2 - 1}}'
+  puntos:
+    - x: 1
+      y: 0
+      etiqueta: '(1, 0)'
+      abierto: true
+  descripcion: "La función solo existe para |x| > 1; a la derecha de x = 1 la gráfica parte de (1, 0). Por la izquierda de 1 no hay puntos del dominio cercanos."
 ---
 
 ## Enunciado

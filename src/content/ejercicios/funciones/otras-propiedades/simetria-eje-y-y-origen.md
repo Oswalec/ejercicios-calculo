@@ -5,6 +5,16 @@ seccion: "otras-propiedades"
 dificultad: "basico"
 metodo: "Criterios f(−x) = f(x) y f(−x) = −f(x)"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-5, 5]
+  y: [-1.5, 1.5]
+  curvas:
+    - expr: "x^2/(x^4 + 1)"
+      etiqueta: 'f(x) = \dfrac{x^2}{x^4 + 1}'
+    - expr: "x^3/(x^2 + 4)"
+      etiqueta: 'g(x) = \dfrac{x^3}{x^2 + 4}'
+  descripcion: "La gráfica de f (verde) es un espejo respecto del eje y; la de g (ámbar) queda igual al girarla 180° alrededor del origen."
 ---
 
 ## Enunciado

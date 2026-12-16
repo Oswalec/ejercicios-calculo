@@ -5,6 +5,21 @@ seccion: "rango"
 dificultad: "basico"
 metodo: "Propiedad |u| ≥ 0"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 6]
+  y: [-0.5, 8]
+  curvas:
+    - expr: "abs(x - 2) + 3"
+      etiqueta: 'f(x) = |x - 2| + 3'
+    - expr: "3"
+      etiqueta: 'y = 3'
+      estilo: "referencia"
+  puntos:
+    - x: 2
+      y: 3
+      etiqueta: '(2, 3)'
+  descripcion: "La «V» de |x − 2| + 3 tiene su punto más bajo en (2, 3) y sube sin límite: el rango es [3, ∞)."
 ---
 
 ## Enunciado

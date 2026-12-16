@@ -5,6 +5,16 @@ seccion: "fundamentos"
 dificultad: "intermedio"
 metodo: "Primitivas de una misma función difieren en una constante"
 orden: 5
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 6.5]
+  y: [-1.5, 1.5]
+  curvas:
+    - expr: "sen(x)^2"
+      etiqueta: 'F(x) = \operatorname{sen}^2 x'
+    - expr: "-cos(x)^2"
+      etiqueta: 'G(x) = -\cos^2 x'
+  descripcion: "F y G tienen la misma forma: G es F desplazada 1 unidad hacia abajo, porque F − G = sen²x + cos²x = 1. Por eso sus derivadas coinciden."
 ---
 
 ## Enunciado

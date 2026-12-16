@@ -5,6 +5,18 @@ seccion: "fundamentos"
 dificultad: "basico"
 metodo: "Integración y condición inicial"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-2.5, 2.5]
+  y: [-2, 14]
+  curvas:
+    - expr: "2x^3 - 4x + 7"
+      etiqueta: 'f(x) = 2x^3 - 4x + 7'
+  puntos:
+    - x: 1
+      y: 5
+      etiqueta: '(1, 5)'
+  descripcion: "Gráfica de f(x) = 2x³ − 4x + 7: de todas las primitivas de 6x² − 4, es la única que pasa por (1, 5)."
 ---
 
 ## Enunciado

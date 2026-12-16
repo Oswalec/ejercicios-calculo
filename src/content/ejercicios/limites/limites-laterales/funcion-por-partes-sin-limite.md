@@ -5,6 +5,28 @@ seccion: "limites-laterales"
 dificultad: "basico"
 metodo: "Cálculo de límites laterales"
 orden: 2
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 4]
+  y: [-2, 12]
+  curvas:
+    - expr: "2x + 1"
+      etiqueta: 'y = 2x + 1'
+      desde: -1
+      hasta: 2
+    - expr: "x^2 - 1"
+      etiqueta: 'y = x^2 - 1'
+      desde: 2
+      hasta: 4
+  puntos:
+    - x: 2
+      y: 5
+      etiqueta: '(2, 5)'
+      abierto: true
+    - x: 2
+      y: 3
+      etiqueta: '(2, 3)'
+  descripcion: "En x = 2 la gráfica salta: por la izquierda se acerca a 5 (hueco) y por la derecha a 3 (punto lleno, f(2) = 3); el límite no existe."
 ---
 
 ## Enunciado

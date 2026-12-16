@@ -5,6 +5,21 @@ seccion: "rango"
 dificultad: "basico"
 metodo: "Completación de cuadrados"
 orden: 3
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 5]
+  y: [-8, 7]
+  curvas:
+    - expr: "-2x^2 + 8x - 3"
+      etiqueta: 'f(x) = -2x^2 + 8x - 3'
+    - expr: "5"
+      etiqueta: 'y = 5'
+      estilo: "referencia"
+  puntos:
+    - x: 2
+      y: 5
+      etiqueta: '(2, 5)'
+  descripcion: "La parábola −2x² + 8x − 3 abre hacia abajo con vértice (2, 5): ningún valor supera 5, así que el rango es (−∞, 5]."
 ---
 
 ## Enunciado

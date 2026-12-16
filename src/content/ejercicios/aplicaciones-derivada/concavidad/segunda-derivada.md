@@ -5,6 +5,21 @@ seccion: "concavidad"
 dificultad: "intermedio"
 metodo: "Signo de la segunda derivada"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [-3, 3]
+  y: [-10, 6]
+  curvas:
+    - expr: "x^4 - 6x^2"
+      etiqueta: 'f(x) = x^4 - 6x^2'
+  puntos:
+    - x: -1
+      y: -5
+      etiqueta: '(−1, −5)'
+    - x: 1
+      y: -5
+      etiqueta: '(1, −5)'
+  descripcion: "f(x) = x⁴ − 6x² cambia de concavidad en x = −1 y x = 1 (puntos de inflexión, ambos con y = −5)."
 ---
 
 ## Enunciado

@@ -5,6 +5,18 @@ seccion: "concavidad"
 dificultad: "avanzado"
 metodo: "Cambio de signo de f'' alrededor de un punto"
 orden: 6
+grafica:
+  ubicacion: "solucion"
+  x: [-3, 3]
+  y: [-2, 2]
+  curvas:
+    - expr: "cbrt(x)"
+      etiqueta: 'f(x) = \sqrt[3]{x}'
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+  descripcion: "La gráfica de ∛x cambia de cóncava hacia arriba a cóncava hacia abajo en el origen, donde su tangente es vertical."
 ---
 
 ## Enunciado

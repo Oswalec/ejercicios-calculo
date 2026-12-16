@@ -5,6 +5,21 @@ seccion: "crecimiento"
 dificultad: "basico"
 metodo: "Prueba de la primera derivada"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [-5, 5]
+  y: [-0.8, 0.8]
+  curvas:
+    - expr: "x/(x^2 + 1)"
+      etiqueta: 'f(x) = \dfrac{x}{x^2 + 1}'
+  puntos:
+    - x: -1
+      y: -0.5
+      etiqueta: '(−1, −1/2)'
+    - x: 1
+      y: 0.5
+      etiqueta: '(1, 1/2)'
+  descripcion: "f(x) = x/(x² + 1) tiene un mínimo local en (−1, −1/2) y un máximo local en (1, 1/2), y tiende a 0 en ambos extremos."
 ---
 
 ## Enunciado

@@ -5,6 +5,28 @@ seccion: "funciones-inversas"
 dificultad: "intermedio"
 metodo: "Completación de cuadrados y elección de la raíz según el dominio"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-4, 10]
+  y: [-3.5, 5.2]
+  curvas:
+    - expr: "x^2 - 4x + 1"
+      etiqueta: 'f(x) = x^2 - 4x + 1,\ x \ge 2'
+      desde: 2
+    - expr: "2 + sqrt(x + 3)"
+      etiqueta: 'f^{-1}(x) = 2 + \sqrt{x + 3}'
+      desde: -3
+    - expr: "x"
+      etiqueta: 'y = x'
+      estilo: "referencia"
+  puntos:
+    - x: 2
+      y: -3
+      etiqueta: '(2, −3)'
+    - x: -3
+      y: 2
+      etiqueta: '(−3, 2)'
+  descripcion: "La rama derecha de la parábola, x ≥ 2, y su inversa 2 + √(x + 3) son simétricas respecto de y = x; (2, −3) y (−3, 2) se corresponden."
 ---
 
 ## Enunciado

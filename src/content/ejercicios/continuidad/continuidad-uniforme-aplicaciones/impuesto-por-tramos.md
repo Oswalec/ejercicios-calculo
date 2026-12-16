@@ -5,6 +5,27 @@ seccion: "continuidad-uniforme-aplicaciones"
 dificultad: "basico"
 metodo: "Continuidad en el cambio de tramo"
 orden: 10
+grafica:
+  ubicacion: "solucion"
+  x: [0, 10000]
+  y: [0, 1400]
+  curvas:
+    - expr: "0.08x"
+      etiqueta: 'I(x)'
+      desde: 0
+      hasta: 5000
+    - expr: "400 + 0.14(x - 5000)"
+      estilo: "principal"
+      desde: 5000
+      hasta: 10000
+  puntos:
+    - x: 5000
+      y: 400
+      etiqueta: '(5000, 400)'
+    - x: 8000
+      y: 820
+      etiqueta: '(8000, 820)'
+  descripcion: "Los dos tramos del impuesto se unen en (5000, 400), sin salto; para un ingreso de 8000 el impuesto es 820."
 ---
 
 ## Enunciado

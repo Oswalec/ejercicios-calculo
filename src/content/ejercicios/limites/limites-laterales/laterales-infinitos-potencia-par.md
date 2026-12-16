@@ -5,6 +5,18 @@ seccion: "limites-laterales"
 dificultad: "basico"
 metodo: "Análisis del signo"
 orden: 10
+grafica:
+  ubicacion: "solucion"
+  x: [-7, 1]
+  y: [-1, 10]
+  curvas:
+    - expr: "2/(x + 3)^2"
+      etiqueta: 'f(x) = \dfrac{2}{(x + 3)^2}'
+  segmentos:
+    - de: [-3, -1]
+      a: [-3, 10]
+      estilo: "referencia"
+  descripcion: "Cerca de x = −3 (asíntota punteada), 2/(x + 3)² crece sin límite por ambos lados."
 ---
 
 ## Enunciado

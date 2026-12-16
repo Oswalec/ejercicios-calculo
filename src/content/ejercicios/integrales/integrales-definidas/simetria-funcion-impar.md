@@ -5,6 +5,22 @@ seccion: "integrales-definidas"
 dificultad: "basico"
 metodo: "Propiedad de simetría para funciones impares"
 orden: 9
+grafica:
+  ubicacion: "solucion"
+  x: [-2.5, 2.5]
+  y: [-35, 35]
+  curvas:
+    - expr: "x^3 cos(x) + x^5"
+      etiqueta: 'y = x^3\cos x + x^5'
+  regiones:
+    - arriba: "x^3 cos(x) + x^5"
+      desde: 0
+      hasta: 2
+    - arriba: "x^3 cos(x) + x^5"
+      desde: -2
+      hasta: 0
+      estilo: "secundaria"
+  descripcion: "El integrando es impar: el área sobre el eje en [0, 2] es igual al área bajo el eje en [−2, 0]; se cancelan y la integral vale 0."
 ---
 
 ## Enunciado

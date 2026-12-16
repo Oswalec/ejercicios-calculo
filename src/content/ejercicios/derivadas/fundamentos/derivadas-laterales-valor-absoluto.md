@@ -5,6 +5,18 @@ seccion: "fundamentos"
 dificultad: "intermedio"
 metodo: "Derivadas laterales por definición"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-2, 2]
+  y: [-0.5, 2]
+  curvas:
+    - expr: "abs(x)"
+      etiqueta: 'f(x) = |x|'
+  puntos:
+    - x: 0
+      y: 0
+      etiqueta: '(0, 0)'
+  descripcion: "|x| tiene un pico en el origen: la pendiente es −1 a la izquierda y 1 a la derecha."
 ---
 
 ## Enunciado

@@ -5,6 +5,32 @@ seccion: "funciones-inversas"
 dificultad: "basico"
 metodo: "Prueba de la recta horizontal"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [-3, 3]
+  y: [-1, 6]
+  curvas:
+    - expr: "x^2"
+      etiqueta: 'y = x^2,\ x \ge 0'
+      estilo: "principal"
+      desde: 0
+      hasta: 3
+    - expr: "x^2"
+      etiqueta: 'y = x^2,\ x < 0'
+      estilo: "secundaria"
+      desde: -3
+      hasta: 0
+    - expr: "4"
+      etiqueta: 'y = 4'
+      estilo: "referencia"
+  puntos:
+    - x: -2
+      y: 4
+      etiqueta: '(−2, 4)'
+    - x: 2
+      y: 4
+      etiqueta: '(2, 4)'
+  descripcion: "La recta horizontal y = 4 corta a y = x² en dos puntos, (−2, 4) y (2, 4): en ℝ no es inyectiva. La rama x ≥ 0 (verde) sí pasa la prueba."
 ---
 
 ## Enunciado

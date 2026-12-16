@@ -5,6 +5,25 @@ seccion: "implicita-y-otras-tecnicas"
 dificultad: "intermedio"
 metodo: "Fórmula dy/dx = (dy/dt)/(dx/dt)"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 6]
+  y: [-4, 4]
+  curvas:
+    - expr: "x sqrt(x) - 3sqrt(x)"
+      etiqueta: 'x = t^2,\ y = t^3 - 3t'
+      desde: 0
+    - expr: "3sqrt(x) - x sqrt(x)"
+      estilo: "principal"
+      desde: 0
+    - expr: "2 + 2.25(x - 4)"
+      etiqueta: '\text{tangente en } t = 2'
+      estilo: "referencia"
+  puntos:
+    - x: 4
+      y: 2
+      etiqueta: '(4, 2)'
+  descripcion: "La curva x = t², y = t³ − 3t (no es gráfica de una función de x); en t = 2 pasa por (4, 2) con tangente de pendiente 9/4."
 ---
 
 ## Enunciado

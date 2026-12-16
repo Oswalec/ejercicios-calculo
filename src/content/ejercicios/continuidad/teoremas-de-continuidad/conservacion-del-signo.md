@@ -5,6 +5,22 @@ seccion: "teoremas-de-continuidad"
 dificultad: "intermedio"
 metodo: "Teorema de conservación del signo y cálculo de un δ explícito"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [0.8, 2]
+  y: [-1.5, 2]
+  curvas:
+    - expr: "x^2 - 2"
+      etiqueta: 'f(x) = x^2 - 2'
+  regiones:
+    - arriba: "x^2 - 2"
+      desde: 1.42
+      hasta: 1.58
+  puntos:
+    - x: 1.5
+      y: 0.25
+      etiqueta: '(1.5, 0.25)'
+  descripcion: "Como f(1.5) = 0.25 > 0, f sigue siendo positiva en todo un intervalo alrededor de 1.5; la franja sombreada es (1.42, 1.58)."
 ---
 
 ## Enunciado

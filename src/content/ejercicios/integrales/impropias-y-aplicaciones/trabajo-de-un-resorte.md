@@ -5,6 +5,23 @@ seccion: "impropias-y-aplicaciones"
 dificultad: "intermedio"
 metodo: "Trabajo como integral de una fuerza variable"
 orden: 10
+grafica:
+  x: [-0.05, 0.4]
+  y: [-8, 80]
+  curvas:
+    - expr: "200x"
+      etiqueta: 'F(x) = 200x'
+      desde: 0
+      hasta: 0.4
+  regiones:
+    - arriba: "200x"
+      desde: 0
+      hasta: 0.3
+  puntos:
+    - x: 0.3
+      y: 60
+      etiqueta: '(0.3, 60)'
+  descripcion: "La fuerza F(x) = 200x crece linealmente con el estiramiento x (en metros); el trabajo es el área sombreada bajo la recta entre x = 0 y x = 0.3."
 ---
 
 ## Enunciado

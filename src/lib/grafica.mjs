@@ -162,10 +162,13 @@ const t = (value) => ({ type: "text", value });
 const r = (n) => Math.round(n * 100) / 100;
 
 function pasoDeMarcas(rango) {
-  for (const paso of [0.5, 1, 2, 5, 10, 20, 50, 100]) {
-    if (rango / paso <= 12) return paso;
+  for (const paso of [
+    0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000,
+  ]) {
+    // Pasos menores que 0.5 solo si dejan pocas marcas (etiquetas legibles).
+    if (rango / paso <= (paso < 0.5 ? 8 : 12)) return paso;
   }
-  return 100;
+  return 2000;
 }
 
 function formatear(n) {
@@ -188,12 +191,18 @@ export function construirGrafica(spec) {
   const id = `g${Math.abs(hash(JSON.stringify(spec)))}`;
 
   const fondo = [];
+  const conEjes = spec.ejes !== false;
   // Cuadrícula y marcas.
   const pasoX = pasoDeMarcas(xmax - xmin);
   const pasoY = pasoDeMarcas(ymax - ymin);
+  let anchoEtiquetasY = 0;
   const ejeY = xmin <= 0 && 0 <= xmax ? px(0) : px(xmin);
   const ejeX = ymin <= 0 && 0 <= ymax ? py(0) : py(ymin);
-  for (let x = Math.ceil(xmin / pasoX) * pasoX; x <= xmax + 1e-9; x += pasoX) {
+  for (
+    let x = Math.ceil(xmin / pasoX) * pasoX;
+    conEjes && x <= xmax + 1e-9;
+    x += pasoX
+  ) {
     fondo.push(
       h("line", {
         className: ["cuadricula"],
@@ -218,7 +227,11 @@ export function construirGrafica(spec) {
       );
     }
   }
-  for (let y = Math.ceil(ymin / pasoY) * pasoY; y <= ymax + 1e-9; y += pasoY) {
+  for (
+    let y = Math.ceil(ymin / pasoY) * pasoY;
+    conEjes && y <= ymax + 1e-9;
+    y += pasoY
+  ) {
     fondo.push(
       h("line", {
         className: ["cuadricula"],
@@ -229,12 +242,14 @@ export function construirGrafica(spec) {
       }),
     );
     if (Math.abs(y) > 1e-9) {
+      // ~6.5 px por carácter a 12 px: sirve para ensanchar el lienzo si hace falta.
+      anchoEtiquetasY = Math.max(anchoEtiquetasY, formatear(y).length * 6.5);
       fondo.push(
         h(
           "text",
           {
             className: ["marca"],
-            x: r(Math.max(ejeY - 5, 12)),
+            x: r(ejeY - 5),
             y: r(py(y) + 4),
             textAnchor: "end",
           },
@@ -244,36 +259,27 @@ export function construirGrafica(spec) {
     }
   }
   // Ejes.
-  fondo.push(
-    h("line", {
-      className: ["eje"],
-      x1: MARGEN,
-      y1: r(ejeX),
-      x2: ANCHO - MARGEN,
-      y2: r(ejeX),
-    }),
-  );
-  fondo.push(
-    h("line", {
-      className: ["eje"],
-      x1: r(ejeY),
-      y1: MARGEN,
-      x2: r(ejeY),
-      y2: ALTO - MARGEN,
-    }),
-  );
-  fondo.push(
-    h(
-      "text",
-      { className: ["nombre-eje"], x: ANCHO - MARGEN + 4, y: r(ejeX + 4) },
-      [t("x")],
-    ),
-  );
-  fondo.push(
-    h("text", { className: ["nombre-eje"], x: r(ejeY + 6), y: MARGEN - 10 }, [
-      t("y"),
-    ]),
-  );
+  if (conEjes) dibujarEjes(fondo, ejeX, ejeY);
+
+  // Regiones sombreadas: van debajo de las curvas.
+  const regiones = (spec.regiones ?? []).map((region) => {
+    const arriba = compilarExpresion(region.arriba);
+    const abajo = compilarExpresion(region.abajo ?? "0");
+    const borde = [];
+    const vuelta = [];
+    for (let i = 0; i <= MUESTRAS; i++) {
+      const x = region.desde + ((region.hasta - region.desde) * i) / MUESTRAS;
+      const y1 = limitar(arriba(x), ymin, ymax);
+      const y2 = limitar(abajo(x), ymin, ymax);
+      if (y1 === null || y2 === null) continue;
+      borde.push(`${borde.length === 0 ? "M" : "L"}${r(px(x))} ${r(py(y1))}`);
+      vuelta.unshift(`L${r(px(x))} ${r(py(y2))}`);
+    }
+    return h("path", {
+      className: ["region", `region--${region.estilo ?? "principal"}`],
+      d: `${borde.join(" ")} ${vuelta.join(" ")} Z`,
+    });
+  });
 
   // Curvas: se cortan donde la función no existe o salta (asíntotas).
   const curvas = [];
@@ -286,11 +292,12 @@ export function construirGrafica(spec) {
     const f = compilarExpresion(curva.expr);
     const desde = curva.desde ?? xmin;
     const hasta = curva.hasta ?? xmax;
+    const muestras = curva.muestras ?? MUESTRAS;
     const tramos = [];
     let actual = [];
     let anterior = null;
-    for (let i = 0; i <= MUESTRAS; i++) {
-      const x = desde + ((hasta - desde) * i) / MUESTRAS;
+    for (let i = 0; i <= muestras; i++) {
+      const x = desde + ((hasta - desde) * i) / muestras;
       const y = f(x);
       const valido =
         Number.isFinite(y) && y > ymin - margenY && y < ymax + margenY;
@@ -326,6 +333,31 @@ export function construirGrafica(spec) {
     }
   });
 
+  // Segmentos rectos (esquemas geométricos, rectángulos de Riemann…).
+  for (const seg of spec.segmentos ?? []) {
+    const estilo = seg.estilo ?? "principal";
+    curvas.push(
+      h("path", {
+        className: ["curva", `curva--${estilo}`],
+        d: `M${r(px(seg.de[0]))} ${r(py(seg.de[1]))} L${r(px(seg.a[0]))} ${r(py(seg.a[1]))}`,
+      }),
+    );
+  }
+
+  // Rótulos libres (medidas y nombres en un esquema).
+  const textos = (spec.textos ?? []).map((rotulo) =>
+    h(
+      "text",
+      {
+        className: ["rotulo"],
+        x: r(px(rotulo.x)),
+        y: r(py(rotulo.y) + 4),
+        textAnchor: "middle",
+      },
+      [t(rotulo.texto)],
+    ),
+  );
+
   // Puntos destacados.
   const puntos = (spec.puntos ?? []).flatMap((punto) => {
     const nodos = [
@@ -353,11 +385,13 @@ export function construirGrafica(spec) {
     return nodos;
   });
 
+  // Si las etiquetas del eje y no caben a la izquierda, se amplía el lienzo.
+  const izquierda = Math.ceil(Math.max(0, anchoEtiquetasY - (ejeY - 7)));
   const svg = h(
     "svg",
     {
       className: ["grafica-svg"],
-      viewBox: `0 0 ${ANCHO} ${ALTO}`,
+      viewBox: `${-izquierda} 0 ${ANCHO + izquierda} ${ALTO}`,
       role: "img",
       ariaLabelledBy: `${id}-desc`,
     },
@@ -373,7 +407,8 @@ export function construirGrafica(spec) {
         ]),
       ]),
       ...fondo,
-      h("g", { clipPath: `url(#${id}-area)` }, curvas),
+      h("g", { clipPath: `url(#${id}-area)` }, [...regiones, ...curvas]),
+      ...textos,
       ...puntos,
     ],
   );
@@ -389,6 +424,45 @@ export function construirGrafica(spec) {
     svg,
     h("figcaption", {}, pie),
   ]);
+}
+
+function dibujarEjes(fondo, ejeX, ejeY) {
+  fondo.push(
+    h("line", {
+      className: ["eje"],
+      x1: MARGEN,
+      y1: r(ejeX),
+      x2: ANCHO - MARGEN,
+      y2: r(ejeX),
+    }),
+  );
+  fondo.push(
+    h("line", {
+      className: ["eje"],
+      x1: r(ejeY),
+      y1: MARGEN,
+      x2: r(ejeY),
+      y2: ALTO - MARGEN,
+    }),
+  );
+  fondo.push(
+    h(
+      "text",
+      { className: ["nombre-eje"], x: ANCHO - MARGEN + 4, y: r(ejeX + 4) },
+      [t("x")],
+    ),
+  );
+  fondo.push(
+    h("text", { className: ["nombre-eje"], x: r(ejeY + 6), y: MARGEN - 10 }, [
+      t("y"),
+    ]),
+  );
+}
+
+// Recorta y a la ventana; null si la función no existe ahí.
+function limitar(y, ymin, ymax) {
+  if (!Number.isFinite(y)) return null;
+  return Math.min(Math.max(y, ymin), ymax);
 }
 
 function hash(texto) {

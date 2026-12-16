@@ -5,6 +5,29 @@ seccion: "limites-laterales"
 dificultad: "intermedio"
 metodo: "Definición del valor absoluto y límites laterales"
 orden: 4
+grafica:
+  ubicacion: "solucion"
+  x: [-1, 7]
+  y: [-0.5, 0.5]
+  curvas:
+    - expr: "-1/(x + 3)"
+      etiqueta: 'y = \dfrac{|x - 3|}{x^2 - 9}'
+      desde: -1
+      hasta: 3
+    - expr: "1/(x + 3)"
+      estilo: "principal"
+      desde: 3
+      hasta: 7
+  puntos:
+    - x: 3
+      y: -0.1667
+      etiqueta: '−1/6'
+      abierto: true
+    - x: 3
+      y: 0.1667
+      etiqueta: '1/6'
+      abierto: true
+  descripcion: "Para x < 3 la función vale −1/(x + 3) y para x > 3 vale 1/(x + 3): en x = 3 se acerca a −1/6 por la izquierda y a 1/6 por la derecha."
 ---
 
 ## Enunciado

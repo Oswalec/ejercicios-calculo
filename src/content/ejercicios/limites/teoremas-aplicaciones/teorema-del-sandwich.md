@@ -5,6 +5,20 @@ seccion: "teoremas-aplicaciones"
 dificultad: "avanzado"
 metodo: "Teorema del encaje"
 orden: 1
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 0.5]
+  y: [-0.3, 0.3]
+  curvas:
+    - expr: "x^2 sen(1/x)"
+      muestras: 3000
+      etiqueta: 'y = x^2\operatorname{sen}\left(\tfrac{1}{x}\right)'
+    - expr: "x^2"
+      etiqueta: 'y = \pm x^2'
+      estilo: "referencia"
+    - expr: "-x^2"
+      estilo: "referencia"
+  descripcion: "x² sen(1/x) oscila entre las parábolas y = x² e y = −x² (punteadas), que se cierran en el origen: el límite es 0."
 ---
 
 ## Enunciado

@@ -5,6 +5,18 @@ seccion: "limites-infinitos"
 dificultad: "intermedio"
 metodo: "Análisis del signo del coseno"
 orden: 7
+grafica:
+  ubicacion: "solucion"
+  x: [-0.5, 4.5]
+  y: [-6, 6]
+  curvas:
+    - expr: "tan(x)"
+      etiqueta: 'y = \tan x'
+  segmentos:
+    - de: [1.570796, -6]
+      a: [1.570796, 6]
+      estilo: "referencia"
+  descripcion: "tan x sube a +∞ por la izquierda de π/2 y viene de −∞ por la derecha; x = π/2 es una asíntota vertical."
 ---
 
 ## Enunciado
