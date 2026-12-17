@@ -17,10 +17,24 @@ $$
 
 ## Solución
 
-1. Al sustituir $x = 3$: numerador $\sqrt{4} - 2 = 0$ y denominador $9 - 9 = 0$. Es una indeterminación $\frac{0}{0}$.
-2. Racionalizamos el numerador: $\sqrt{x + 1} - 2 = \frac{(x + 1) - 4}{\sqrt{x + 1} + 2} = \frac{x - 3}{\sqrt{x + 1} + 2}$.
-3. Factorizamos el denominador: $x^2 - 9 = (x - 3)(x + 3)$.
-4. Para $x \neq 3$: $\frac{x - 3}{\left(\sqrt{x + 1} + 2\right)(x - 3)(x + 3)} = \frac{1}{\left(\sqrt{x + 1} + 2\right)(x + 3)}$.
-5. Sustituimos $x = 3$: $\frac{1}{(2 + 2)(3 + 3)} = \frac{1}{24}$.
+1. **Sustitución directa**: numerador $\sqrt{4} - 2 = 0$ y denominador $9 - 9 = 0$. Es $\frac{0}{0}$.
+2. **Racionalizamos el numerador** (conjugado $\sqrt{x + 1} + 2$):
+
+   $$
+   \sqrt{x + 1} - 2 = \frac{(x + 1) - 4}{\sqrt{x + 1} + 2} = \frac{x - 3}{\sqrt{x + 1} + 2}
+   $$
+
+3. **Factorizamos el denominador**: $x^2 - 9 = (x - 3)(x + 3)$.
+4. **Simplificamos** $x - 3$, para $x \neq 3$:
+
+   $$
+   \frac{x - 3}{\left(\sqrt{x + 1} + 2\right)(x - 3)(x + 3)} = \frac{1}{\left(\sqrt{x + 1} + 2\right)(x + 3)}
+   $$
+
+5. **Sustituimos**:
+
+   $$
+   \frac{1}{(2 + 2)(3 + 3)} = \frac{1}{24}
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to 3} \frac{\sqrt{x + 1} - 2}{x^2 - 9} = \frac{1}{24}$

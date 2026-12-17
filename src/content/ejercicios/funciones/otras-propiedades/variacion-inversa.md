@@ -13,9 +13,26 @@ A temperatura constante, la presión $P$ de un gas es inversamente proporcional 
 
 ## Solución
 
-1. Variación inversa significa $P = \frac{k}{V}$, es decir, $PV = k$ constante.
-2. Con los datos: $k = 200 \cdot 3 = 600$ (kPa·L).
-3. El modelo es $P(V) = \frac{600}{V}$, con $V > 0$.
-4. Para $V = 5$: $P = \frac{600}{5} = 120$. Al aumentar el volumen, la presión disminuye.
+1. **Modelo**: variación inversa significa
+
+   $$
+   P = \frac{k}{V} \iff PV = k
+   $$
+
+   con $k$ constante.
+2. **Hallamos $k$** con los datos:
+
+   $$
+   k = 200 \cdot 3 = 600 \ \text{kPa·L}
+   $$
+
+3. **Modelo concreto**: $P(V) = \frac{600}{V}$, con $V > 0$.
+4. **Evaluamos** en $V = 5$:
+
+   $$
+   P = \frac{600}{5} = 120 \ \text{kPa}
+   $$
+
+5. **Comprobación**: $120 \cdot 5 = 600 = 200 \cdot 3$. Al aumentar el volumen, la presión disminuye.
 
 **Resultado final:** $P(V) = \dfrac{600}{V}$; con $V = 5$ L la presión es $120$ kPa.

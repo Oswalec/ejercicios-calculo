@@ -17,9 +17,20 @@ $$
 
 ## Solución
 
-1. La base tiende a $1$ y el exponente a $\infty$: es una indeterminación del tipo $1^{\infty}$. Usaremos el límite notable $\displaystyle \lim_{u \to \infty} \left(1 + \frac{1}{u}\right)^{u} = e$.
-2. Hacemos el cambio $\frac{3}{x} = \frac{1}{u}$, es decir, $x = 3u$. Cuando $x \to \infty$, también $u \to \infty$.
-3. Reescribimos la expresión: $\left(1 + \frac{3}{x}\right)^{x} = \left(1 + \frac{1}{u}\right)^{3u} = \left[\left(1 + \frac{1}{u}\right)^{u}\right]^{3}$.
-4. Como la función $t \mapsto t^3$ es continua, el límite es $\left[\displaystyle \lim_{u \to \infty} \left(1 + \frac{1}{u}\right)^{u}\right]^{3} = e^{3}$.
+1. **Tipo**: la base tiende a $1$ y el exponente a $\infty$: indeterminación $1^{\infty}$.
+2. **Límite notable** del número $e$:
+
+   $$
+   \lim_{u \to \infty} \left(1 + \frac{1}{u}\right)^{u} = e
+   $$
+
+3. **Cambio de variable** para que aparezca $\frac{1}{u}$: $\frac{3}{x} = \frac{1}{u}$, es decir, $x = 3u$. Cuando $x \to \infty$, $u \to \infty$.
+4. **Reescribimos**:
+
+   $$
+   \left(1 + \frac{3}{x}\right)^{x} = \left(1 + \frac{1}{u}\right)^{3u} = \left[\left(1 + \frac{1}{u}\right)^{u}\right]^{3}
+   $$
+
+5. **Pasamos al límite** (la función $t \mapsto t^3$ es continua): $e^{3}$. Regla: $\left(1 + \frac{k}{x}\right)^{x} \to e^{k}$.
 
 **Resultado final:** $\displaystyle \lim_{x \to \infty} \left(1 + \frac{3}{x}\right)^{x} = e^{3}$

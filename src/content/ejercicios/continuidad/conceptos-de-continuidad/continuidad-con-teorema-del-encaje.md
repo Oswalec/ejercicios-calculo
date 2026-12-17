@@ -44,9 +44,19 @@ Demuestra que $f$ es continua en $x = 0$.
 
 ## Solución
 
-1. Condición (i): $f(0) = 0$.
-2. Condición (ii): como $\left|\operatorname{sen}\left(\frac{1}{x}\right)\right| \le 1$, para $x \neq 0$ se cumple $0 \le |f(x)| \le |x|$, es decir, $-|x| \le f(x) \le |x|$.
-3. Como $\displaystyle \lim_{x \to 0} (-|x|) = \lim_{x \to 0} |x| = 0$, por el teorema del encaje $\displaystyle \lim_{x \to 0} f(x) = 0$.
-4. Condición (iii): $\displaystyle \lim_{x \to 0} f(x) = 0 = f(0)$.
+1. **Definición**: $f$ es continua en $a$ si se cumplen las tres condiciones
+
+   $$
+   \text{(i) } f(a) \text{ existe}, \qquad \text{(ii) } \lim_{x \to a} f(x) \text{ existe}, \qquad \text{(iii) } \lim_{x \to a} f(x) = f(a)
+   $$
+2. **Condición (i)**: $f(0) = 0$.
+3. **Condición (ii)**: como $\left|\operatorname{sen}\left(\frac{1}{x}\right)\right| \le 1$, para $x \neq 0$,
+
+   $$
+   |f(x)| = |x| \cdot \left|\operatorname{sen}\left(\frac{1}{x}\right)\right| \le |x| \implies -|x| \le f(x) \le |x|
+   $$
+
+   Las cotas tienden a $0$, así que por el teorema del encaje $\lim_{x \to 0} f(x) = 0$.
+4. **Condición (iii)**: $\lim_{x \to 0} f(x) = 0 = f(0)$. Se cumplen las tres.
 
 **Resultado final:** $f$ es continua en $x = 0$.

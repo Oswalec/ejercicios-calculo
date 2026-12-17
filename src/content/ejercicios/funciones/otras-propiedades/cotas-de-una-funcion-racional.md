@@ -13,9 +13,24 @@ Demuestra que $f(x) = \dfrac{3x}{x^2 + 1}$ está acotada y halla sus valores má
 
 ## Solución
 
-1. Para todo $x$: $(|x| - 1)^2 \ge 0$, es decir, $x^2 - 2|x| + 1 \ge 0$, o sea $x^2 + 1 \ge 2|x|$.
-2. Como $x^2 + 1 > 0$: $|f(x)| = \frac{3|x|}{x^2 + 1} \le \frac{3|x|}{2|x|} = \frac{3}{2}$ para $x \neq 0$. Para $x = 0$, $f(0) = 0$.
-3. Por lo tanto $-\frac{3}{2} \le f(x) \le \frac{3}{2}$ para todo $x$: $f$ está acotada.
-4. La igualdad del paso 1 ocurre cuando $|x| = 1$: $f(1) = \frac{3}{2}$ y $f(-1) = -\frac{3}{2}$. Esos son el máximo y el mínimo.
+1. **Desigualdad auxiliar**: todo cuadrado es no negativo, así que
+
+   $$
+   (|x| - 1)^2 \ge 0 \implies x^2 - 2|x| + 1 \ge 0 \implies x^2 + 1 \ge 2|x|
+   $$
+
+2. **Acotamos $|f(x)|$** para $x \neq 0$, usando el paso 1 en el denominador:
+
+   $$
+   |f(x)| = \frac{3|x|}{x^2 + 1} \le \frac{3|x|}{2|x|} = \frac{3}{2}
+   $$
+
+   Para $x = 0$, $f(0) = 0$, que también cumple la cota.
+3. **Conclusión**: $-\frac{3}{2} \le f(x) \le \frac{3}{2}$ para todo $x$, así que $f$ está acotada.
+4. **Máximo y mínimo**: la igualdad del paso 1 ocurre cuando $|x| = 1$:
+
+   $$
+   f(1) = \frac{3}{2}, \qquad f(-1) = -\frac{3}{2}
+   $$
 
 **Resultado final:** $-\dfrac{3}{2} \le f(x) \le \dfrac{3}{2}$; máximo $\dfrac{3}{2}$ en $x = 1$ y mínimo $-\dfrac{3}{2}$ en $x = -1$.

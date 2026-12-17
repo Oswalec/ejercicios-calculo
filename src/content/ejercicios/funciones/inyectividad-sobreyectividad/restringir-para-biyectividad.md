@@ -13,9 +13,25 @@ Sea $f(x) = x^2 - 4x + 3$. Elige un dominio que contenga a $x = 5$ y un codomini
 
 ## Solución
 
-1. Completamos cuadrados: $f(x) = (x - 2)^2 - 1$. La parábola tiene vértice $(2, -1)$ y es simétrica respecto de $x = 2$, así que no es inyectiva en $\mathbb{R}$.
-2. Para que el dominio contenga a $x = 5$ tomamos la rama derecha, $[2, \infty)$. Allí, si $f(a) = f(b)$, entonces $(a - 2)^2 = (b - 2)^2$, y como $a - 2 \ge 0$ y $b - 2 \ge 0$, se obtiene $a - 2 = b - 2$, es decir, $a = b$. Es inyectiva.
-3. Rango en ese dominio: $(x - 2)^2 \ge 0$ toma todos los valores no negativos, así que $f(x) \ge -1$ y el rango es $[-1, \infty)$.
-4. Tomando como codominio el rango, $[-1, \infty)$, la función es sobreyectiva: dado $y \ge -1$, $x = 2 + \sqrt{y + 1}$ cumple $f(x) = y$.
+1. **Completamos cuadrados**:
+
+   $$
+   f(x) = x^2 - 4x + 3 = (x - 2)^2 - 1
+   $$
+
+   Vértice $(2, -1)$ y eje $x = 2$: en $\mathbb{R}$ no es inyectiva.
+2. **Dominio**: para que contenga a $x = 5$, tomamos la rama derecha, $[2, \infty)$.
+3. **Inyectiva en $[2, \infty)$**: si $f(a) = f(b)$, entonces $(a - 2)^2 = (b - 2)^2$. Como $a - 2 \ge 0$ y $b - 2 \ge 0$, al sacar raíz:
+
+   $$
+   a - 2 = b - 2 \implies a = b
+   $$
+
+4. **Codominio = rango**: $(x - 2)^2$ toma todos los valores $\ge 0$, así que $f(x) \ge -1$ y el rango es $[-1, \infty)$.
+5. **Sobreyectiva** sobre $[-1, \infty)$: dado $y \ge -1$, el valor $x = 2 + \sqrt{y + 1} \ge 2$ cumple
+
+   $$
+   f(x) = \left(\sqrt{y + 1}\right)^2 - 1 = y
+   $$
 
 **Resultado final:** $f\colon [2, \infty) \to [-1, \infty)$ es biyectiva.

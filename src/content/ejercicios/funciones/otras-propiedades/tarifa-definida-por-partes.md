@@ -37,9 +37,21 @@ Un estacionamiento cobra S/ 2 por las primeras 3 horas (o fracción) y S/ 0.50 p
 
 ## Solución
 
-1. Hay dos regímenes: hasta $3$ horas el costo es fijo; después se suma $0.50$ por cada hora que excede de $3$.
-2. Para $0 < t \le 3$: $C(t) = 2$. Para $t > 3$: las horas adicionales son $t - 3$, así que $C(t) = 2 + 0.5(t - 3)$.
-3. $C(2)$: como $2 \le 3$, $C(2) = 2$.
-4. $C(5)$: como $5 > 3$, $C(5) = 2 + 0.5(2) = 3$.
+1. **Dos regímenes**: hasta $3$ horas el costo es fijo; después se suma $0.50$ por cada hora que pasa de $3$.
+2. **Primer tramo**, $0 < t \le 3$: $C(t) = 2$.
+3. **Segundo tramo**, $t > 3$: las horas adicionales son $t - 3$, así que
+
+   $$
+   C(t) = 2 + 0.5(t - 3)
+   $$
+
+4. **Evaluaciones**, eligiendo el tramo según $t$:
+
+   | $t$ | Tramo | $C(t)$ |
+   | --- | --- | --- |
+   | $2$ | $0 < t \le 3$ | $2$ |
+   | $5$ | $t > 3$ | $2 + 0.5(2) = 3$ |
+
+5. **Continuidad en $t = 3$**: el segundo tramo da $2 + 0 = 2$, igual que el primero; no hay salto en el precio.
 
 **Resultado final:** $C(t) = \begin{cases} 2, & 0 < t \le 3 \\ 2 + 0.5(t - 3), & t > 3 \end{cases}$; $C(2) = 2$ y $C(5) = 3$ soles.

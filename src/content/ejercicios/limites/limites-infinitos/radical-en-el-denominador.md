@@ -17,9 +17,18 @@ $$
 
 ## Solución
 
-1. Dominio: el denominador exige $x^2 - 1 > 0$, es decir, $|x| > 1$. Cerca de $1$ la función solo existe para $x > 1$, por eso el límite es por la derecha.
-2. Cuando $x \to 1^+$: el numerador tiende a $2 > 0$.
-3. El denominador $\sqrt{x^2 - 1}$ es positivo y tiende a $0$, porque $x^2 - 1 \to 0^+$.
-4. Un número positivo entre una cantidad positiva que tiende a $0$ crece sin cota: el límite es $+\infty$.
+1. **Dominio**: el denominador exige $x^2 - 1 > 0$, es decir, $x < -1$ o $x > 1$. Cerca de $1$ la función solo existe a la derecha.
+2. **Numerador**: $x + 1 \to 2 > 0$.
+3. **Denominador**: como $x^2 - 1 \to 0^+$, la raíz es positiva y tiende a $0$:
+
+   $$
+   \sqrt{x^2 - 1} \to 0^+
+   $$
+
+4. **Cociente**: $\frac{2}{0^+}$, positivo entre positivo pequeño, crece sin cota:
+
+   $$
+   \lim_{x \to 1^+} \frac{x + 1}{\sqrt{x^2 - 1}} = +\infty
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to 1^+} \frac{x + 1}{\sqrt{x^2 - 1}} = +\infty$

@@ -24,9 +24,21 @@ Demuestra que la ecuación $x^3 - 3x + 1 = 0$ tiene al menos una solución en $(
 
 ## Solución
 
-1. Teorema de Bolzano: si $f$ es continua en $[a, b]$ y $f(a)\,f(b) < 0$, existe $c \in (a, b)$ con $f(c) = 0$.
-2. $f(x) = x^3 - 3x + 1$ es un polinomio, continuo en $[0, 1]$.
-3. $f(0) = 1 > 0$ y $f(1) = 1 - 3 + 1 = -1 < 0$, así que $f(0)\,f(1) < 0$.
-4. Por el teorema, existe $c \in (0, 1)$ con $c^3 - 3c + 1 = 0$.
+1. **Teorema de Bolzano**: si $f$ es continua en $[a, b]$ y $f(a)$ y $f(b)$ tienen signos opuestos, es decir,
+
+   $$
+   f(a)\,f(b) < 0
+   $$
+
+   entonces existe $c \in (a, b)$ con $f(c) = 0$.
+2. **Continuidad**: $f(x) = x^3 - 3x + 1$ es un polinomio, continuo en $[0, 1]$.
+3. **Signos en los extremos**:
+
+   | $x$ | $0$ | $1$ |
+   | --- | --- | --- |
+   | $f(x)$ | $1 > 0$ | $1 - 3 + 1 = -1 < 0$ |
+
+   Hay cambio de signo: $f(0)\,f(1) = -1 < 0$.
+4. **Conclusión**: existe $c \in (0, 1)$ con $c^3 - 3c + 1 = 0$.
 
 **Resultado final:** La ecuación tiene al menos una solución en $(0, 1)$.

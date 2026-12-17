@@ -34,9 +34,21 @@ $$
 
 ## Solución
 
-1. El logaritmo solo está definido para argumentos estrictamente positivos: $x^2 - 4x > 0$.
-2. Factorizamos: $x(x - 4) > 0$. Los puntos críticos son $x = 0$ y $x = 4$.
-3. Signo del producto: si $x < 0$, ambos factores son negativos y el producto es positivo; si $0 < x < 4$, el producto es negativo; si $x > 4$, es positivo.
-4. Los puntos críticos se excluyen, porque $\ln 0$ no está definido.
+1. **Restricción**: el logaritmo solo está definido para argumentos estrictamente positivos:
+
+   $$
+   x^2 - 4x > 0
+   $$
+
+2. **Factorizamos**: $x(x - 4) > 0$. Los puntos críticos son $x = 0$ y $x = 4$.
+3. **Tabla de signos**:
+
+   | Intervalo | $x$ | $x - 4$ | Producto |
+   | --- | --- | --- | --- |
+   | $(-\infty, 0)$ | $-$ | $-$ | $+$ |
+   | $(0, 4)$ | $+$ | $-$ | $-$ |
+   | $(4, \infty)$ | $+$ | $+$ | $+$ |
+
+4. Tomamos los intervalos positivos y **excluimos** los puntos críticos, porque $\ln 0$ no está definido.
 
 **Resultado final:** $\operatorname{Dom} f = (-\infty, 0) \cup (4, \infty)$

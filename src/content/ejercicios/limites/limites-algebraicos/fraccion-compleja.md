@@ -17,9 +17,23 @@ $$
 
 ## Solución
 
-1. Al sustituir $x = 2$: numerador $\frac{1}{2} - \frac{1}{2} = 0$ y denominador $0$. Es una indeterminación $\frac{0}{0}$.
-2. Restamos las fracciones del numerador con denominador común $2x$: $\frac{1}{x} - \frac{1}{2} = \frac{2 - x}{2x}$.
-3. La expresión queda $\frac{2 - x}{2x(x - 2)}$. Como $2 - x = -(x - 2)$, para $x \neq 2$: $\frac{-(x - 2)}{2x(x - 2)} = -\frac{1}{2x}$.
-4. Esta expresión es continua en $x = 2$ (pues $x \neq 0$ allí): $-\frac{1}{2(2)} = -\frac{1}{4}$.
+1. **Sustitución directa**: numerador $\frac{1}{2} - \frac{1}{2} = 0$ y denominador $0$. Es $\frac{0}{0}$.
+2. **Restamos las fracciones** del numerador con denominador común $2x$:
+
+   $$
+   \frac{1}{x} - \frac{1}{2} = \frac{2 - x}{2x}
+   $$
+
+3. **Reescribimos** la fracción compleja, usando $2 - x = -(x - 2)$:
+
+   $$
+   \frac{\frac{2 - x}{2x}}{x - 2} = \frac{-(x - 2)}{2x(x - 2)} = -\frac{1}{2x}, \qquad x \neq 2
+   $$
+
+4. **Sustituimos** (en $x = 2$ el denominador $2x$ no se anula):
+
+   $$
+   -\frac{1}{2(2)} = -\frac{1}{4}
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to 2} \frac{\frac{1}{x} - \frac{1}{2}}{x - 2} = -\frac{1}{4}$

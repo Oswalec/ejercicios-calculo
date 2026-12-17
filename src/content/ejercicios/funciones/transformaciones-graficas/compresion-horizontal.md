@@ -24,9 +24,20 @@ Compara la gráfica de $g(x) = \operatorname{sen}(2x)$ con la de $f(x) = \operat
 
 ## Solución
 
-1. $g(x) = f(2x)$: el valor que $f$ toma en $x$, $g$ lo toma en $\frac{x}{2}$. Cada punto $(x, y)$ pasa a $\left(\frac{x}{2}, y\right)$. Es una **compresión horizontal** de factor $\frac{1}{2}$.
-2. El período pasa de $2\pi$ a $\frac{2\pi}{2} = \pi$.
-3. Los ceros pasan de $x = k\pi$ a $2x = k\pi$, es decir, $x = \frac{k\pi}{2}$.
-4. El rango no cambia, $[-1, 1]$, porque la transformación solo actúa sobre $x$.
+1. **Identificamos la forma**: $g(x) = f(2x)$. Se multiplica **dentro**, es decir, la entrada.
+2. **Efecto**: el valor que $f$ toma en $x$, $g$ lo toma en $\frac{x}{2}$. Cada punto $(x, y)$ pasa a $\left(\frac{x}{2}, y\right)$: **compresión horizontal** de factor $\frac{1}{2}$.
+3. **Período**: con la fórmula $\frac{2\pi}{|b|}$ y $b = 2$:
+
+   $$
+   T = \frac{2\pi}{2} = \pi
+   $$
+
+4. **Ceros**: $\operatorname{sen} u = 0$ cuando $u = k\pi$. Con $u = 2x$:
+
+   $$
+   2x = k\pi \implies x = \frac{k\pi}{2}
+   $$
+
+5. **Rango**: no cambia, $[-1, 1]$, porque la transformación solo actúa sobre $x$.
 
 **Resultado final:** Período $\pi$, ceros en $x = \dfrac{k\pi}{2}$, rango $[-1, 1]$; es una compresión horizontal de factor $\dfrac{1}{2}$.

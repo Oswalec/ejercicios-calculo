@@ -21,9 +21,23 @@ Clasifica la discontinuidad de $f(x) = \dfrac{1}{(x - 2)^2}$ en $x = 2$.
 
 ## Solución
 
-1. $f(2)$ no está definido: el denominador se anula.
-2. Para $x \neq 2$, $(x - 2)^2 > 0$ y tiende a $0$, mientras el numerador vale $1$. Entonces $\displaystyle \lim_{x \to 2^-} f(x) = \lim_{x \to 2^+} f(x) = +\infty$.
-3. Al menos un límite lateral es infinito: la discontinuidad es **infinita** (esencial), y la recta $x = 2$ es una asíntota vertical.
-4. No es removible: no existe un número $L$ al que se acerque $f(x)$.
+1. **Clasificación** de una discontinuidad en $a$:
+
+   | Tipo | Límites laterales |
+   | --- | --- |
+   | removible | iguales y finitos |
+   | de salto | finitos y distintos |
+   | infinita | al menos uno infinito |
+   | oscilatoria | no existen (la función oscila) |
+
+2. **Valor**: $f(2)$ no está definido (el denominador se anula).
+3. **Límites laterales**: $(x - 2)^2 > 0$ a ambos lados y tiende a $0$, con numerador $1$:
+
+   $$
+   \lim_{x \to 2^-} f(x) = \lim_{x \to 2^+} f(x) = +\infty
+   $$
+
+4. **Tipo**: **infinita** (esencial); $x = 2$ es una asíntota vertical.
+5. No es removible: $f(x)$ no se acerca a ningún número $L$.
 
 **Resultado final:** Discontinuidad infinita en $x = 2$ (asíntota vertical).

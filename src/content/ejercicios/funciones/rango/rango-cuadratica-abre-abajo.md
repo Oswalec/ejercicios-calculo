@@ -32,9 +32,19 @@ $$
 
 ## Solución
 
-1. Factorizamos $-2$ en los términos con $x$: $f(x) = -2(x^2 - 4x) - 3$.
-2. Completamos cuadrados dentro del paréntesis: $x^2 - 4x = (x - 2)^2 - 4$. Entonces $f(x) = -2(x - 2)^2 + 8 - 3 = -2(x - 2)^2 + 5$.
-3. Como $-2(x - 2)^2 \le 0$, se cumple $f(x) \le 5$, con igualdad en $x = 2$ (vértice $(2, 5)$).
-4. Todo $y \le 5$ se alcanza: $(x - 2)^2 = \frac{5 - y}{2}$ tiene solución cuando $5 - y \ge 0$.
+1. **Sacamos factor** $-2$ de los términos con $x$:
+
+   $$
+   f(x) = -2\left(x^2 - 4x\right) - 3
+   $$
+
+2. **Completamos cuadrados** dentro del paréntesis, $x^2 - 4x = (x - 2)^2 - 4$:
+
+   $$
+   f(x) = -2\left[(x - 2)^2 - 4\right] - 3 = -2(x - 2)^2 + 5
+   $$
+
+3. **Acotamos**: como $-2(x - 2)^2 \le 0$, se cumple $f(x) \le 5$, con igualdad en $x = 2$. El vértice es $(2, 5)$, un máximo, porque la parábola abre hacia abajo.
+4. **Todo $y \le 5$ se alcanza**: $(x - 2)^2 = \frac{5 - y}{2}$ tiene solución cuando $5 - y \ge 0$.
 
 **Resultado final:** $\operatorname{Ran} f = (-\infty, 5]$

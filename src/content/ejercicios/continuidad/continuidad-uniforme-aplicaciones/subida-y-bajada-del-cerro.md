@@ -33,9 +33,21 @@ Una excursionista sube un cerro por un sendero entre las 6:00 y las 12:00 de un 
 
 ## Solución
 
-1. Sea $L$ la longitud del sendero, $s(t)$ la distancia recorrida desde la base durante la subida y $b(t)$ la distancia a la base durante la bajada, con $t \in [6, 12]$ horas. El movimiento es continuo, así que $s$ y $b$ son continuas.
-2. Datos: $s(6) = 0$, $s(12) = L$, $b(6) = L$ y $b(12) = 0$.
-3. Definimos $h(t) = s(t) - b(t)$, continua en $[6, 12]$, con $h(6) = -L < 0$ y $h(12) = L > 0$.
-4. Por el teorema de Bolzano existe $c \in (6, 12)$ con $h(c) = 0$, es decir, $s(c) = b(c)$: a la hora $c$ está en el mismo punto del sendero ambos días.
+1. **Modelo**: sea $L$ la longitud del sendero; $s(t)$ es la distancia a la base durante la subida y $b(t)$ durante la bajada, con $t \in [6, 12]$ horas. El movimiento es continuo, así que $s$ y $b$ son continuas.
+2. **Datos**:
+
+   | Hora | Subida $s(t)$ | Bajada $b(t)$ |
+   | --- | --- | --- |
+   | $6$ | $0$ | $L$ |
+   | $12$ | $L$ | $0$ |
+
+3. **Función diferencia**: $h(t) = s(t) - b(t)$, continua en $[6, 12]$, con
+
+   $$
+   h(6) = -L < 0, \qquad h(12) = L > 0
+   $$
+
+4. **Bolzano**: existe $c \in (6, 12)$ con $h(c) = 0$, es decir, $s(c) = b(c)$: a la hora $c$ está en el mismo punto ambos días.
+5. **Intuición**: si dos personas recorrieran el sendero el mismo día, una subiendo y otra bajando, se cruzarían en algún momento.
 
 **Resultado final:** Existe una hora $c \in (6, 12)$ en la que ocupa el mismo punto del sendero los dos días.

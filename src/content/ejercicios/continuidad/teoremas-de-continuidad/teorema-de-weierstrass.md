@@ -35,9 +35,16 @@ Justifica que $f(x) = \dfrac{x}{x^2 + 1}$ alcanza un máximo y un mínimo absolu
 
 ## Solución
 
-1. Teorema de Weierstrass: toda función continua en un intervalo cerrado y acotado $[a, b]$ alcanza en él un máximo y un mínimo absolutos.
-2. $f$ es continua en $[0, 2]$ (cociente de polinomios con denominador $x^2 + 1 > 0$), así que el teorema garantiza los extremos.
-3. Máximo: como $(x - 1)^2 \ge 0$, se cumple $x^2 + 1 \ge 2x$, y para $x \ge 0$, $f(x) \le \frac{x}{2x} = \frac{1}{2}$ (si $x > 0$). La igualdad ocurre en $x = 1$: $f(1) = \frac{1}{2}$.
-4. Mínimo: en $[0, 2]$, $f(x) \ge 0$, y $f(0) = 0$.
+1. **Teorema de Weierstrass**: toda función continua en un intervalo cerrado y acotado $[a, b]$ alcanza en él un máximo y un mínimo absolutos.
+2. **Hipótesis**: $f$ es continua en $[0, 2]$ (cociente de polinomios con denominador $x^2 + 1 > 0$). Los extremos existen.
+3. **Máximo**: como $(x - 1)^2 \ge 0$,
+
+   $$
+   x^2 + 1 \ge 2x \implies f(x) = \frac{x}{x^2 + 1} \le \frac{x}{2x} = \frac{1}{2}, \qquad x > 0
+   $$
+
+   La igualdad ocurre en $x = 1$: $f(1) = \frac{1}{2}$.
+4. **Mínimo**: en $[0, 2]$, numerador y denominador son $\ge 0$, así que $f(x) \ge 0$, y $f(0) = 0$.
+5. **Comprobación** en el otro extremo: $f(2) = \frac{2}{5}$, que está entre $0$ y $\frac{1}{2}$.
 
 **Resultado final:** Máximo absoluto $\dfrac{1}{2}$ en $x = 1$; mínimo absoluto $0$ en $x = 0$.

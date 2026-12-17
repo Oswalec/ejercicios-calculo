@@ -30,9 +30,23 @@ $$
 
 ## Solución
 
-1. Dominio: $\sqrt{x^2 - 1}$ exige $x^2 - 1 \ge 0$ y, por estar en el denominador, $x^2 - 1 > 0$; es decir, $|x| > 1$. Cerca de $x = 1$ la función solo está definida para $x > 1$, así que el límite por la izquierda no tiene sentido.
-2. Para $x > 1$ se cumple $x - 1 > 0$ y $x + 1 > 0$, de modo que podemos escribir $x - 1 = \sqrt{x - 1}\,\sqrt{x - 1}$ y $\sqrt{x^2 - 1} = \sqrt{x - 1}\,\sqrt{x + 1}$.
-3. Simplificamos: $\frac{x - 1}{\sqrt{x^2 - 1}} = \frac{\sqrt{x - 1}\,\sqrt{x - 1}}{\sqrt{x - 1}\,\sqrt{x + 1}} = \frac{\sqrt{x - 1}}{\sqrt{x + 1}}$.
-4. Esta expresión es continua por la derecha en $x = 1$: $\displaystyle \lim_{x \to 1^+} \frac{\sqrt{x - 1}}{\sqrt{x + 1}} = \frac{0}{\sqrt{2}} = 0$.
+1. **Dominio**: la raíz exige $x^2 - 1 \ge 0$ y, por estar en el denominador, $x^2 - 1 > 0$. Es decir, $x < -1$ o $x > 1$. Cerca de $1$ la función solo existe a la derecha, así que el límite por la izquierda no tiene sentido.
+2. **Factorizamos** para $x > 1$ (donde $x - 1 > 0$ y $x + 1 > 0$):
+
+   $$
+   x - 1 = \sqrt{x - 1}\,\sqrt{x - 1}, \qquad \sqrt{x^2 - 1} = \sqrt{x - 1}\,\sqrt{x + 1}
+   $$
+
+3. **Simplificamos** $\sqrt{x - 1}$:
+
+   $$
+   \frac{x - 1}{\sqrt{x^2 - 1}} = \frac{\sqrt{x - 1}\,\sqrt{x - 1}}{\sqrt{x - 1}\,\sqrt{x + 1}} = \frac{\sqrt{x - 1}}{\sqrt{x + 1}}
+   $$
+
+4. **Sustituimos** (la expresión es continua por la derecha en $1$):
+
+   $$
+   \lim_{x \to 1^+} \frac{\sqrt{x - 1}}{\sqrt{x + 1}} = \frac{0}{\sqrt{2}} = 0
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to 1^+} \frac{x - 1}{\sqrt{x^2 - 1}} = 0$

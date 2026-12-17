@@ -17,9 +17,18 @@ $$
 
 ## Solución
 
-1. Se necesita $a = \displaystyle \lim_{x \to 0} \frac{e^{2x} - 1}{x}$.
-2. Escribimos $\frac{e^{2x} - 1}{x} = 2 \cdot \frac{e^{2x} - 1}{2x}$.
-3. Con $u = 2x \to 0$, $\frac{e^{u} - 1}{u} \to 1$, así que el límite es $2$.
-4. Por lo tanto, $a = 2$.
+1. **Condición**: para que $f$ sea continua en el punto, el valor asignado debe ser igual al límite:
+
+   $$
+   k = f(a) = \lim_{x \to a} f(x)
+   $$
+2. **Ajustamos** para usar $\lim_{u \to 0} \frac{e^{u} - 1}{u} = 1$:
+
+   $$
+   \frac{e^{2x} - 1}{x} = 2 \cdot \frac{e^{2x} - 1}{2x}
+   $$
+
+3. **Límite** con $u = 2x \to 0$: $2 \cdot 1 = 2$.
+4. **Respuesta**: $a = 2$.
 
 **Resultado final:** $a = 2$

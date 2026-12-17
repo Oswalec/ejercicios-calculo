@@ -17,9 +17,26 @@ $$
 
 ## Solución
 
-1. Dato adicional: $3 \ge 1$, así que $f(3) = 12 + b = 10$, de donde $b = -2$.
-2. Continuidad en $x = 1$: $f(1) = 4 + b = 2$, y el límite derecho también vale $2$.
-3. Límite izquierdo: $\displaystyle \lim_{x \to 1^-} ax^2 = a$. Igualamos: $a = 2$.
-4. Comprobación: con $a = 2$ y $b = -2$, ambos lados valen $2$ en $x = 1$, y $f(3) = 12 - 2 = 10$.
+1. **Dato adicional primero** (da una ecuación con una sola incógnita): como $3 \ge 1$, se usa el segundo tramo:
+
+   $$
+   f(3) = 4(3) + b = 12 + b = 10 \implies b = -2
+   $$
+
+2. **Condición de continuidad** en el punto de unión $a$:
+
+   $$
+   \lim_{x \to a^-} f(x) = \lim_{x \to a^+} f(x) = f(a)
+   $$
+
+   Es decir, los dos tramos deben llegar a la misma altura.
+3. **Cada lado en $x = 1$**:
+
+   $$
+   \lim_{x \to 1^-} ax^2 = a, \qquad f(1) = \lim_{x \to 1^+} (4x + b) = 4 - 2 = 2
+   $$
+
+4. **Igualamos**: $a = 2$.
+5. **Comprobación**: con $a = 2$ y $b = -2$, ambos lados valen $2$ en $x = 1$, y $f(3) = 12 - 2 = 10$.
 
 **Resultado final:** $a = 2$ y $b = -2$

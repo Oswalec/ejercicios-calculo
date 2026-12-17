@@ -23,9 +23,23 @@ Clasifica la discontinuidad de $f(x) = \dfrac{x^2 - 9}{x - 3}$ en $x = 3$ y, si 
 
 ## Solución
 
-1. $f(3)$ no está definido, así que $f$ es discontinua en $x = 3$.
-2. Calculamos el límite: para $x \neq 3$, $\frac{(x - 3)(x + 3)}{x - 3} = x + 3$, de donde $\displaystyle \lim_{x \to 3} f(x) = 6$.
-3. El límite existe y es finito: la discontinuidad es **removible**. En la gráfica aparece como un hueco en $(3, 6)$.
-4. Se elimina redefiniendo $f(3) = 6$: la nueva función coincide con $x + 3$ en todo $\mathbb{R}$ y es continua.
+1. **Clasificación** de una discontinuidad en $a$:
+
+   | Tipo | Límites laterales |
+   | --- | --- |
+   | removible | iguales y finitos |
+   | de salto | finitos y distintos |
+   | infinita | al menos uno infinito |
+   | oscilatoria | no existen (la función oscila) |
+
+2. **Valor**: $f(3)$ no está definido, así que $f$ es discontinua en $3$.
+3. **Límite**: simplificamos para $x \neq 3$,
+
+   $$
+   \frac{x^2 - 9}{x - 3} = \frac{(x - 3)(x + 3)}{x - 3} = x + 3 \implies \lim_{x \to 3} f(x) = 6
+   $$
+
+4. **Tipo**: el límite existe y es finito: **removible**. En la gráfica es un hueco en $(3, 6)$.
+5. **Cómo eliminarla**: redefinir $f(3) = 6$. La nueva función coincide con $x + 3$ en todo $\mathbb{R}$.
 
 **Resultado final:** Discontinuidad removible en $x = 3$; se elimina definiendo $f(3) = 6$.

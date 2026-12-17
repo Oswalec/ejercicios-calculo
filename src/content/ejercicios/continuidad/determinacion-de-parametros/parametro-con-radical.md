@@ -17,9 +17,23 @@ $$
 
 ## Solución
 
-1. Para que $f$ sea continua en $3$ se necesita $k = f(3) = \displaystyle \lim_{x \to 3} \frac{\sqrt{x + 1} - 2}{x - 3}$.
-2. El límite es de la forma $\frac{0}{0}$. Racionalizamos: $\frac{\sqrt{x + 1} - 2}{x - 3} \cdot \frac{\sqrt{x + 1} + 2}{\sqrt{x + 1} + 2} = \frac{x - 3}{(x - 3)\left(\sqrt{x + 1} + 2\right)}$.
-3. Para $x \neq 3$: $\frac{1}{\sqrt{x + 1} + 2}$, que tiende a $\frac{1}{2 + 2} = \frac{1}{4}$.
-4. Por lo tanto, $k = \frac{1}{4}$.
+1. **Condición**: para que $f$ sea continua en el punto, el valor asignado debe ser igual al límite:
+
+   $$
+   k = f(a) = \lim_{x \to a} f(x)
+   $$
+2. **El límite es $\frac{0}{0}$**: racionalizamos con el conjugado $\sqrt{x + 1} + 2$:
+
+   $$
+   \frac{\sqrt{x + 1} - 2}{x - 3} \cdot \frac{\sqrt{x + 1} + 2}{\sqrt{x + 1} + 2} = \frac{x - 3}{(x - 3)\left(\sqrt{x + 1} + 2\right)}
+   $$
+
+3. **Simplificamos** y sustituimos:
+
+   $$
+   \lim_{x \to 3} \frac{1}{\sqrt{x + 1} + 2} = \frac{1}{2 + 2} = \frac{1}{4}
+   $$
+
+4. **Respuesta**: $k = \frac{1}{4}$.
 
 **Resultado final:** $k = \dfrac{1}{4}$

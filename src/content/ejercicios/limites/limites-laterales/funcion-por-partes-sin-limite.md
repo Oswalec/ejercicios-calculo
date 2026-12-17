@@ -41,9 +41,19 @@ Calcula los límites laterales en $x = 2$ y determina si existe $\displaystyle \
 
 ## Solución
 
-1. A la izquierda de $2$ ($x < 2$) la función es $f(x) = 2x + 1$, un polinomio: $\displaystyle \lim_{x \to 2^-} f(x) = 2(2) + 1 = 5$.
-2. A la derecha de $2$ ($x > 2$) la función es $f(x) = x^2 - 1$: $\displaystyle \lim_{x \to 2^+} f(x) = 2^2 - 1 = 3$.
-3. El límite bilateral existe si y solo si los dos límites laterales existen y son iguales.
-4. Como $5 \neq 3$, el límite bilateral no existe. La gráfica presenta un salto en $x = 2$.
+1. **Criterio**: el límite bilateral existe si y solo si los dos laterales existen y son iguales.
+2. **Por la izquierda** ($x < 2$, tramo $2x + 1$):
+
+   $$
+   \lim_{x \to 2^-} (2x + 1) = 2(2) + 1 = 5
+   $$
+
+3. **Por la derecha** ($x > 2$, tramo $x^2 - 1$):
+
+   $$
+   \lim_{x \to 2^+} \left(x^2 - 1\right) = 4 - 1 = 3
+   $$
+
+4. **Comparamos**: $5 \neq 3$, así que el límite no existe. La gráfica tiene un salto de altura $2$ en $x = 2$.
 
 **Resultado final:** $\displaystyle \lim_{x \to 2^-} f(x) = 5$, $\displaystyle \lim_{x \to 2^+} f(x) = 3$; $\displaystyle \lim_{x \to 2} f(x)$ no existe.

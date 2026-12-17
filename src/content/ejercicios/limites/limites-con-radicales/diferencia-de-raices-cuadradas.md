@@ -17,9 +17,23 @@ $$
 
 ## Solución
 
-1. Al sustituir $x = 0$: numerador $1 - 1 = 0$ y denominador $0$. Es una indeterminación $\frac{0}{0}$. Cerca de $0$ ambos radicandos son positivos.
-2. Multiplicamos por el conjugado $\sqrt{1 + x} + \sqrt{1 - x}$: el numerador queda $(1 + x) - (1 - x) = 2x$.
-3. La expresión es $\frac{2x}{x\left(\sqrt{1 + x} + \sqrt{1 - x}\right)}$, y para $x \neq 0$: $\frac{2}{\sqrt{1 + x} + \sqrt{1 - x}}$.
-4. Sustituimos $x = 0$ en la expresión continua: $\frac{2}{1 + 1} = 1$.
+1. **Sustitución directa**: numerador $1 - 1 = 0$ y denominador $0$. Es $\frac{0}{0}$. (Cerca de $0$ ambos radicandos son positivos.)
+2. **Idea**: con una raíz cuadrada se multiplica por el **conjugado**, para usar $(a - b)(a + b) = a^2 - b^2$ y eliminar la raíz. Multiplicamos por $\sqrt{1 + x} + \sqrt{1 - x}$; el numerador queda
+
+   $$
+   (1 + x) - (1 - x) = 2x
+   $$
+
+3. **Simplificamos** $x$, para $x \neq 0$:
+
+   $$
+   \frac{2x}{x\left(\sqrt{1 + x} + \sqrt{1 - x}\right)} = \frac{2}{\sqrt{1 + x} + \sqrt{1 - x}}
+   $$
+
+4. **Sustituimos**:
+
+   $$
+   \frac{2}{1 + 1} = 1
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to 0} \frac{\sqrt{1 + x} - \sqrt{1 - x}}{x} = 1$

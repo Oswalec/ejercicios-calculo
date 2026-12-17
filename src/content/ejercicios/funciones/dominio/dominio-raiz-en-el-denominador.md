@@ -33,9 +33,19 @@ $$
 
 ## Solución
 
-1. La raíz exige $9 - x^2 \ge 0$, y además, por estar en el denominador, no puede valer $0$. La condición es $9 - x^2 > 0$.
-2. Resolvemos: $x^2 < 9$, es decir, $|x| < 3$, o sea $-3 < x < 3$.
-3. El numerador no impone restricciones.
-4. Los extremos $\pm 3$ se excluyen porque anulan el denominador.
+1. **Dos condiciones** sobre la raíz: el radicando debe ser $\ge 0$ (por la raíz) y la raíz no puede valer $0$ (por estar en el denominador). Juntas dan:
+
+   $$
+   9 - x^2 > 0
+   $$
+
+2. **Resolvemos**:
+
+   $$
+   x^2 < 9 \iff -3 < x < 3
+   $$
+
+3. El numerador no impone restricción.
+4. **Extremos**: $x = \pm 3$ se excluyen, porque anulan el denominador ($\sqrt{0} = 0$).
 
 **Resultado final:** $\operatorname{Dom} f = (-3, 3)$

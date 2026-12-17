@@ -33,9 +33,15 @@ Sea $f(x) = \operatorname{sen}\left(\dfrac{1}{x}\right)$ para $x \neq 0$ y $f(0)
 
 ## Solución
 
-1. Para que $f$ fuera continua en $0$, toda sucesión $x_n \to 0$ con $x_n \neq 0$ debería cumplir $f(x_n) \to f(0) = 0$.
-2. Con $y_n = \frac{1}{\frac{\pi}{2} + 2n\pi} \to 0$ se obtiene $f(y_n) = \operatorname{sen}\left(\frac{\pi}{2} + 2n\pi\right) = 1$ para todo $n$, que no tiende a $0$.
-3. Además, con $x_n = \frac{1}{n\pi}$ se obtiene $f(x_n) = 0$. Dos sucesiones dan valores distintos, así que el límite (ni siquiera los laterales) no existe.
-4. La función toma todos los valores de $[-1, 1]$ en cualquier intervalo alrededor de $0$, sin tender a un número ni a $\pm\infty$: la discontinuidad es **oscilatoria** (esencial).
+1. **Criterio de sucesiones**: si $f$ fuera continua en $0$, toda sucesión $x_n \to 0$ con $x_n \neq 0$ cumpliría $f(x_n) \to f(0) = 0$.
+2. **Dos sucesiones que tienden a $0$**:
+
+   | Sucesión | $\frac{1}{x_n}$ | $f(x_n)$ |
+   | --- | --- | --- |
+   | $x_n = \frac{1}{n\pi}$ | $n\pi$ | $\operatorname{sen}(n\pi) = 0$ |
+   | $y_n = \frac{1}{\frac{\pi}{2} + 2n\pi}$ | $\frac{\pi}{2} + 2n\pi$ | $1$ |
+
+3. **Conclusión**: dan límites distintos ($0$ y $1$), así que el límite en $0$ no existe (ni siquiera los laterales).
+4. **Tipo**: en cualquier intervalo alrededor de $0$ la función recorre todo $[-1, 1]$, sin acercarse a un número ni a $\pm\infty$: discontinuidad **oscilatoria** (esencial).
 
 **Resultado final:** Discontinuidad oscilatoria (esencial) en $x = 0$.

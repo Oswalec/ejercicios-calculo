@@ -17,9 +17,26 @@ $$
 
 ## Solución
 
-1. En cada tramo $f$ es un polinomio, así que es continua para $x \neq 2$. Solo hay que imponer la continuidad en $x = 2$.
-2. $f(2) = 4 - a$ y $\displaystyle \lim_{x \to 2^+} f(x) = 4 - a$. Por la izquierda, $\displaystyle \lim_{x \to 2^-} (ax + 1) = 2a + 1$.
-3. Igualamos: $2a + 1 = 4 - a$, de donde $3a = 3$ y $a = 1$.
-4. Comprobación: con $a = 1$, ambos lados valen $3$ y $f(2) = 3$.
+1. **Dónde revisar**: cada tramo es un polinomio, continuo para $x \neq 2$. Solo hay que imponer la continuidad en $x = 2$.
+2. **Condición de continuidad** en el punto de unión $a$:
+
+   $$
+   \lim_{x \to a^-} f(x) = \lim_{x \to a^+} f(x) = f(a)
+   $$
+
+   Es decir, los dos tramos deben llegar a la misma altura.
+3. **Cada lado en $x = 2$**:
+
+   $$
+   \lim_{x \to 2^-} (ax + 1) = 2a + 1, \qquad f(2) = \lim_{x \to 2^+} \left(x^2 - a\right) = 4 - a
+   $$
+
+4. **Igualamos**:
+
+   $$
+   2a + 1 = 4 - a \implies 3a = 3 \implies a = 1
+   $$
+
+5. **Comprobación**: con $a = 1$, ambos lados valen $3$.
 
 **Resultado final:** $a = 1$

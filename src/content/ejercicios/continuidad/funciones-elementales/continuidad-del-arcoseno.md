@@ -13,8 +13,23 @@ Determina dónde es continua $f(x) = \operatorname{arcsen}(2x - 1)$ y calcula $\
 
 ## Solución
 
-1. $\operatorname{arcsen} u$ es continua en $[-1, 1]$ y $2x - 1$ es continua en $\mathbb{R}$. La composición es continua donde $-1 \le 2x - 1 \le 1$.
-2. Resolvemos: $0 \le 2x \le 2$, es decir, $0 \le x \le 1$. En los extremos la continuidad es lateral.
-3. Como $\frac{1}{2} \in [0, 1]$ y $f$ es continua allí, el límite es el valor de la función: $f\left(\frac{1}{2}\right) = \operatorname{arcsen}(0) = 0$.
+1. **Piezas**: $\operatorname{arcsen} u$ es continuo en $[-1, 1]$ y $u = 2x - 1$ es continuo en $\mathbb{R}$. La composición es continua donde
+
+   $$
+   -1 \le 2x - 1 \le 1
+   $$
+
+2. **Resolvemos**, sumando $1$ y dividiendo entre $2$:
+
+   $$
+   0 \le 2x \le 2 \implies 0 \le x \le 1
+   $$
+
+   En los extremos la continuidad es lateral.
+3. **Límite por continuidad**: como $\frac{1}{2} \in [0, 1]$, el límite es el valor:
+
+   $$
+   \lim_{x \to 1/2} f(x) = \operatorname{arcsen}\left(2 \cdot \frac{1}{2} - 1\right) = \operatorname{arcsen} 0 = 0
+   $$
 
 **Resultado final:** $f$ es continua en $[0, 1]$ y $\displaystyle \lim_{x \to 1/2} f(x) = 0$.

@@ -28,9 +28,25 @@ La gráfica de $f(x) = |x|$ se traslada $2$ unidades a la izquierda, se refleja 
 
 ## Solución
 
-1. Izquierda $2$: $|x + 2|$. Reflexión en el eje $x$: $-|x + 2|$. Arriba $5$: $g(x) = -|x + 2| + 5$.
-2. El vértice pasa de $(0, 0)$ a $(-2, 5)$; la gráfica es una «V» invertida, con máximo $5$.
-3. Intersecciones con el eje $x$: $-|x + 2| + 5 = 0$, es decir, $|x + 2| = 5$.
-4. Entonces $x + 2 = 5$ o $x + 2 = -5$, de donde $x = 3$ o $x = -7$.
+1. **Construimos $g$** aplicando cada transformación a $|x|$:
+
+   | Paso | Transformación | Expresión |
+   | --- | --- | --- |
+   | 1 | $2$ a la izquierda: $x \to x + 2$ | $\lvert x + 2 \rvert$ |
+   | 2 | reflexión en el eje $x$ | $-\lvert x + 2 \rvert$ |
+   | 3 | $5$ hacia arriba | $-\lvert x + 2 \rvert + 5$ |
+
+2. **Vértice**: pasa de $(0, 0)$ a $(-2, 5)$. La gráfica es una «V» invertida, con máximo $5$.
+3. **Cortes con el eje $x$**: resolvemos $g(x) = 0$:
+
+   $$
+   -|x + 2| + 5 = 0 \implies |x + 2| = 5
+   $$
+
+4. **Dos casos** del valor absoluto:
+
+   $$
+   x + 2 = 5 \implies x = 3, \qquad x + 2 = -5 \implies x = -7
+   $$
 
 **Resultado final:** $g(x) = -|x + 2| + 5$, con vértice $(-2, 5)$; corta al eje $x$ en $(-7, 0)$ y $(3, 0)$.

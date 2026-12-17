@@ -62,9 +62,20 @@ y determina si existe $\displaystyle \lim_{x \to 2} f(x)$.
 
 ## Solución
 
-1. El máximo entero es constante en cada intervalo $[n, n + 1)$ con $n$ entero, y salta en cada entero. Por eso en $x = 2$ hay que estudiar los dos lados.
-2. Por la izquierda: si $1 \le x < 2$, entonces $\lfloor x \rfloor = 1$ y $f(x) = x - 1$. Así, $\displaystyle \lim_{x \to 2^-} f(x) = 2 - 1 = 1$.
-3. Por la derecha: si $2 \le x < 3$, entonces $\lfloor x \rfloor = 2$ y $f(x) = x - 2$. Así, $\displaystyle \lim_{x \to 2^+} f(x) = 2 - 2 = 0$.
-4. Como $1 \neq 0$, el límite bilateral no existe.
+1. **Por qué laterales**: $\lfloor x \rfloor$ es constante en cada intervalo $[n, n + 1)$ y salta en cada entero, así que en $x = 2$ cada lado tiene su propia fórmula.
+2. **Fórmula a cada lado**:
+
+   | Lado | Intervalo | $\lfloor x \rfloor$ | $f(x)$ |
+   | --- | --- | --- | --- |
+   | izquierda | $1 \le x < 2$ | $1$ | $x - 1$ |
+   | derecha | $2 \le x < 3$ | $2$ | $x - 2$ |
+
+3. **Límites laterales**:
+
+   $$
+   \lim_{x \to 2^-} (x - 1) = 1, \qquad \lim_{x \to 2^+} (x - 2) = 0
+   $$
+
+4. **Comparamos**: $1 \neq 0$, así que el límite no existe. La gráfica es un «diente de sierra» que cae de $1$ a $0$ en cada entero.
 
 **Resultado final:** $\displaystyle \lim_{x \to 2^-} f(x) = 1$, $\displaystyle \lim_{x \to 2^+} f(x) = 0$; el límite en $x = 2$ no existe.

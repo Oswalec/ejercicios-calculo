@@ -36,9 +36,26 @@ $$
 
 ## Solución
 
-1. Una función racional es continua en su dominio, así que las discontinuidades están donde se anula el denominador: $x^2 - 4 = 0$, es decir, $x = 2$ o $x = -2$.
-2. Factorizamos: $f(x) = \frac{(x - 2)(x + 1)}{(x - 2)(x + 2)}$, y para $x \neq 2$, $f(x) = \frac{x + 1}{x + 2}$.
-3. En $x = 2$: $\displaystyle \lim_{x \to 2} \frac{x + 1}{x + 2} = \frac{3}{4}$. El límite es finito: discontinuidad **removible**.
-4. En $x = -2$: el numerador de la forma simplificada tiende a $-1 \neq 0$ y el denominador a $0$, así que los límites laterales son infinitos ($+\infty$ por la izquierda, $-\infty$ por la derecha): discontinuidad **infinita**.
+1. **Dónde buscar**: una racional es continua en su dominio, así que las discontinuidades están donde se anula el denominador:
+
+   $$
+   x^2 - 4 = 0 \implies x = 2 \ \text{o} \ x = -2
+   $$
+
+2. **Factorizamos y simplificamos**:
+
+   $$
+   f(x) = \frac{(x - 2)(x + 1)}{(x - 2)(x + 2)} = \frac{x + 1}{x + 2}, \qquad x \neq 2
+   $$
+
+3. **Clasificación**:
+
+   | Punto | Forma al sustituir | Límite | Tipo |
+   | --- | --- | --- | --- |
+   | $x = 2$ | $\frac{0}{0}$ | $\frac{3}{4}$ | removible |
+   | $x = -2$ | $\frac{-1}{0}$ | $\pm\infty$ | infinita |
+
+4. **En $x = -2$**: con $x + 1 \to -1$, por la izquierda ($x + 2 < 0$) da $+\infty$ y por la derecha ($x + 2 > 0$) da $-\infty$.
+5. Regla práctica: si el factor se cancela, la discontinuidad es removible; si queda en el denominador, es infinita.
 
 **Resultado final:** Removible en $x = 2$ (límite $\frac{3}{4}$) e infinita en $x = -2$.

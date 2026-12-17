@@ -53,9 +53,16 @@ Calcula $f(-3)$, $f(0)$, $f(2)$ y $f(4)$.
 
 ## Solución
 
-1. Para cada valor se elige el tramo cuya condición cumple $x$, y solo ese.
-2. $x = -3 < 0$: primer tramo, $f(-3) = 9 + 1 = 10$.
-3. $x = 0$ cumple $0 \le x \le 2$: segundo tramo, $f(0) = 3$. Lo mismo para $x = 2$: $f(2) = 3$.
-4. $x = 4 > 2$: tercer tramo, $f(4) = 7 - 8 = -1$.
+1. **Regla**: para cada valor se elige el tramo cuya condición cumple $x$, y **solo** ese.
+2. **Evaluaciones**:
+
+   | $x$ | Condición que cumple | Tramo | $f(x)$ |
+   | --- | --- | --- | --- |
+   | $-3$ | $x < 0$ | $x^2 + 1$ | $9 + 1 = 10$ |
+   | $0$ | $0 \le x \le 2$ | $3$ | $3$ |
+   | $2$ | $0 \le x \le 2$ | $3$ | $3$ |
+   | $4$ | $x > 2$ | $7 - 2x$ | $7 - 8 = -1$ |
+
+3. **Atención en los bordes**: $x = 0$ y $x = 2$ pertenecen al tramo del medio, porque sus desigualdades son $\le$.
 
 **Resultado final:** $f(-3) = 10$, $f(0) = 3$, $f(2) = 3$, $f(4) = -1$.

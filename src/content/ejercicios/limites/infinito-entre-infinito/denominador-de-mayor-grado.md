@@ -17,9 +17,19 @@ $$
 
 ## Solución
 
-1. Numerador y denominador tienden a $\infty$: indeterminación $\frac{\infty}{\infty}$. El numerador es de grado $2$ y el denominador de grado $3$.
-2. Dividimos entre la mayor potencia, $x^3$: $\frac{\frac{1}{x} + \frac{1}{x^3}}{1 - \frac{1}{x^2}}$.
-3. Cuando $x \to \infty$, el numerador tiende a $0$ y el denominador a $1$.
-4. El límite es $\frac{0}{1} = 0$.
+1. **Tipo**: numerador y denominador tienden a $\infty$: indeterminación $\frac{\infty}{\infty}$. Grados: numerador $2$, denominador $3$.
+2. **Dividimos** entre $x^3$:
+
+   $$
+   \frac{x^2 + 1}{x^3 - x} = \frac{\frac{1}{x} + \frac{1}{x^3}}{1 - \frac{1}{x^2}}
+   $$
+
+3. **Pasamos al límite**:
+
+   $$
+   \frac{0 + 0}{1 - 0} = 0
+   $$
+
+4. **Regla**: si el denominador tiene mayor grado, el límite es $0$.
 
 **Resultado final:** $\displaystyle \lim_{x \to \infty} \frac{x^2 + 1}{x^3 - x} = 0$

@@ -24,9 +24,15 @@ Compara la gráfica de $g(x) = 3\operatorname{sen} x$ con la de $f(x) = \operato
 
 ## Solución
 
-1. $g(x) = 3f(x)$ multiplica cada valor por $3$: cada punto $(x, y)$ pasa a $(x, 3y)$. Es un **estiramiento vertical** de factor $3$.
-2. La amplitud pasa de $1$ a $3$ y el rango de $[-1, 1]$ a $[-3, 3]$.
-3. Los ceros no cambian ($3 \cdot 0 = 0$): siguen en $x = k\pi$.
-4. El período no cambia, porque la transformación no actúa sobre $x$: sigue siendo $2\pi$.
+1. **Identificamos la forma**: $g(x) = 3f(x)$. Se multiplica **fuera**, es decir, la salida.
+2. **Efecto**: cada punto $(x, y)$ pasa a $(x, 3y)$. Es un **estiramiento vertical** de factor $3$.
+3. **Comparación**:
+
+   | Característica | $\operatorname{sen} x$ | $3\operatorname{sen} x$ | Motivo |
+   | --- | --- | --- | --- |
+   | Amplitud | $1$ | $3$ | se multiplica por $3$ |
+   | Rango | $[-1, 1]$ | $[-3, 3]$ | se multiplica por $3$ |
+   | Ceros | $k\pi$ | $k\pi$ | $3 \cdot 0 = 0$ |
+   | Período | $2\pi$ | $2\pi$ | no se toca $x$ |
 
 **Resultado final:** Amplitud $3$, rango $[-3, 3]$, período $2\pi$; es un estiramiento vertical de factor $3$.

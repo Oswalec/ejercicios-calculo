@@ -30,12 +30,24 @@ $$
 
 ## Solución
 
-1. Al sustituir $x = 0$ obtenemos $\frac{0}{0}$. Usaremos el límite notable $\displaystyle \lim_{u \to 0} \frac{\operatorname{sen} u}{u} = 1$.
-2. Para que aparezca $\frac{\operatorname{sen}(5x)}{5x}$, multiplicamos y dividimos por $5$:
+1. **Sustitución directa**: $\frac{0}{0}$.
+2. **Límite fundamental**:
+
+   $$
+   \lim_{u \to 0} \frac{\operatorname{sen} u}{u} = 1
+   $$
+
+   Sirve con cualquier argumento $u$ que tienda a $0$, siempre que el **mismo** $u$ aparezca dentro del seno y en el denominador.
+3. **Ajustamos el denominador**: dentro del seno hay $5x$, así que necesitamos $5x$ abajo. Multiplicamos y dividimos por $5$:
+
    $$
    \frac{\operatorname{sen}(5x)}{3x} = \frac{5}{3} \cdot \frac{\operatorname{sen}(5x)}{5x}
    $$
-3. Hacemos $u = 5x$. Cuando $x \to 0$, también $u \to 0$, así que $\frac{\operatorname{sen}(5x)}{5x} \to 1$.
-4. Por lo tanto el límite es $\frac{5}{3} \cdot 1 = \frac{5}{3}$.
+
+4. **Aplicamos** con $u = 5x \to 0$:
+
+   $$
+   \lim_{x \to 0} \frac{\operatorname{sen}(5x)}{3x} = \frac{5}{3} \cdot 1 = \frac{5}{3}
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to 0} \frac{\operatorname{sen}(5x)}{3x} = \frac{5}{3}$

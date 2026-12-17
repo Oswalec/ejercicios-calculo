@@ -13,9 +13,24 @@ Sean $f(x) = x^2 - x - 6$ y $g(x) = x^2 - 9$. Simplifica $\left(\dfrac{f}{g}\rig
 
 ## Solución
 
-1. $\left(\frac{f}{g}\right)(x) = \frac{x^2 - x - 6}{x^2 - 9}$. Se excluyen los ceros de $g$: $x^2 - 9 = 0$ si $x = \pm 3$. El dominio es $\mathbb{R} \setminus \{-3, 3\}$.
-2. Factorizamos: $x^2 - x - 6 = (x - 3)(x + 2)$ y $x^2 - 9 = (x - 3)(x + 3)$.
-3. Para $x$ en el dominio ($x \neq 3$) cancelamos $x - 3$: $\frac{x + 2}{x + 3}$.
-4. El dominio sigue siendo $\mathbb{R} \setminus \{-3, 3\}$: el punto $x = 3$ no se recupera al simplificar.
+1. **Dominio primero**: se excluyen los ceros de $g$:
+
+   $$
+   x^2 - 9 = 0 \implies x = \pm 3 \implies \operatorname{Dom}\left(\frac{f}{g}\right) = \mathbb{R} \setminus \{-3, 3\}
+   $$
+
+2. **Factorizamos** numerador y denominador:
+
+   $$
+   \frac{x^2 - x - 6}{x^2 - 9} = \frac{(x - 3)(x + 2)}{(x - 3)(x + 3)}
+   $$
+
+3. **Cancelamos** $x - 3$, que no es cero en el dominio:
+
+   $$
+   \left(\frac{f}{g}\right)(x) = \frac{x + 2}{x + 3}
+   $$
+
+4. **El dominio no cambia**: el $3$ sigue excluido aunque la expresión simplificada sí esté definida allí.
 
 **Resultado final:** $\left(\dfrac{f}{g}\right)(x) = \dfrac{x + 2}{x + 3}$, con dominio $\mathbb{R} \setminus \{-3, 3\}$.

@@ -17,9 +17,24 @@ $$
 
 ## Solución
 
-1. Para todo $x$: $-1 \le \operatorname{sen}(2x) \le 1$, y el seno toma todos los valores de $[-1, 1]$.
-2. Multiplicamos por $3$: $-3 \le 3\operatorname{sen}(2x) \le 3$.
-3. Restamos $1$: $-4 \le 3\operatorname{sen}(2x) - 1 \le 2$.
-4. Los extremos se alcanzan: $-4$ cuando $\operatorname{sen}(2x) = -1$ y $2$ cuando $\operatorname{sen}(2x) = 1$.
+1. **Punto de partida**: para todo $x$, el seno está entre $-1$ y $1$ y toma todos esos valores:
+
+   $$
+   -1 \le \operatorname{sen}(2x) \le 1
+   $$
+
+2. **Multiplicamos por $3$**:
+
+   $$
+   -3 \le 3\operatorname{sen}(2x) \le 3
+   $$
+
+3. **Restamos $1$**:
+
+   $$
+   -4 \le 3\operatorname{sen}(2x) - 1 \le 2
+   $$
+
+4. **Los extremos se alcanzan**: $-4$ cuando $\operatorname{sen}(2x) = -1$ (por ejemplo, $x = -\frac{\pi}{4}$) y $2$ cuando $\operatorname{sen}(2x) = 1$ (por ejemplo, $x = \frac{\pi}{4}$).
 
 **Resultado final:** $\operatorname{Ran} f = [-4, 2]$

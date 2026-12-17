@@ -45,9 +45,17 @@ $$
 
 ## Solución
 
-1. $C(5) = 10$ y $\displaystyle \lim_{x \to 5^-} C(x) = 10$.
-2. Por la derecha: $\displaystyle \lim_{x \to 5^+} \left[10 + 2(x - 5)\right] = 10$. Los tres valores coinciden: $C$ es continua en $5$. Un paquete de $5.01$ kg cuesta casi lo mismo que uno de $5$ kg.
-3. Con el segundo tramo $12 + 2(x - 5)$, el límite por la derecha sería $12 \neq 10$: habría un salto de S/ 2.
-4. En ese caso, un paquete de $5.01$ kg costaría S/ 12.02 y uno de $5$ kg S/ 10. Es una tarifa discontinua, que penaliza pasarse un poco del límite.
+1. **Continuidad en el punto de cambio** $a$: hay que comprobar que coinciden el valor, el límite por la izquierda y el límite por la derecha.
+2. **Tarifa dada** en $x = 5$:
+
+   | | Valor |
+   | --- | --- |
+   | $C(5)$ | $10$ |
+   | Límite por la izquierda | $10$ |
+   | Límite por la derecha | $10 + 2(0) = 10$ |
+
+   Los tres coinciden: es continua. Un paquete de $5.01$ kg cuesta casi lo mismo que uno de $5$ kg.
+3. **Tarifa alternativa**: con $12 + 2(x - 5)$ el límite por la derecha sería $12 \neq 10$: un salto de S/ 2.
+4. **Consecuencia práctica**: con la tarifa alternativa, $5$ kg cuestan S/ 10 y $5.01$ kg cuestan S/ 12.02. La tarifa discontinua penaliza pasarse un poco del límite.
 
 **Resultado final:** La tarifa dada es continua en $x = 5$; con $12 + 2(x - 5)$ tendría un salto de S/ 2.

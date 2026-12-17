@@ -17,9 +17,18 @@ $$
 
 ## Solución
 
-1. Ambos términos tienden a $\infty$: indeterminación $\infty - \infty$. Para $x > 0$ todo está definido.
-2. Por las propiedades del logaritmo, $2\ln x = \ln(x^2)$, así que la expresión es $\ln(x^2 + 1) - \ln(x^2) = \ln\left(\frac{x^2 + 1}{x^2}\right) = \ln\left(1 + \frac{1}{x^2}\right)$.
-3. Cuando $x \to \infty$, $1 + \frac{1}{x^2} \to 1$.
-4. Por la continuidad del logaritmo en $1$: $\ln 1 = 0$.
+1. **Tipo**: ambos términos tienden a $\infty$: indeterminación $\infty - \infty$.
+2. **Propiedades del logaritmo**: $2\ln x = \ln\left(x^2\right)$ y $\ln a - \ln b = \ln\frac{a}{b}$:
+
+   $$
+   \ln\left(x^2 + 1\right) - \ln\left(x^2\right) = \ln\left(\frac{x^2 + 1}{x^2}\right) = \ln\left(1 + \frac{1}{x^2}\right)
+   $$
+
+3. **Límite del argumento**: $1 + \frac{1}{x^2} \to 1$.
+4. **Continuidad del logaritmo** en $1$:
+
+   $$
+   \lim_{x \to \infty} \ln\left(1 + \frac{1}{x^2}\right) = \ln 1 = 0
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to \infty} \left[\ln(x^2 + 1) - 2\ln x\right] = 0$

@@ -39,10 +39,20 @@ calcula $\displaystyle \lim_{x \to 0} f(x)$.
 
 ## Solución
 
-1. Teorema del encaje (o del sándwich): si $g(x) \le f(x) \le h(x)$ cerca de $a$ y $\displaystyle \lim_{x \to a} g(x) = \lim_{x \to a} h(x) = L$, entonces $\displaystyle \lim_{x \to a} f(x) = L$.
-2. Tomamos $g(x) = 3 - x^2$ y $h(x) = 3 + x^2$. La desigualdad se cumple para todo $x$.
-3. Límite de la cota inferior: $\displaystyle \lim_{x \to 0} (3 - x^2) = 3$.
-4. Límite de la cota superior: $\displaystyle \lim_{x \to 0} (3 + x^2) = 3$.
-5. Como ambas cotas tienden a $3$, por el teorema del encaje $\displaystyle \lim_{x \to 0} f(x) = 3$.
+1. **Teorema del encaje** (o del sándwich): si $g(x) \le f(x) \le h(x)$ cerca de $a$ y
+
+   $$
+   \lim_{x \to a} g(x) = \lim_{x \to a} h(x) = L
+   $$
+
+   entonces $\lim_{x \to a} f(x) = L$.
+2. **Identificamos las cotas**: $g(x) = 3 - x^2$ (inferior) y $h(x) = 3 + x^2$ (superior). La desigualdad vale para todo $x$.
+3. **Límite de cada cota** en $x \to 0$:
+
+   $$
+   \lim_{x \to 0} \left(3 - x^2\right) = 3, \qquad \lim_{x \to 0} \left(3 + x^2\right) = 3
+   $$
+
+4. **Conclusión**: las dos cotas tienden a $3$ y $f$ queda atrapada entre ellas, así que $\lim_{x \to 0} f(x) = 3$.
 
 **Resultado final:** $\displaystyle \lim_{x \to 0} f(x) = 3$

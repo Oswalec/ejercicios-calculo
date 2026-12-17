@@ -17,10 +17,23 @@ $$
 
 ## Solución
 
-1. Al sustituir $x = 0$ se obtiene $\frac{1 - 1}{0} = \frac{0}{0}$.
-2. Sumamos y restamos $1$ en el numerador: $e^{2x} - e^{x} = (e^{2x} - 1) - (e^{x} - 1)$.
-3. Separamos: $\frac{e^{2x} - e^{x}}{x} = 2 \cdot \frac{e^{2x} - 1}{2x} - \frac{e^{x} - 1}{x}$.
-4. Por el límite fundamental $\displaystyle \lim_{u \to 0} \frac{e^{u} - 1}{u} = 1$ (con $u = 2x$ y con $u = x$), ambos cocientes tienden a $1$. Como los dos límites existen, el límite de la diferencia es la diferencia de los límites.
-5. Resultado: $2 \cdot 1 - 1 = 1$.
+1. **Sustitución directa**: $\frac{1 - 1}{0} = \frac{0}{0}$.
+2. **Truco**: sumamos y restamos $1$ para formar dos límites fundamentales:
+
+   $$
+   e^{2x} - e^{x} = \left(e^{2x} - 1\right) - \left(e^{x} - 1\right)
+   $$
+
+3. **Separamos** y ajustamos el primero:
+
+   $$
+   \frac{e^{2x} - e^{x}}{x} = 2 \cdot \frac{e^{2x} - 1}{2x} - \frac{e^{x} - 1}{x}
+   $$
+
+4. **Límite fundamental** $\lim_{u \to 0} \frac{e^{u} - 1}{u} = 1$ (con $u = 2x$ y con $u = x$). Ambos límites existen, así que el de la diferencia es la diferencia de los límites:
+
+   $$
+   2 \cdot 1 - 1 = 1
+   $$
 
 **Resultado final:** $\displaystyle \lim_{x \to 0} \frac{e^{2x} - e^{x}}{x} = 1$

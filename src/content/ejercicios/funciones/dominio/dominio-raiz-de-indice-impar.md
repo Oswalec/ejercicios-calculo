@@ -34,8 +34,14 @@ $$
 
 ## Solución
 
-1. La raíz cúbica (índice impar) está definida para todo número real, incluidos los negativos: $\sqrt[3]{x - 5}$ no impone restricción.
-2. El denominador $x^2 + 1$ cumple $x^2 + 1 \ge 1 > 0$ para todo $x$, así que nunca se anula.
-3. No hay ninguna restricción.
+1. **Raíz de índice impar**: $\sqrt[3]{u}$ está definida para todo real, incluidos los negativos (por ejemplo, $\sqrt[3]{-8} = -2$). El numerador no impone restricción.
+2. **Denominador**: para todo $x$,
+
+   $$
+   x^2 + 1 \ge 0 + 1 = 1 > 0
+   $$
+
+   así que nunca se anula.
+3. **Conclusión**: no hay ninguna restricción; el dominio es todo $\mathbb{R}$.
 
 **Resultado final:** $\operatorname{Dom} f = \mathbb{R}$

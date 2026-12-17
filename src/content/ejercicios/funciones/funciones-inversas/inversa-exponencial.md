@@ -26,9 +26,20 @@ Halla la inversa de $f(x) = e^{2x} - 1$ e indica su dominio.
 
 ## Solución
 
-1. $f$ es creciente (y por tanto inyectiva), y su rango es $(-1, \infty)$, porque $e^{2x} > 0$ toma todos los valores positivos.
-2. Despejamos: $y = e^{2x} - 1$, es decir, $e^{2x} = y + 1$, que requiere $y + 1 > 0$.
-3. Aplicamos logaritmo natural: $2x = \ln(y + 1)$, de donde $x = \frac{1}{2}\ln(y + 1)$.
-4. Intercambiamos variables: $f^{-1}(x) = \frac{1}{2}\ln(x + 1)$, con dominio $(-1, \infty)$, que es el rango de $f$.
+1. **Inyectividad y rango**: $f$ es creciente (inyectiva). Como $e^{2x} > 0$ toma todos los positivos, $e^{2x} - 1$ toma todos los valores mayores que $-1$: $\operatorname{Ran} f = (-1, \infty)$.
+2. **Aislamos la exponencial**:
+
+   $$
+   y = e^{2x} - 1 \implies e^{2x} = y + 1, \qquad y + 1 > 0
+   $$
+
+3. **Aplicamos logaritmo natural**, que deshace la exponencial:
+
+   $$
+   2x = \ln(y + 1) \implies x = \frac{1}{2}\ln(y + 1)
+   $$
+
+4. **Intercambiamos** variables: $f^{-1}(x) = \frac{1}{2}\ln(x + 1)$, con dominio $(-1, \infty)$, que es el rango de $f$.
+5. **Comprobación**: $f\left(f^{-1}(x)\right) = e^{\ln(x + 1)} - 1 = x + 1 - 1 = x$.
 
 **Resultado final:** $f^{-1}(x) = \dfrac{1}{2}\ln(x + 1)$, con dominio $(-1, \infty)$.

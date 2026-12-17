@@ -17,9 +17,17 @@ $$
 
 ## Solución
 
-1. Una relación de $A$ en $B$ es función si **cada** elemento de $A$ tiene **exactamente una** imagen en $B$.
-2. En $R_1$, el elemento $1$ aparece con dos imágenes distintas: $(1, 2)$ y $(1, 4)$. Además, $3 \in A$ no tiene imagen. $R_1$ no es función.
-3. En $R_2$, cada elemento de $A$ tiene una sola imagen: $1 \mapsto 2$, $2 \mapsto 2$ y $3 \mapsto 5$.
-4. Que $1$ y $2$ tengan la misma imagen ($2$) no impide que $R_2$ sea función: la definición prohíbe que un elemento tenga dos imágenes, no que dos elementos compartan una.
+1. **Definición**: una relación de $A$ en $B$ es función si **cada** elemento de $A$ tiene **exactamente una** imagen en $B$. Revisamos las dos condiciones: que no falte ninguno y que ninguno se repita con imágenes distintas.
+2. Ordenamos los pares por su primer elemento:
+
+   | Elemento de $A$ | Imágenes en $R_1$ | Imágenes en $R_2$ |
+   | --- | --- | --- |
+   | $1$ | $2$ y $4$ | $2$ |
+   | $2$ | $3$ | $2$ |
+   | $3$ | ninguna | $5$ |
+
+3. **$R_1$** falla las dos condiciones: el $1$ tiene dos imágenes y el $3$ no tiene ninguna. No es función.
+4. **$R_2$** cumple ambas: cada elemento tiene una sola imagen.
+5. Observación: que $1$ y $2$ compartan la imagen $2$ está permitido. La definición prohíbe que un elemento tenga dos imágenes, no que dos elementos tengan la misma.
 
 **Resultado final:** $R_2$ es función; $R_1$ no lo es.

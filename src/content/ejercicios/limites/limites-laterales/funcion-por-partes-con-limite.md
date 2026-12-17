@@ -37,9 +37,19 @@ Determina si existe $\displaystyle \lim_{x \to 3} f(x)$ y, si existe, calcúlalo
 
 ## Solución
 
-1. Por la izquierda ($x < 3$): $\displaystyle \lim_{x \to 3^-} (x^2 - 4) = 9 - 4 = 5$.
-2. Por la derecha ($x > 3$): $\displaystyle \lim_{x \to 3^+} (2x - 1) = 6 - 1 = 5$.
-3. Los dos límites laterales existen y son iguales a $5$.
-4. Por el criterio de los límites laterales, el límite bilateral existe y vale $5$.
+1. **Criterio**: el límite bilateral existe si y solo si los dos laterales existen y son iguales.
+2. **Por la izquierda** ($x < 3$, tramo $x^2 - 4$):
+
+   $$
+   \lim_{x \to 3^-} \left(x^2 - 4\right) = 9 - 4 = 5
+   $$
+
+3. **Por la derecha** ($x > 3$, tramo $2x - 1$):
+
+   $$
+   \lim_{x \to 3^+} (2x - 1) = 6 - 1 = 5
+   $$
+
+4. **Comparamos**: los laterales coinciden, así que el límite existe y vale $5$. Las dos ramas se unen sin salto.
 
 **Resultado final:** $\displaystyle \lim_{x \to 3} f(x) = 5$

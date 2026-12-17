@@ -17,10 +17,21 @@ $$
 
 ## Solución
 
-1. El dominio es $\mathbb{R}$. Un valor $y$ está en el rango si $y = \frac{x}{x^2 + 1}$ tiene solución real en $x$.
-2. Multiplicamos por $x^2 + 1 > 0$: $y x^2 + y = x$, es decir, $y x^2 - x + y = 0$.
-3. Caso $y = 0$: la ecuación es $-x = 0$, con solución $x = 0$. Así que $0$ está en el rango.
-4. Caso $y \neq 0$: es una ecuación cuadrática en $x$, con solución real si y solo si su discriminante es no negativo: $(-1)^2 - 4y \cdot y = 1 - 4y^2 \ge 0$, es decir, $y^2 \le \frac{1}{4}$, o sea $-\frac{1}{2} \le y \le \frac{1}{2}$.
-5. Juntando ambos casos: el rango es $\left[-\frac{1}{2}, \frac{1}{2}\right]$. Los extremos se alcanzan en $x = 1$ y $x = -1$.
+1. **Método**: el dominio es $\mathbb{R}$. Un valor $y$ está en el rango si la ecuación $y = \frac{x}{x^2 + 1}$ tiene solución real en $x$.
+2. **Quitamos el denominador** (es positivo) y ordenamos como ecuación en $x$:
+
+   $$
+   yx^2 + y = x \implies yx^2 - x + y = 0
+   $$
+
+3. **Caso $y = 0$**: queda $-x = 0$, con solución $x = 0$. El $0$ está en el rango.
+4. **Caso $y \neq 0$**: es cuadrática en $x$, y tiene solución real si y solo si su discriminante es no negativo:
+
+   $$
+   \Delta = (-1)^2 - 4 \cdot y \cdot y = 1 - 4y^2 \ge 0 \iff y^2 \le \frac{1}{4} \iff -\frac{1}{2} \le y \le \frac{1}{2}
+   $$
+
+5. **Juntamos** ambos casos: el rango es $\left[-\frac{1}{2}, \frac{1}{2}\right]$.
+6. **Comprobación** de los extremos: $f(1) = \frac{1}{2}$ y $f(-1) = -\frac{1}{2}$.
 
 **Resultado final:** $\operatorname{Ran} f = \left[-\dfrac{1}{2}, \dfrac{1}{2}\right]$

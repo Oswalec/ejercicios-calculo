@@ -38,9 +38,19 @@ $$
 
 ## Solución
 
-1. Por definición, $|x| = x$ si $x \ge 0$ y $|x| = -x$ si $x < 0$. Como la definición cambia en $x = 0$, calculamos los límites laterales.
-2. Por la derecha ($x \to 0^+$, $x > 0$): $\frac{|x|}{x} = \frac{x}{x} = 1$, así que $\displaystyle \lim_{x \to 0^+} \frac{|x|}{x} = 1$.
-3. Por la izquierda ($x \to 0^-$, $x < 0$): $\frac{|x|}{x} = \frac{-x}{x} = -1$, así que $\displaystyle \lim_{x \to 0^-} \frac{|x|}{x} = -1$.
-4. Un límite existe solo si los dos límites laterales son iguales. Como $-1 \neq 1$, el límite no existe.
+1. **Por qué laterales**: $|x| = x$ si $x \ge 0$ y $|x| = -x$ si $x < 0$. La definición cambia en $0$, así que estudiamos cada lado.
+2. **Por la derecha** ($x > 0$):
+
+   $$
+   \frac{|x|}{x} = \frac{x}{x} = 1 \implies \lim_{x \to 0^+} \frac{|x|}{x} = 1
+   $$
+
+3. **Por la izquierda** ($x < 0$):
+
+   $$
+   \frac{|x|}{x} = \frac{-x}{x} = -1 \implies \lim_{x \to 0^-} \frac{|x|}{x} = -1
+   $$
+
+4. **Criterio**: el límite existe solo si los laterales coinciden. Como $-1 \neq 1$, no existe (la gráfica salta de $-1$ a $1$).
 
 **Resultado final:** El límite no existe: $\displaystyle \lim_{x \to 0^-} \frac{|x|}{x} = -1$ y $\displaystyle \lim_{x \to 0^+} \frac{|x|}{x} = 1$

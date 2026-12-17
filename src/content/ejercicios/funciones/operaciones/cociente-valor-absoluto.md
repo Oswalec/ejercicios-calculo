@@ -13,9 +13,16 @@ Sean $f(x) = |x|$ y $g(x) = x$. Halla $\left(\dfrac{f}{g}\right)(x)$, su dominio
 
 ## Solución
 
-1. $\left(\frac{f}{g}\right)(x) = \frac{|x|}{x}$, definida donde $g(x) \neq 0$: el dominio es $\mathbb{R} \setminus \{0\}$.
-2. Si $x > 0$: $|x| = x$, así que $\frac{|x|}{x} = 1$.
-3. Si $x < 0$: $|x| = -x$, así que $\frac{|x|}{x} = -1$.
-4. Por lo tanto el cociente vale $1$ para $x > 0$ y $-1$ para $x < 0$, y solo toma esos dos valores.
+1. **Cociente y dominio**:
+
+   $$
+   \left(\frac{f}{g}\right)(x) = \frac{|x|}{x}, \qquad x \neq 0
+   $$
+
+2. **Aplicamos la definición del valor absoluto** en cada caso:
+   - Si $x > 0$: $|x| = x$, así que $\frac{|x|}{x} = \frac{x}{x} = 1$.
+   - Si $x < 0$: $|x| = -x$, así que $\frac{|x|}{x} = \frac{-x}{x} = -1$.
+
+3. **Conclusión**: el cociente solo toma los valores $1$ y $-1$ (es la función signo, sin el $0$).
 
 **Resultado final:** $\left(\dfrac{f}{g}\right)(x) = \begin{cases} 1, & x > 0 \\ -1, & x < 0 \end{cases}$, con dominio $\mathbb{R} \setminus \{0\}$ y rango $\{-1, 1\}$.

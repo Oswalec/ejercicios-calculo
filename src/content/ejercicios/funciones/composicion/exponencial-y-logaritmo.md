@@ -13,9 +13,25 @@ Sean $f(x) = e^{x}$ y $g(x) = \ln(x + 1)$. Halla $f \circ g$ y $g \circ f$ con s
 
 ## Solución
 
-1. $(f \circ g)(x) = e^{\ln(x + 1)}$. Se necesita $x \in \operatorname{Dom} g$: $x + 1 > 0$, es decir, $x > -1$. Como $f$ está definida en todo $\mathbb{R}$, no hay más restricciones.
-2. Como $e^{\ln u} = u$ para $u > 0$: $(f \circ g)(x) = x + 1$ para $x > -1$.
-3. $(g \circ f)(x) = \ln(e^{x} + 1)$. Se necesita $e^{x} + 1 > 0$, lo que se cumple para todo $x$ porque $e^{x} > 0$.
-4. Por lo tanto $\operatorname{Dom}(g \circ f) = \mathbb{R}$.
+1. **$f \circ g$**:
+
+   $$
+   (f \circ g)(x) = e^{\ln(x + 1)}
+   $$
+
+   **Dominio**: $x$ debe estar en el dominio de $g$, $x + 1 > 0$, es decir, $x > -1$. La exponencial no agrega restricciones.
+2. **Simplificamos** con la propiedad $e^{\ln u} = u$ para $u > 0$:
+
+   $$
+   (f \circ g)(x) = x + 1, \qquad x > -1
+   $$
+
+3. **$g \circ f$**:
+
+   $$
+   (g \circ f)(x) = \ln\left(e^{x} + 1\right)
+   $$
+
+   **Dominio**: se necesita $e^{x} + 1 > 0$, que siempre se cumple porque $e^{x} > 0$. Dominio: $\mathbb{R}$.
 
 **Resultado final:** $(f \circ g)(x) = x + 1$ con dominio $(-1, \infty)$; $(g \circ f)(x) = \ln(e^{x} + 1)$ con dominio $\mathbb{R}$.

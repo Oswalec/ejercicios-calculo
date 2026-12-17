@@ -17,10 +17,32 @@ $$
 
 ## Solución
 
-1. Cuando $x \to \infty$, $\frac{x + 1}{x - 2} \to 1$ y el exponente tiende a $\infty$: es una indeterminación $1^{\infty}$. Para $x > 2$ la base es positiva y podemos escribir $\left(\frac{x + 1}{x - 2}\right)^{x} = e^{\,x \ln\left(\frac{x + 1}{x - 2}\right)}$.
-2. Escribimos la base como $1 + u$: $\frac{x + 1}{x - 2} = 1 + \frac{3}{x - 2}$, con $u = \frac{3}{x - 2} \to 0$ y $u \neq 0$.
-3. El exponente es $x \ln(1 + u) = \frac{\ln(1 + u)}{u} \cdot u\,x = \frac{\ln(1 + u)}{u} \cdot \frac{3x}{x - 2}$.
-4. Límites de cada factor: $\frac{\ln(1 + u)}{u} \to 1$ (límite fundamental) y $\frac{3x}{x - 2} = \frac{3}{1 - \frac{2}{x}} \to 3$. Así, el exponente tiende a $3$.
-5. Como la exponencial es continua: $\displaystyle \lim_{x \to \infty} e^{\,x \ln\left(\frac{x + 1}{x - 2}\right)} = e^{3}$.
+1. **Tipo**: $\frac{x + 1}{x - 2} \to 1$ y el exponente $\to \infty$: indeterminación $1^{\infty}$.
+2. **Método para potencias indeterminadas**: si la base es positiva, se escribe
+
+   $$
+   f(x)^{g(x)} = e^{\,g(x)\ln f(x)}
+   $$
+
+   y por la continuidad de la exponencial basta calcular el límite del exponente. Para $x > 2$ la base es positiva.
+3. **Escribimos la base como $1 + u$**:
+
+   $$
+   \frac{x + 1}{x - 2} = 1 + \frac{3}{x - 2}, \qquad u = \frac{3}{x - 2} \to 0
+   $$
+
+4. **Reorganizamos el exponente** para usar $\frac{\ln(1 + u)}{u} \to 1$:
+
+   $$
+   x\ln(1 + u) = \frac{\ln(1 + u)}{u} \cdot ux = \frac{\ln(1 + u)}{u} \cdot \frac{3x}{x - 2}
+   $$
+
+5. **Límite de cada factor**:
+
+   $$
+   \frac{\ln(1 + u)}{u} \to 1, \qquad \frac{3x}{x - 2} = \frac{3}{1 - \frac{2}{x}} \to 3
+   $$
+
+   El exponente tiende a $3$, así que el límite es $e^{3}$.
 
 **Resultado final:** $\displaystyle \lim_{x \to \infty} \left(\frac{x + 1}{x - 2}\right)^{x} = e^{3}$

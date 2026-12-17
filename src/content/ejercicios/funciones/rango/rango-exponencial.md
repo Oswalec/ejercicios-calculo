@@ -17,9 +17,15 @@ $$
 
 ## Solución
 
-1. El rango de $e^{x}$ es $(0, \infty)$: $e^{x} > 0$ para todo $x$ y toma todos los valores positivos.
-2. Multiplicamos por $-2$ (se invierte la desigualdad): $-2e^{x} < 0$, y $-2e^{x}$ toma todos los valores negativos.
-3. Sumamos $3$: $3 - 2e^{x} < 3$, y la expresión toma todos los valores menores que $3$.
-4. El valor $3$ no se alcanza, porque requeriría $e^{x} = 0$.
+1. **Punto de partida**: el rango de $e^{x}$ es $(0, \infty)$.
+2. **Construimos $f$** a partir de $e^{x}$, siguiendo cada operación:
+
+   | Expresión | Rango | Motivo |
+   | --- | --- | --- |
+   | $e^{x}$ | $(0, \infty)$ | exponencial |
+   | $-2e^{x}$ | $(-\infty, 0)$ | multiplicar por $-2$ invierte la desigualdad |
+   | $3 - 2e^{x}$ | $(-\infty, 3)$ | sumar $3$ traslada |
+
+3. **El $3$ no se alcanza**: requeriría $e^{x} = 0$, que es imposible. Es la asíntota horizontal $y = 3$.
 
 **Resultado final:** $\operatorname{Ran} f = (-\infty, 3)$

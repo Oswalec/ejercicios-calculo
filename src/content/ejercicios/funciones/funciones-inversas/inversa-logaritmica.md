@@ -27,9 +27,20 @@ Halla la inversa de $f(x) = \ln(x - 2) + 3$, con dominio $(2, \infty)$.
 
 ## Solución
 
-1. $f$ es creciente en $(2, \infty)$, así que es inyectiva. Su rango es $\mathbb{R}$, porque el logaritmo toma todos los valores reales.
-2. Despejamos: $y = \ln(x - 2) + 3$, es decir, $\ln(x - 2) = y - 3$.
-3. Aplicamos la exponencial: $x - 2 = e^{y - 3}$, de donde $x = e^{y - 3} + 2$.
-4. Intercambiamos variables: $f^{-1}(x) = e^{x - 3} + 2$, con dominio $\mathbb{R}$ y rango $(2, \infty)$.
+1. **Inyectividad y rango**: $f$ es creciente en $(2, \infty)$, así que es inyectiva. Su rango es $\mathbb{R}$, porque el logaritmo toma todos los valores reales.
+2. **Aislamos el logaritmo**:
+
+   $$
+   y = \ln(x - 2) + 3 \implies \ln(x - 2) = y - 3
+   $$
+
+3. **Aplicamos la exponencial**, que deshace el logaritmo:
+
+   $$
+   x - 2 = e^{y - 3} \implies x = e^{y - 3} + 2
+   $$
+
+4. **Intercambiamos** variables: $f^{-1}(x) = e^{x - 3} + 2$, con dominio $\mathbb{R}$ (rango de $f$) y rango $(2, \infty)$ (dominio de $f$).
+5. **Comprobación**: $f\left(f^{-1}(x)\right) = \ln\left(e^{x - 3}\right) + 3 = x - 3 + 3 = x$.
 
 **Resultado final:** $f^{-1}(x) = e^{x - 3} + 2$

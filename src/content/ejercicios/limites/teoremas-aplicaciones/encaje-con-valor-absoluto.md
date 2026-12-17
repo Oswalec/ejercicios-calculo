@@ -41,10 +41,26 @@ $$
 
 ## Solución
 
-1. Dominio: $x^3 + x^2 = x^2(x + 1) \ge 0$ para $x \ge -1$, así que cerca de $0$ (con $x \neq 0$) la función está definida.
-2. El factor $\operatorname{sen}\left(\frac{\pi}{x}\right)$ no tiene límite en $0$, pero cumple $\left|\operatorname{sen}\left(\frac{\pi}{x}\right)\right| \le 1$.
-3. Entonces $0 \le \left|\sqrt{x^3 + x^2}\,\operatorname{sen}\left(\frac{\pi}{x}\right)\right| \le \sqrt{x^3 + x^2}$, es decir, $-\sqrt{x^3 + x^2} \le f(x) \le \sqrt{x^3 + x^2}$.
-4. La cota tiende a $0$: por la continuidad de la raíz, $\displaystyle \lim_{x \to 0} \sqrt{x^3 + x^2} = \sqrt{0} = 0$.
-5. Por el teorema del encaje, el límite es $0$.
+1. **Dominio**: $x^3 + x^2 = x^2(x + 1) \ge 0$ para $x \ge -1$, así que cerca de $0$ (con $x \neq 0$) la función existe.
+2. **Problema**: $\operatorname{sen}\left(\frac{\pi}{x}\right)$ no tiene límite en $0$, pero cumple $\left|\operatorname{sen}\left(\frac{\pi}{x}\right)\right| \le 1$.
+3. **Acotamos con valor absoluto**:
+
+   $$
+   \left|\sqrt{x^3 + x^2}\,\operatorname{sen}\left(\frac{\pi}{x}\right)\right| \le \sqrt{x^3 + x^2}
+   $$
+
+   es decir,
+
+   $$
+   -\sqrt{x^3 + x^2} \le f(x) \le \sqrt{x^3 + x^2}
+   $$
+
+4. **Límite de la cota** (continuidad de la raíz):
+
+   $$
+   \lim_{x \to 0} \sqrt{x^3 + x^2} = \sqrt{0} = 0
+   $$
+
+5. **Teorema del encaje**: el límite es $0$.
 
 **Resultado final:** $\displaystyle \lim_{x \to 0} \sqrt{x^3 + x^2}\,\operatorname{sen}\left(\frac{\pi}{x}\right) = 0$

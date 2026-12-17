@@ -39,9 +39,15 @@ grafica:
 
 ## Solución
 
-1. Criterio de la recta vertical: una curva es gráfica de una función de $x$ si toda recta vertical la corta **a lo sumo en un punto**.
-2. En $x^2 + y^2 = 25$ tomamos $x = 3$: $9 + y^2 = 25$, de donde $y = 4$ o $y = -4$. La recta vertical $x = 3$ corta la circunferencia en $(3, 4)$ y $(3, -4)$. No es función de $x$.
-3. En $y = \sqrt{25 - x^2}$, para cada $x \in [-5, 5]$ la raíz cuadrada principal da un único valor $y \ge 0$.
-4. Su gráfica es la semicircunferencia superior, y cada recta vertical la corta en un solo punto: sí es función, con dominio $[-5, 5]$.
+1. **Criterio de la recta vertical**: una curva es gráfica de una función de $x$ si toda recta vertical la corta **a lo sumo en un punto**.
+2. **Circunferencia** $x^2 + y^2 = 25$: probamos con la recta $x = 3$:
+
+   $$
+   9 + y^2 = 25 \implies y^2 = 16 \implies y = 4 \ \text{o} \ y = -4
+   $$
+
+   La recta $x = 3$ corta en dos puntos, $(3, 4)$ y $(3, -4)$: **no** es función de $x$.
+3. **Semicircunferencia** $y = \sqrt{25 - x^2}$: la raíz cuadrada principal da un **único** valor $y \ge 0$ para cada $x$ con $25 - x^2 \ge 0$.
+4. Dominio: $25 - x^2 \ge 0 \iff -5 \le x \le 5$. Su gráfica es la mitad superior de la circunferencia, y cada recta vertical la corta en un solo punto: **sí** es función.
 
 **Resultado final:** $x^2 + y^2 = 25$ no define una función de $x$; $y = \sqrt{25 - x^2}$ sí, con dominio $[-5, 5]$.

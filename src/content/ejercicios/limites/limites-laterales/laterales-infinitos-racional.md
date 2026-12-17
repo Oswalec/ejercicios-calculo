@@ -31,9 +31,14 @@ $$
 
 ## Solución
 
-1. Al sustituir $x = 1$ el numerador vale $3 \neq 0$ y el denominador $0$: la expresión es del tipo $\frac{3}{0}$, así que los límites laterales son infinitos y su signo depende del signo del denominador.
-2. Por la derecha ($x \to 1^+$): $x - 1 > 0$ y tiende a $0$; el numerador tiende a $3 > 0$. El cociente es positivo y crece sin cota: $\displaystyle \lim_{x \to 1^+} f(x) = +\infty$.
-3. Por la izquierda ($x \to 1^-$): $x - 1 < 0$ y tiende a $0$; el numerador tiende a $3 > 0$. El cociente es negativo y decrece sin cota: $\displaystyle \lim_{x \to 1^-} f(x) = -\infty$.
-4. Los límites laterales son distintos, así que $\displaystyle \lim_{x \to 1} f(x)$ no existe; la recta $x = 1$ es una asíntota vertical.
+1. **Tipo de expresión**: al sustituir $x = 1$ queda $\frac{3}{0}$ (numerador distinto de cero, denominador cero). Los laterales son infinitos y su **signo** lo decide el denominador.
+2. **Tabla de signos** cerca de $x = 1$:
+
+   | Lado | $x + 2$ | $x - 1$ | Cociente | Límite |
+   | --- | --- | --- | --- | --- |
+   | $x \to 1^-$ | $\to 3 > 0$ | $\to 0^-$ | negativo | $-\infty$ |
+   | $x \to 1^+$ | $\to 3 > 0$ | $\to 0^+$ | positivo | $+\infty$ |
+
+3. **Conclusión**: los laterales son distintos, así que $\lim_{x \to 1} f(x)$ no existe; la recta $x = 1$ es una asíntota vertical.
 
 **Resultado final:** $\displaystyle \lim_{x \to 1^-} \frac{x + 2}{x - 1} = -\infty$ y $\displaystyle \lim_{x \to 1^+} \frac{x + 2}{x - 1} = +\infty$

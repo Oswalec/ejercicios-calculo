@@ -43,10 +43,17 @@ $$
 
 ## Solución
 
-1. Raíz cuadrada: $x + 3 \ge 0$, es decir, $x \ge -3$.
-2. Logaritmo: su argumento debe ser positivo, $5 - x > 0$, es decir, $x < 5$.
-3. Denominador: $\ln(5 - x) \neq 0$. Como $\ln u = 0$ solo si $u = 1$, se exige $5 - x \neq 1$, es decir, $x \neq 4$.
-4. Exponencial: $e^{u}$ está definida para todo $u$, pero el exponente $\frac{1}{x}$ exige $x \neq 0$.
-5. Intersecamos: $[-3, 5)$ sin los puntos $0$ y $4$.
+1. **Estrategia**: anotamos la condición que impone cada parte y al final las intersecamos.
+2. **Condiciones**:
+
+   | Parte | Condición | Resultado |
+   | --- | --- | --- |
+   | $\sqrt{x + 3}$ | $x + 3 \ge 0$ | $x \ge -3$ |
+   | $\ln(5 - x)$ | $5 - x > 0$ | $x < 5$ |
+   | $\ln(5 - x)$ en el denominador | $5 - x \neq 1$ | $x \neq 4$ |
+   | $e^{1/x}$ | $x \neq 0$ | $x \neq 0$ |
+
+3. La tercera condición sale de que $\ln u = 0$ solo si $u = 1$.
+4. **Intersecamos**: $[-3, 5)$ sin los puntos $0$ y $4$ (ver recta numérica).
 
 **Resultado final:** $\operatorname{Dom} f = [-3, 0) \cup (0, 4) \cup (4, 5)$

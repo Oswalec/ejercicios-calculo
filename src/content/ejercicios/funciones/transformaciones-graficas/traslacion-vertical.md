@@ -27,9 +27,15 @@ Sea $f(x) = x^2$. Describe la gráfica de $g(x) = x^2 + 3$ respecto de la de $f$
 
 ## Solución
 
-1. $g(x) = f(x) + 3$: a cada valor de la función se le suma $3$, con el mismo $x$.
-2. Eso traslada la gráfica $3$ unidades **hacia arriba**: cada punto $(x, y)$ pasa a $(x, y + 3)$.
-3. El punto $(2, 4)$ de $f$ pasa a $(2, 7)$, y en efecto $g(2) = 4 + 3 = 7$.
-4. El vértice pasa de $(0, 0)$ a $(0, 3)$, y el rango cambia de $[0, \infty)$ a $[3, \infty)$.
+1. **Identificamos la forma**: $g(x) = f(x) + 3$. Se suma $3$ **fuera** de $f$, es decir, a la salida, con el mismo $x$.
+2. **Efecto**: cada punto $(x, y)$ pasa a $(x, y + 3)$. La gráfica sube $3$ unidades.
+3. **Punto pedido**:
+
+   $$
+   (2, 4) \mapsto (2, 4 + 3) = (2, 7)
+   $$
+
+   **Comprobación**: $g(2) = 2^2 + 3 = 7$.
+4. **Cambios**: el vértice pasa de $(0, 0)$ a $(0, 3)$, y el rango de $[0, \infty)$ a $[3, \infty)$.
 
 **Resultado final:** La gráfica de $g$ es la de $f$ trasladada $3$ unidades hacia arriba; $(2, 4) \mapsto (2, 7)$.

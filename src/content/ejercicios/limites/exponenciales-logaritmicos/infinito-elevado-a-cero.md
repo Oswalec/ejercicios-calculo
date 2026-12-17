@@ -17,10 +17,27 @@ $$
 
 ## Solución
 
-1. Cuando $x \to \infty$ la base tiende a $\infty$ y el exponente a $0$: indeterminación $\infty^{0}$. Para $x > 0$ escribimos $x^{1/x} = e^{\ln x / x}$, así que basta calcular $\displaystyle \lim_{x \to \infty} \frac{\ln x}{x}$.
-2. Hacemos $t = \ln x$. Cuando $x \to \infty$, $t \to \infty$, y $x = e^{t}$. Entonces $\frac{\ln x}{x} = \frac{t}{e^{t}}$.
-3. Para $t > 0$ se cumple $e^{t} > \frac{t^2}{2}$ (la función $e^{t} - 1 - t - \frac{t^2}{2}$ vale $0$ en $t = 0$ y crece para $t > 0$). Entonces $0 < \frac{t}{e^{t}} < \frac{2}{t}$.
-4. Como $\frac{2}{t} \to 0$, por el teorema del encaje $\frac{t}{e^{t}} \to 0$; es decir, $\frac{\ln x}{x} \to 0$.
-5. Por la continuidad de la exponencial: $\displaystyle \lim_{x \to \infty} x^{1/x} = e^{0} = 1$.
+1. **Tipo**: la base tiende a $\infty$ y el exponente a $0$: indeterminación $\infty^{0}$.
+2. **Método para potencias indeterminadas**: si la base es positiva, se escribe
+
+   $$
+   f(x)^{g(x)} = e^{\,g(x)\ln f(x)}
+   $$
+
+   y por la continuidad de la exponencial basta calcular el límite del exponente. Aquí $x^{1/x} = e^{\ln x/x}$, así que basta calcular $\lim_{x \to \infty} \frac{\ln x}{x}$.
+3. **Cambio de variable**: $t = \ln x$, es decir, $x = e^{t}$. Cuando $x \to \infty$, $t \to \infty$, y
+
+   $$
+   \frac{\ln x}{x} = \frac{t}{e^{t}}
+   $$
+
+4. **Desigualdad auxiliar**: para $t > 0$, $e^{t} > \frac{t^2}{2}$. La función $h(t) = e^{t} - 1 - t - \frac{t^2}{2}$ vale $0$ en $t = 0$ y $h'(t) = e^{t} - 1 - t > 0$ para $t > 0$, así que $h$ crece y es positiva.
+5. **Encaje**:
+
+   $$
+   0 < \frac{t}{e^{t}} < \frac{2}{t} \xrightarrow[t \to \infty]{} 0
+   $$
+
+6. **Resultado**: el exponente tiende a $0$, así que $\lim_{x \to \infty} x^{1/x} = e^{0} = 1$.
 
 **Resultado final:** $\displaystyle \lim_{x \to \infty} x^{1/x} = 1$

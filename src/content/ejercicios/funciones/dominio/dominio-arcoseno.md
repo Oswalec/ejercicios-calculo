@@ -34,9 +34,24 @@ $$
 
 ## Solución
 
-1. La función $\operatorname{arcsen} u$ está definida solo para $-1 \le u \le 1$.
-2. Planteamos $-1 \le \frac{x - 1}{3} \le 1$.
-3. Multiplicamos por $3 > 0$: $-3 \le x - 1 \le 3$.
-4. Sumamos $1$: $-2 \le x \le 4$.
+1. **Restricción**: $\operatorname{arcsen} u$ está definida solo para $-1 \le u \le 1$. Con $u = \frac{x - 1}{3}$:
+
+   $$
+   -1 \le \frac{x - 1}{3} \le 1
+   $$
+
+2. **Multiplicamos** las tres partes por $3 > 0$ (no cambia el sentido):
+
+   $$
+   -3 \le x - 1 \le 3
+   $$
+
+3. **Sumamos** $1$:
+
+   $$
+   -2 \le x \le 4
+   $$
+
+4. **Comprobación**: $x = -2$ da $u = -1$ y $x = 4$ da $u = 1$, los extremos permitidos.
 
 **Resultado final:** $\operatorname{Dom} f = [-2, 4]$

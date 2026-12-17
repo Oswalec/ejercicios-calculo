@@ -37,9 +37,15 @@ $$
 
 ## Solución
 
-1. Una función racional está definida para todo real excepto donde el denominador se anula.
-2. Resolvemos $x^2 - 5x + 6 = 0$: factorizando, $(x - 2)(x - 3) = 0$, de donde $x = 2$ o $x = 3$.
-3. El numerador no impone ninguna restricción.
-4. Excluimos $2$ y $3$ de $\mathbb{R}$.
+1. **Restricción**: una función racional está definida para todo real excepto donde el denominador se anula.
+2. **Buscamos los ceros del denominador** factorizando:
+
+   $$
+   x^2 - 5x + 6 = (x - 2)(x - 3) = 0 \implies x = 2 \ \text{o} \ x = 3
+   $$
+
+3. El numerador no impone restricción.
+4. **Excluimos** esos valores de $\mathbb{R}$ (ver recta numérica).
+5. **Comprobación**: en $x = 2$, el denominador es $4 - 10 + 6 = 0$; en $x = 3$, $9 - 15 + 6 = 0$.
 
 **Resultado final:** $\operatorname{Dom} f = \mathbb{R} \setminus \{2, 3\}$

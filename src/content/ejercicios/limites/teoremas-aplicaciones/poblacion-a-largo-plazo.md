@@ -31,9 +31,19 @@ $$
 
 ## Solución
 
-1. «A largo plazo» significa calcular $\displaystyle \lim_{t \to \infty} P(t)$.
-2. Numerador y denominador tienden a $\infty$. Dividimos ambos entre $t$ (para $t > 0$): $P(t) = \frac{1200}{1 + \frac{3}{t}}$.
-3. Cuando $t \to \infty$, $\frac{3}{t} \to 0$, así que $P(t) \to \frac{1200}{1} = 1200$.
-4. Además, para todo $t \ge 0$ se cumple $P(t) = 1200 \cdot \frac{t}{t + 3} < 1200$: la población crece acercándose a $1200$ mil sin superarlo.
+1. **Interpretación**: «a largo plazo» significa calcular $\lim_{t \to \infty} P(t)$.
+2. **Tipo**: $\frac{\infty}{\infty}$. Dividimos numerador y denominador entre $t$:
+
+   $$
+   P(t) = \frac{1200t}{t + 3} = \frac{1200}{1 + \frac{3}{t}}
+   $$
+
+3. **Pasamos al límite** ($\frac{3}{t} \to 0$):
+
+   $$
+   \lim_{t \to \infty} P(t) = \frac{1200}{1} = 1200
+   $$
+
+4. **Nunca se supera**: para $t \ge 0$, $\frac{t}{t + 3} < 1$, así que $P(t) < 1200$. La población crece acercándose a $1200$ mil (asíntota horizontal) sin alcanzarlo.
 
 **Resultado final:** $\displaystyle \lim_{t \to \infty} P(t) = 1200$; la población se estabiliza en $1\,200\,000$ bacterias.

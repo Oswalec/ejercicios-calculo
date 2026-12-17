@@ -84,9 +84,23 @@ Sea $f(x) = \lfloor x \rfloor$, el máximo entero menor o igual que $x$. Calcula
 
 ## Solución
 
-1. $\lfloor x \rfloor$ es el único entero $n$ tal que $n \le x < n + 1$.
-2. $f(2.7) = 2$, porque $2 \le 2.7 < 3$, y $f(5) = 5$, porque $5$ ya es entero.
-3. Con negativos hay que tener cuidado: $f(-2.3) = -3$, porque $-3 \le -2.3 < -2$, y $f(-0.5) = -1$, porque $-1 \le -0.5 < 0$.
-4. En $[0, 3)$: $f(x) = 0$ en $[0, 1)$, $f(x) = 1$ en $[1, 2)$ y $f(x) = 2$ en $[2, 3)$. La gráfica son tres escalones horizontales, cada uno con el extremo izquierdo incluido (punto lleno) y el derecho excluido (punto vacío).
+1. **Definición**: $\lfloor x \rfloor$ es el único entero $n$ tal que
+
+   $$
+   n \le x < n + 1
+   $$
+
+   Es decir, se redondea siempre **hacia abajo**.
+2. **Evaluaciones**:
+
+   | $x$ | Intervalo $n \le x < n + 1$ | $\lfloor x \rfloor$ |
+   | --- | --- | --- |
+   | $2.7$ | $2 \le 2.7 < 3$ | $2$ |
+   | $5$ | $5 \le 5 < 6$ | $5$ |
+   | $-2.3$ | $-3 \le -2.3 < -2$ | $-3$ |
+   | $-0.5$ | $-1 \le -0.5 < 0$ | $-1$ |
+
+3. **Cuidado con los negativos**: $\lfloor -2.3 \rfloor$ es $-3$ y no $-2$, porque $-2 > -2.3$.
+4. **Gráfica en $[0, 3)$**: $f = 0$ en $[0, 1)$, $f = 1$ en $[1, 2)$ y $f = 2$ en $[2, 3)$. Son tres escalones con el extremo izquierdo incluido (punto lleno) y el derecho excluido (punto vacío).
 
 **Resultado final:** $f(2.7) = 2$, $f(5) = 5$, $f(-2.3) = -3$, $f(-0.5) = -1$.

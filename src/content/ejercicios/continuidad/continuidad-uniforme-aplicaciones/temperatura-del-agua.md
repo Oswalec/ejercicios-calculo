@@ -40,9 +40,19 @@ $$
 
 ## Solución
 
-1. $T(20) = 20 + 80 = 100$, que coincide con el límite por la izquierda.
-2. Por la derecha: $\displaystyle \lim_{t \to 20^+} T(t) = 100$.
-3. Los tres valores coinciden: el modelo es continuo en $t = 20$. Físicamente tiene sentido, porque la temperatura no salta de golpe: sube hasta $100$ °C y se mantiene mientras hierve.
-4. A los $12$ minutos: $T(12) = 20 + 48 = 68$ °C.
+1. **Continuidad en el punto de cambio** $a$: hay que comprobar que coinciden el valor, el límite por la izquierda y el límite por la derecha.
+2. **En $t = 20$**:
+
+   $$
+   T(20) = 20 + 4(20) = 100, \qquad \lim_{t \to 20^-} T(t) = 100, \qquad \lim_{t \to 20^+} T(t) = 100
+   $$
+
+   Los tres coinciden: el modelo es continuo.
+3. **Sentido físico**: la temperatura no salta de golpe; sube hasta $100$ °C y se mantiene mientras el agua hierve.
+4. **A los $12$ minutos** ($12 \le 20$, primer tramo):
+
+   $$
+   T(12) = 20 + 4(12) = 68
+   $$
 
 **Resultado final:** Es continuo en $t = 20$; $T(12) = 68$ °C.

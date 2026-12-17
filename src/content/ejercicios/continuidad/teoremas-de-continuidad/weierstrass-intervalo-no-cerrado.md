@@ -32,9 +32,15 @@ Muestra que $f(x) = \dfrac{1}{x}$ es continua en $(0, 1]$ pero no alcanza un má
 
 ## Solución
 
-1. $f$ es continua en $(0, 1]$, porque $x \neq 0$ en todo el intervalo.
-2. No tiene máximo: para cualquier $M > 0$, el punto $x = \frac{1}{M + 1} \in (0, 1]$ cumple $f(x) = M + 1 > M$. Ningún valor es el mayor.
-3. Sí tiene mínimo: $f$ es decreciente, así que el menor valor se alcanza en $x = 1$, con $f(1) = 1$.
-4. No contradice el teorema: Weierstrass exige un intervalo **cerrado** $[a, b]$, y $(0, 1]$ no lo es; cerca de $0$ la función crece sin cota.
+1. **Continuidad**: $f$ es continua en $(0, 1]$, porque allí $x \neq 0$.
+2. **No hay máximo**: dado cualquier $M > 0$, el punto $x = \frac{1}{M + 1}$ está en $(0, 1]$ y
+
+   $$
+   f\left(\frac{1}{M + 1}\right) = M + 1 > M
+   $$
+
+   Ningún valor es el mayor: $f$ no está acotada superiormente.
+3. **Sí hay mínimo**: $f$ es decreciente, así que el menor valor está en $x = 1$: $f(1) = 1$.
+4. **No contradice el teorema**: Weierstrass exige un intervalo **cerrado** $[a, b]$, y $(0, 1]$ no lo es. Cerca de $0$ la función crece sin cota.
 
 **Resultado final:** $f$ no alcanza máximo en $(0, 1]$ (no está acotada); no contradice el teorema, porque el intervalo no es cerrado.

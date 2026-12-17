@@ -33,9 +33,20 @@ $$
 
 ## Solución
 
-1. El numerador no tiene límite (oscila), pero está acotado: como $-1 \le \operatorname{sen} x \le 1$, se cumple $1 \le 2 + \operatorname{sen} x \le 3$.
-2. Para $x > 0$ dividimos entre $x$ sin cambiar el sentido de las desigualdades: $\frac{1}{x} \le \frac{2 + \operatorname{sen} x}{x} \le \frac{3}{x}$.
-3. Las cotas cumplen $\frac{1}{x} \to 0$ y $\frac{3}{x} \to 0$ cuando $x \to \infty$.
-4. Por el teorema del encaje, el límite es $0$.
+1. **Problema**: el numerador oscila (no tiene límite), pero está acotado.
+2. **Acotamos** el numerador: de $-1 \le \operatorname{sen} x \le 1$, sumando $2$,
+
+   $$
+   1 \le 2 + \operatorname{sen} x \le 3
+   $$
+
+3. **Dividimos** entre $x > 0$ (no cambia el sentido):
+
+   $$
+   \frac{1}{x} \le \frac{2 + \operatorname{sen} x}{x} \le \frac{3}{x}
+   $$
+
+4. **Límite de las cotas**: $\frac{1}{x} \to 0$ y $\frac{3}{x} \to 0$ cuando $x \to \infty$.
+5. **Teorema del encaje**: el límite es $0$.
 
 **Resultado final:** $\displaystyle \lim_{x \to \infty} \frac{2 + \operatorname{sen} x}{x} = 0$

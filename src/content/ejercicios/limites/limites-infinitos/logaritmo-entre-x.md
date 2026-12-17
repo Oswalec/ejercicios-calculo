@@ -26,9 +26,19 @@ $$
 
 ## Solución
 
-1. El logaritmo solo está definido para $x > 0$, por eso el límite se toma por la derecha.
-2. Escribimos la expresión como un producto: $\frac{\ln x}{x} = \ln x \cdot \frac{1}{x}$.
-3. Cuando $x \to 0^+$: $\ln x \to -\infty$ y $\frac{1}{x} \to +\infty$.
-4. El producto de una cantidad que tiende a $-\infty$ por otra que tiende a $+\infty$ tiende a $-\infty$. No es una indeterminación: ambos factores crecen en valor absoluto y el signo del producto es negativo.
+1. **Dominio**: $\ln x$ solo existe para $x > 0$, así que el límite se toma por la derecha.
+2. **Escribimos como producto**:
+
+   $$
+   \frac{\ln x}{x} = \ln x \cdot \frac{1}{x}
+   $$
+
+3. **Comportamiento de cada factor** cuando $x \to 0^+$:
+
+   $$
+   \ln x \to -\infty, \qquad \frac{1}{x} \to +\infty
+   $$
+
+4. **Producto**: $(-\infty) \cdot (+\infty) = -\infty$. No es indeterminación: ambos factores crecen en valor absoluto y el signo del producto es negativo.
 
 **Resultado final:** $\displaystyle \lim_{x \to 0^+} \frac{\ln x}{x} = -\infty$

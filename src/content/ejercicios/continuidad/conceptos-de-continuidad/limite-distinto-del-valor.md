@@ -35,9 +35,19 @@ $$
 
 ## Solución
 
-1. Condición (i): $f(2) = 3$ está definido.
-2. Condición (ii): para $x \neq 2$, $\frac{x^2 - 4}{x - 2} = x + 2$, así que $\displaystyle \lim_{x \to 2} f(x) = 4$. El límite existe.
-3. Condición (iii): $\displaystyle \lim_{x \to 2} f(x) = 4 \neq 3 = f(2)$. Falla.
-4. La discontinuidad es removible: redefiniendo $f(2) = 4$ la función sería continua.
+1. **Definición**: $f$ es continua en $a$ si se cumplen las tres condiciones
+
+   $$
+   \text{(i) } f(a) \text{ existe}, \qquad \text{(ii) } \lim_{x \to a} f(x) \text{ existe}, \qquad \text{(iii) } \lim_{x \to a} f(x) = f(a)
+   $$
+2. **Condición (i)**: $f(2) = 3$.
+3. **Condición (ii)**: para $x \neq 2$ simplificamos,
+
+   $$
+   \frac{x^2 - 4}{x - 2} = \frac{(x - 2)(x + 2)}{x - 2} = x + 2 \implies \lim_{x \to 2} f(x) = 4
+   $$
+
+4. **Condición (iii)**: $4 \neq 3$. **Falla**.
+5. **Tipo**: el límite existe pero no coincide con el valor: discontinuidad **removible**. Se arregla redefiniendo $f(2) = 4$.
 
 **Resultado final:** $f$ no es continua en $x = 2$, porque $\displaystyle \lim_{x \to 2} f(x) = 4 \neq f(2) = 3$.

@@ -66,9 +66,15 @@ Sea $f(x) = \lfloor x \rfloor$. ¿Es continua en $x = 2$? ¿Es continua por la i
 
 ## Solución
 
-1. $f(2) = 2$.
-2. Por la derecha: si $2 \le x < 3$, $\lfloor x \rfloor = 2$, así que $\displaystyle \lim_{x \to 2^+} f(x) = 2 = f(2)$. Es continua por la derecha.
-3. Por la izquierda: si $1 \le x < 2$, $\lfloor x \rfloor = 1$, así que $\displaystyle \lim_{x \to 2^-} f(x) = 1 \neq f(2)$. No es continua por la izquierda.
-4. Como los límites laterales son distintos, el límite bilateral no existe y $f$ no es continua en $2$.
+1. **Valor**: $f(2) = \lfloor 2 \rfloor = 2$.
+2. **Fórmula a cada lado** de $2$:
+
+   | Lado | Intervalo | $\lfloor x \rfloor$ | Límite | ¿Coincide con $f(2)$? |
+   | --- | --- | --- | --- | --- |
+   | derecha | $2 \le x < 3$ | $2$ | $2$ | sí |
+   | izquierda | $1 \le x < 2$ | $1$ | $1$ | no |
+
+3. **Continuidad lateral**: es continua por la derecha, pero no por la izquierda.
+4. **Continuidad**: los laterales son distintos, así que el límite no existe y $f$ no es continua en $2$ (discontinuidad de salto).
 
 **Resultado final:** $f$ no es continua en $x = 2$; es continua por la derecha pero no por la izquierda.

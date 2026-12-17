@@ -19,9 +19,16 @@ Halla $a$ para que la demanda sea continua en $p = 20$ e interpreta.
 
 ## Solución
 
-1. $q(20) = a - 80$ y coincide con el límite por la izquierda.
-2. Por la derecha: $\displaystyle \lim_{p \to 20^+} q(p) = 0$.
-3. Igualamos: $a - 80 = 0$, de donde $a = 80$. Así $q(p) = 80 - 4p$ en $[0, 20]$.
-4. Interpretación: la demanda cae linealmente desde $80$ unidades (precio $0$) hasta $0$ unidades exactamente en el precio $20$, sin saltos. Con otro valor de $a$, el modelo diría que un céntimo más de precio hace desaparecer de golpe $a - 80$ unidades de demanda.
+1. **Continuidad en el punto de cambio** $a$: hay que comprobar que coinciden el valor, el límite por la izquierda y el límite por la derecha.
+2. **Valor y límite por la izquierda**: $q(20) = a - 4(20) = a - 80$.
+3. **Límite por la derecha**: $\lim_{p \to 20^+} q(p) = 0$.
+4. **Igualamos**:
+
+   $$
+   a - 80 = 0 \implies a = 80
+   $$
+
+   Así, $q(p) = 80 - 4p$ en $[0, 20]$.
+5. **Interpretación**: la demanda cae linealmente desde $80$ unidades (precio $0$) hasta $0$ exactamente en el precio $20$, sin saltos. Con otro $a$, un céntimo más de precio haría desaparecer de golpe $a - 80$ unidades.
 
 **Resultado final:** $a = 80$; la demanda es $q(p) = 80 - 4p$ y se anula justo en $p = 20$.

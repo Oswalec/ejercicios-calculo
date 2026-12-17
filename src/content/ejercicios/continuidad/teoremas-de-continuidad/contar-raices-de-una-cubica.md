@@ -26,10 +26,16 @@ Demuestra que $p(x) = x^3 - 6x + 2$ tiene exactamente tres raíces reales.
 
 ## Solución
 
-1. $p$ es un polinomio, continuo en $\mathbb{R}$. Evaluamos en algunos puntos: $p(-3) = -27 + 18 + 2 = -7$, $p(0) = 2$, $p(1) = 1 - 6 + 2 = -3$ y $p(3) = 27 - 18 + 2 = 11$.
-2. Hay cambios de signo en $[-3, 0]$, en $[0, 1]$ y en $[1, 3]$.
-3. Por el teorema de Bolzano, hay al menos una raíz en cada uno de los intervalos $(-3, 0)$, $(0, 1)$ y $(1, 3)$. Como son disjuntos, hay al menos tres raíces distintas.
-4. Un polinomio de grado $3$ tiene a lo sumo $3$ raíces reales.
-5. Por lo tanto, tiene exactamente tres.
+1. **Estrategia**: probar «al menos tres» con Bolzano y «a lo sumo tres» con el grado.
+2. **Tabla de valores** ($p$ es continuo en $\mathbb{R}$):
+
+   | $x$ | $-3$ | $0$ | $1$ | $3$ |
+   | --- | --- | --- | --- | --- |
+   | $p(x)$ | $-7$ | $2$ | $-3$ | $11$ |
+   | Signo | $-$ | $+$ | $-$ | $+$ |
+
+3. **Al menos tres**: hay cambio de signo en $(-3, 0)$, en $(0, 1)$ y en $(1, 3)$. Por Bolzano hay una raíz en cada uno, y como los intervalos son disjuntos, son tres raíces distintas.
+4. **A lo sumo tres**: un polinomio de grado $3$ tiene como máximo $3$ raíces reales.
+5. **Conclusión**: tiene exactamente tres.
 
 **Resultado final:** $p$ tiene exactamente tres raíces reales, una en cada intervalo $(-3, 0)$, $(0, 1)$ y $(1, 3)$.

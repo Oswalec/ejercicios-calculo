@@ -33,9 +33,19 @@ $$
 
 ## Solución
 
-1. El seno no tiene límite cuando $x \to \infty$ (oscila entre $-1$ y $1$), así que no se puede aplicar la propiedad del cociente. Pero es una función acotada.
-2. Para todo $x$: $-1 \le \operatorname{sen} x \le 1$. Dividiendo entre $x > 0$ (no cambia el sentido de las desigualdades): $-\frac{1}{x} \le \frac{\operatorname{sen} x}{x} \le \frac{1}{x}$.
-3. Las cotas cumplen $\displaystyle \lim_{x \to \infty} \left(-\frac{1}{x}\right) = 0$ y $\displaystyle \lim_{x \to \infty} \frac{1}{x} = 0$.
-4. Por el teorema del encaje, $\displaystyle \lim_{x \to \infty} \frac{\operatorname{sen} x}{x} = 0$.
+1. **Problema**: $\operatorname{sen} x$ no tiene límite cuando $x \to \infty$ (oscila), así que no sirve la propiedad del cociente. Pero está acotado.
+2. **Acotamos**: para todo $x$, $-1 \le \operatorname{sen} x \le 1$. Dividimos entre $x > 0$ (no cambia el sentido):
+
+   $$
+   -\frac{1}{x} \le \frac{\operatorname{sen} x}{x} \le \frac{1}{x}
+   $$
+
+3. **Límite de las cotas**:
+
+   $$
+   \lim_{x \to \infty} \left(-\frac{1}{x}\right) = 0, \qquad \lim_{x \to \infty} \frac{1}{x} = 0
+   $$
+
+4. **Teorema del encaje**: la función queda atrapada entre dos expresiones que tienden a $0$, así que su límite es $0$. Regla: acotada por algo que tiende a $0$ da $0$.
 
 **Resultado final:** $\displaystyle \lim_{x \to \infty} \frac{\operatorname{sen} x}{x} = 0$

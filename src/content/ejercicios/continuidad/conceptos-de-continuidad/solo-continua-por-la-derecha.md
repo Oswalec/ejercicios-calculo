@@ -40,9 +40,17 @@ Estudia la continuidad de $f$ en $x = 0$.
 
 ## Solución
 
-1. Para $x > 0$, $\frac{|x|}{x} = 1$; para $x < 0$, $\frac{|x|}{x} = -1$.
-2. Por la derecha: $\displaystyle \lim_{x \to 0^+} f(x) = 1 = f(0)$. Es continua por la derecha.
-3. Por la izquierda: $\displaystyle \lim_{x \to 0^-} f(x) = -1 \neq f(0)$. No es continua por la izquierda.
-4. Los límites laterales son distintos ($-1$ y $1$), así que no existe el límite bilateral y $f$ no es continua en $0$. Ningún valor de $f(0)$ podría hacerla continua.
+1. **Simplificamos** según el signo de $x$:
+   - Si $x > 0$: $|x| = x$, así que $f(x) = 1$.
+   - Si $x < 0$: $|x| = -x$, así que $f(x) = -1$.
+2. **Comparamos con $f(0) = 1$**:
+
+   | Lado | Límite | ¿Coincide con $f(0)$? |
+   | --- | --- | --- |
+   | derecha | $1$ | sí: continua por la derecha |
+   | izquierda | $-1$ | no |
+
+3. **Conclusión**: los laterales son distintos ($-1$ y $1$), así que no existe el límite y $f$ no es continua en $0$.
+4. **Ningún valor de $f(0)$ la arreglaría**: es una discontinuidad de salto, no removible.
 
 **Resultado final:** $f$ no es continua en $x = 0$; solo es continua por la derecha.

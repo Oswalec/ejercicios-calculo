@@ -27,9 +27,16 @@ Sea $f(x) = x^2$. Describe la gráfica de $g(x) = (x - 4)^2$ respecto de la de $
 
 ## Solución
 
-1. $g(x) = f(x - 4)$. El valor que $f$ toma en $0$, $g$ lo toma cuando $x - 4 = 0$, es decir, en $x = 4$.
-2. Por eso la gráfica se traslada $4$ unidades **hacia la derecha**: cada punto $(x, y)$ pasa a $(x + 4, y)$.
-3. El signo engaña: $f(x - h)$ con $h > 0$ desplaza a la derecha, no a la izquierda.
-4. El vértice pasa de $(0, 0)$ a $(4, 0)$; el rango no cambia.
+1. **Identificamos la forma**: $g(x) = f(x - 4)$. El cambio está **dentro** de $f$, es decir, sobre $x$.
+2. **Razonamiento**: $f$ vale $0$ cuando su argumento es $0$. En $g$, eso ocurre cuando
+
+   $$
+   x - 4 = 0 \implies x = 4
+   $$
+
+   Lo que $f$ hacía en $0$, $g$ lo hace en $4$.
+3. **Efecto**: cada punto $(x, y)$ pasa a $(x + 4, y)$. La gráfica se mueve $4$ unidades **a la derecha**.
+4. **El signo engaña**: $f(x - h)$ con $h > 0$ desplaza a la derecha, no a la izquierda.
+5. **Cambios**: el vértice pasa de $(0, 0)$ a $(4, 0)$; el rango no cambia.
 
 **Resultado final:** La gráfica de $g$ es la de $f$ trasladada $4$ unidades hacia la derecha, con vértice en $(4, 0)$.

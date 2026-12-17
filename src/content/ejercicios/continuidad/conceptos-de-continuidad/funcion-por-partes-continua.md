@@ -35,9 +35,26 @@ $$
 
 ## Solución
 
-1. Condición (i): $f(2) = 5$ está definido.
-2. Condición (ii): calculamos los límites laterales. Por la izquierda, $\displaystyle \lim_{x \to 2^-} (x^2 + 1) = 5$; por la derecha, $\displaystyle \lim_{x \to 2^+} (3x - 1) = 5$. Son iguales, así que $\displaystyle \lim_{x \to 2} f(x) = 5$.
-3. Condición (iii): $\displaystyle \lim_{x \to 2} f(x) = 5 = f(2)$.
-4. Se cumplen las tres condiciones.
+1. **Definición**: $f$ es continua en $a$ si se cumplen las tres condiciones
+
+   $$
+   \text{(i) } f(a) \text{ existe}, \qquad \text{(ii) } \lim_{x \to a} f(x) \text{ existe}, \qquad \text{(iii) } \lim_{x \to a} f(x) = f(a)
+   $$
+2. **Condición (i)**: $f(2) = 5$ (tramo del medio).
+3. **Condición (ii)**: límites laterales.
+
+   $$
+   \lim_{x \to 2^-} \left(x^2 + 1\right) = 5, \qquad \lim_{x \to 2^+} (3x - 1) = 5
+   $$
+
+   Son iguales, así que $\lim_{x \to 2} f(x) = 5$.
+4. **Condición (iii)**: $\lim_{x \to 2} f(x) = 5 = f(2)$.
+5. **Resumen**:
+
+   | Condición | Valor | ¿Cumple? |
+   | --- | --- | --- |
+   | (i) $f(2)$ | $5$ | sí |
+   | (ii) límite | $5$ | sí |
+   | (iii) límite $= f(2)$ | $5 = 5$ | sí |
 
 **Resultado final:** $f$ es continua en $x = 2$.

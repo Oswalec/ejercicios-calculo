@@ -104,9 +104,24 @@ De una lámina cuadrada de $20$ cm de lado se recortan cuadrados de lado $x$ en 
 
 ## Solución
 
-1. Al recortar $x$ en cada esquina, la base queda de lado $20 - 2x$ y la altura de la caja es $x$.
-2. Volumen = área de la base × altura: $V(x) = x(20 - 2x)^2$.
-3. Dominio con sentido físico: la altura debe ser positiva ($x > 0$) y el lado de la base también ($20 - 2x > 0$, es decir, $x < 10$). Entonces $0 < x < 10$.
-4. $V(2) = 2(20 - 4)^2 = 2 \cdot 256 = 512$ cm³.
+1. **Medidas de la caja**: al recortar $x$ en cada esquina, la base queda de lado $20 - 2x$ y la altura es $x$.
+2. **Volumen** = área de la base × altura:
+
+   $$
+   V(x) = (20 - 2x)^2 \cdot x = x(20 - 2x)^2
+   $$
+
+3. **Dominio con sentido físico**: dos condiciones:
+
+   $$
+   x > 0 \ \text{(altura)}, \qquad 20 - 2x > 0 \implies x < 10 \ \text{(lado de la base)}
+   $$
+
+   Entonces $0 < x < 10$.
+4. **Evaluamos** en $x = 2$:
+
+   $$
+   V(2) = 2(20 - 4)^2 = 2 \cdot 256 = 512 \ \text{cm}^3
+   $$
 
 **Resultado final:** $V(x) = x(20 - 2x)^2$, con dominio $(0, 10)$; $V(2) = 512$ cm³.

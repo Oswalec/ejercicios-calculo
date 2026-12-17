@@ -35,8 +35,24 @@ $$
 
 ## Solución
 
-1. $\tan u = \frac{\operatorname{sen} u}{\cos u}$ está definida cuando $\cos u \neq 0$, es decir, cuando $u \neq \frac{\pi}{2} + k\pi$ con $k \in \mathbb{Z}$.
-2. Aquí $u = 2x$, así que se exige $2x \neq \frac{\pi}{2} + k\pi$.
-3. Dividimos entre $2$: $x \neq \frac{\pi}{4} + \frac{k\pi}{2}$, con $k \in \mathbb{Z}$.
+1. **Restricción de la tangente**: $\tan u = \frac{\operatorname{sen} u}{\cos u}$ existe cuando $\cos u \neq 0$, es decir,
+
+   $$
+   u \neq \frac{\pi}{2} + k\pi, \qquad k \in \mathbb{Z}
+   $$
+
+2. **Aplicamos** con $u = 2x$:
+
+   $$
+   2x \neq \frac{\pi}{2} + k\pi
+   $$
+
+3. **Dividimos** entre $2$:
+
+   $$
+   x \neq \frac{\pi}{4} + \frac{k\pi}{2}, \qquad k \in \mathbb{Z}
+   $$
+
+4. **Comprobación**: con $k = 0$, $x = \frac{\pi}{4}$ da $\tan\frac{\pi}{2}$, que no existe. Los puntos excluidos están separados por $\frac{\pi}{2}$, que es el periodo de $\tan(2x)$.
 
 **Resultado final:** $\operatorname{Dom} f = \left\{x \in \mathbb{R} : x \neq \dfrac{\pi}{4} + \dfrac{k\pi}{2},\ k \in \mathbb{Z}\right\}$

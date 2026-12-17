@@ -28,9 +28,21 @@ Sean $f(x) = \sqrt{x}$ y $g(x) = 4 - x^2$. Halla $f \circ g$ y $g \circ f$ con s
 
 ## Solución
 
-1. $(f \circ g)(x) = \sqrt{4 - x^2}$. Se necesita $x \in \operatorname{Dom} g = \mathbb{R}$ y $g(x) \ge 0$: $4 - x^2 \ge 0$, es decir, $-2 \le x \le 2$.
-2. $(g \circ f)(x) = g(\sqrt{x}) = 4 - (\sqrt{x})^2$. Se necesita $x \in \operatorname{Dom} f = [0, \infty)$.
-3. Para $x \ge 0$ se cumple $(\sqrt{x})^2 = x$, así que $(g \circ f)(x) = 4 - x$.
-4. Aunque $4 - x$ esté definida para todo real, el dominio de $g \circ f$ es $[0, \infty)$, heredado de $f$.
+1. **$f \circ g$**: se mete $g$ dentro de $f$:
+
+   $$
+   (f \circ g)(x) = f\left(4 - x^2\right) = \sqrt{4 - x^2}
+   $$
+
+   **Dominio**: $x \in \mathbb{R}$ y $g(x) \ge 0$, es decir, $4 - x^2 \ge 0 \iff -2 \le x \le 2$.
+2. **$g \circ f$**: se mete $f$ dentro de $g$:
+
+   $$
+   (g \circ f)(x) = g\left(\sqrt{x}\right) = 4 - \left(\sqrt{x}\right)^2
+   $$
+
+   **Dominio**: hace falta $x \in \operatorname{Dom} f = [0, \infty)$.
+3. **Simplificamos**: para $x \ge 0$, $\left(\sqrt{x}\right)^2 = x$, así que $(g \circ f)(x) = 4 - x$.
+4. **Cuidado**: aunque $4 - x$ esté definida en todo $\mathbb{R}$, el dominio de $g \circ f$ es $[0, \infty)$, heredado de $f$.
 
 **Resultado final:** $(f \circ g)(x) = \sqrt{4 - x^2}$ con dominio $[-2, 2]$; $(g \circ f)(x) = 4 - x$ con dominio $[0, \infty)$.

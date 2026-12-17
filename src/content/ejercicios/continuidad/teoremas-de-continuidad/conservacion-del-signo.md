@@ -29,9 +29,15 @@ Sea $f(x) = x^2 - 2$. Como $f(1.5) > 0$, el teorema de conservación del signo a
 
 ## Solución
 
-1. Teorema de conservación del signo: si $f$ es continua en $a$ y $f(a) > 0$, existe $\delta > 0$ tal que $f(x) > 0$ para todo $x \in (a - \delta, a + \delta)$.
-2. $f(1.5) = 2.25 - 2 = 0.25 > 0$, y $f$ es continua, así que el teorema se aplica.
-3. Para hallar un $\delta$ concreto: $f(x) > 0$ si y solo si $x^2 > 2$, y para $x > 0$ eso equivale a $x > \sqrt{2} \approx 1.4142$.
-4. Con $\delta = 0.08$: el intervalo es $(1.42,\ 1.58)$ y todos sus puntos cumplen $x > 1.42 > \sqrt{2}$. Por lo tanto $f(x) > 0$ en todo él.
+1. **Teorema de conservación del signo**: si $f$ es continua en $a$ y $f(a) > 0$, existe $\delta > 0$ tal que $f(x) > 0$ para todo $x \in (a - \delta, a + \delta)$.
+2. **Hipótesis**: $f$ es continua y $f(1.5) = 2.25 - 2 = 0.25 > 0$. El teorema se aplica.
+3. **Dónde es positiva**: para $x > 0$,
+
+   $$
+   f(x) > 0 \iff x^2 > 2 \iff x > \sqrt{2} \approx 1.4142
+   $$
+
+4. **Elegimos $\delta$** para que el intervalo quede a la derecha de $\sqrt{2}$: la distancia de $1.5$ a $\sqrt{2}$ es $\approx 0.086$, así que sirve $\delta = 0.08$.
+5. **Verificación**: el intervalo es $(1.42, 1.58)$ y todos sus puntos cumplen $x > 1.42 > \sqrt{2}$, así que $f(x) > 0$.
 
 **Resultado final:** Por ejemplo, $f(x) > 0$ en $(1.42,\ 1.58)$ (con $\delta = 0.08$).

@@ -33,9 +33,23 @@ $$
 
 ## Solución
 
-1. $f(1) = 1 + 3 = 4$.
-2. Por la izquierda: $\displaystyle \lim_{x \to 1^-} (x + 1) = 2$. Por la derecha: $\displaystyle \lim_{x \to 1^+} (x + 3) = 4$.
-3. Ambos límites laterales son finitos pero distintos: el límite bilateral no existe y la discontinuidad es **de salto**.
-4. La magnitud del salto es $4 - 2 = 2$. Ninguna redefinición de $f(1)$ la elimina.
+1. **Clasificación** de una discontinuidad en $a$:
+
+   | Tipo | Límites laterales |
+   | --- | --- |
+   | removible | iguales y finitos |
+   | de salto | finitos y distintos |
+   | infinita | al menos uno infinito |
+   | oscilatoria | no existen (la función oscila) |
+
+2. **Valor**: $f(1) = 1 + 3 = 4$ (tramo $x \ge 1$).
+3. **Límites laterales**:
+
+   $$
+   \lim_{x \to 1^-} (x + 1) = 2, \qquad \lim_{x \to 1^+} (x + 3) = 4
+   $$
+
+4. **Tipo**: finitos y distintos: **de salto**, de magnitud $4 - 2 = 2$.
+5. Ninguna redefinición de $f(1)$ la elimina, porque el límite bilateral no existe.
 
 **Resultado final:** Discontinuidad de salto en $x = 1$, de magnitud $2$.
