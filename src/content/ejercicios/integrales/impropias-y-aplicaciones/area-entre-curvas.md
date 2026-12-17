@@ -38,10 +38,23 @@ $$
 
 ## Solución
 
-1. Hallamos los puntos de corte igualando: $x = x^2$, es decir, $x^2 - x = x(x - 1) = 0$, de donde $x = 0$ y $x = 1$.
-2. Vemos qué curva está arriba en $(0, 1)$: por ejemplo en $x = \frac{1}{2}$, la recta $y = x$ vale $\frac{1}{2}$ y la parábola $y = x^2$ vale $\frac{1}{4}$. La recta está arriba.
-3. El área es la integral de la curva de arriba menos la de abajo: $A = \int_{0}^{1} \left(x - x^2\right)\,dx$.
-4. Integramos: $\left[\frac{x^2}{2} - \frac{x^3}{3}\right]_{0}^{1} = \frac{1}{2} - \frac{1}{3} - 0$.
-5. Operamos: $\frac{3}{6} - \frac{2}{6} = \frac{1}{6}$ unidades cuadradas.
+1. Puntos de corte, igualando las curvas:
+
+   $$
+   x = x^2 \iff x^2 - x = 0 \iff x(x - 1) = 0 \implies x = 0,\ x = 1
+   $$
+
+2. Curva superior en $(0, 1)$: en $x = \frac{1}{2}$, la recta vale $\frac{1}{2}$ y la parábola $\frac{1}{4}$. La recta está arriba.
+3. Área como integral de «superior menos inferior»:
+
+   $$
+   A = \int_{0}^{1} \left(x - x^2\right) dx
+   $$
+
+4. Integramos y evaluamos:
+
+   $$
+   A = \left[\frac{x^2}{2} - \frac{x^3}{3}\right]_{0}^{1} = \frac{1}{2} - \frac{1}{3} = \frac{3}{6} - \frac{2}{6} = \frac{1}{6}
+   $$
 
 **Resultado final:** $A = \dfrac{1}{6}$

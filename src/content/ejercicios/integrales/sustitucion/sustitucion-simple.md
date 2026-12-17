@@ -17,10 +17,21 @@ $$
 
 ## Solución
 
-1. Observamos que $2x$ es la derivada de $x^2 + 1$. Esto sugiere el cambio de variable $u = x^2 + 1$.
-2. Diferenciamos: $du = 2x\,dx$.
-3. Sustituimos en la integral: $\int 2x(x^2 + 1)^5\,dx = \int u^5\,du$.
-4. Integramos con la regla de la potencia: $\int u^5\,du = \frac{u^6}{6} + C$.
-5. Regresamos a la variable original: $\frac{(x^2 + 1)^6}{6} + C$.
+1. Idea: buscamos una expresión cuya derivada también aparezca en el integrando. Aquí $2x$ es la derivada de $x^2 + 1$.
+2. Cambio de variable:
+
+   $$
+   u = x^2 + 1 \qquad du = 2x\,dx
+   $$
+
+3. Sustituimos: el factor $2x\,dx$ se convierte en $du$ y la potencia en $u^5$:
+
+   $$
+   \int (x^2 + 1)^5 \cdot 2x\,dx = \int u^5\,du
+   $$
+
+4. Regla de la potencia: $\int u^5\,du = \frac{u^6}{6} + C$.
+5. Regresamos a $x$: $\frac{(x^2 + 1)^6}{6} + C$.
+6. Comprobación (regla de la cadena): $\left[\frac{(x^2 + 1)^6}{6}\right]' = \frac{6(x^2 + 1)^5 \cdot 2x}{6} = 2x(x^2 + 1)^5$.
 
 **Resultado final:** $\displaystyle \int 2x(x^2 + 1)^5\,dx = \frac{(x^2 + 1)^6}{6} + C$

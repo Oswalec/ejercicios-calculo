@@ -34,9 +34,25 @@ Calcula $\displaystyle \int_{0}^{1} \sqrt{1 - x^2}\,dx$ e interpreta el resultad
 
 ## Solución
 
-1. $x = \operatorname{sen}\theta$, $dx = \cos\theta\,d\theta$ y $\sqrt{1 - x^2} = \cos\theta$. Límites: $x = 0 \Rightarrow \theta = 0$; $x = 1 \Rightarrow \theta = \frac{\pi}{2}$.
-2. $\int_{0}^{\pi/2}\cos^2\theta\,d\theta = \frac{1}{2}\int_{0}^{\pi/2}\left(1 + \cos 2\theta\right)d\theta = \frac{1}{2}\left[\theta + \frac{\operatorname{sen} 2\theta}{2}\right]_{0}^{\pi/2}$.
-3. $= \frac{1}{2} \cdot \frac{\pi}{2} = \frac{\pi}{4}$.
-4. Interpretación: $y = \sqrt{1 - x^2}$ es la semicircunferencia de radio $1$, y el área bajo ella en $[0, 1]$ es un cuarto del círculo: $\frac{\pi \cdot 1^2}{4}$.
+1. El radical $\sqrt{1 - x^2}$ tiene la forma $\sqrt{a^2 - x^2}$ con $a = 1$. Sustitución:
+
+   $$
+   x = \operatorname{sen}\theta \qquad dx = \cos\theta\,d\theta \qquad \sqrt{1 - x^2} = \cos\theta
+   $$
+
+2. Cambiamos los límites con $\theta = \operatorname{arcsen} x$:
+
+   $$
+   x = 0 \implies \theta = 0, \qquad x = 1 \implies \theta = \frac{\pi}{2}
+   $$
+
+3. La integral queda en $\theta$; usamos $\cos^2\theta = \frac{1 + \cos 2\theta}{2}$:
+
+   $$
+   \int_{0}^{\pi/2} \cos^2\theta\,d\theta = \frac{1}{2}\int_{0}^{\pi/2} \left(1 + \cos 2\theta\right) d\theta = \frac{1}{2}\left[\theta + \frac{\operatorname{sen} 2\theta}{2}\right]_{0}^{\pi/2}
+   $$
+
+4. Evaluamos ($\operatorname{sen}\pi = \operatorname{sen} 0 = 0$): $\frac{1}{2} \cdot \frac{\pi}{2} = \frac{\pi}{4}$.
+5. Interpretación: $y = \sqrt{1 - x^2}$ es la semicircunferencia superior de radio $1$. En $[0, 1]$ encierra un cuarto del círculo, de área $\frac{\pi \cdot 1^2}{4} = \frac{\pi}{4}$: coincide.
 
 **Resultado final:** $\displaystyle \int_{0}^{1} \sqrt{1 - x^2}\,dx = \frac{\pi}{4}$ (área de un cuarto de círculo de radio $1$).

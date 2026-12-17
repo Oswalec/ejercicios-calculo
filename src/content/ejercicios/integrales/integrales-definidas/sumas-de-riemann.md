@@ -52,9 +52,37 @@ Calcula $\displaystyle \int_{0}^{2} x^2\,dx$ como límite de sumas de Riemann po
 
 ## Solución
 
-1. Dividimos $[0, 2]$ en $n$ subintervalos iguales: $\Delta x = \frac{2}{n}$ y $x_k = \frac{2k}{n}$, para $k = 1, \ldots, n$.
-2. Suma de Riemann por la derecha: $R_n = \sum_{k=1}^{n} f(x_k)\Delta x = \sum_{k=1}^{n} \frac{4k^2}{n^2} \cdot \frac{2}{n} = \frac{8}{n^3}\sum_{k=1}^{n} k^2$.
-3. Con $\sum_{k=1}^{n} k^2 = \frac{n(n + 1)(2n + 1)}{6}$: $R_n = \frac{8}{n^3} \cdot \frac{n(n + 1)(2n + 1)}{6} = \frac{4}{3}\left(1 + \frac{1}{n}\right)\left(2 + \frac{1}{n}\right)$.
-4. Cuando $n \to \infty$: $\frac{4}{3} \cdot 1 \cdot 2 = \frac{8}{3}$. Coincide con la regla de Barrow: $\left[\frac{x^3}{3}\right]_{0}^{2} = \frac{8}{3}$.
+1. Partición de $[0, 2]$ en $n$ subintervalos iguales:
+
+   $$
+   \Delta x = \frac{2 - 0}{n} = \frac{2}{n}, \qquad x_k = 0 + k\,\Delta x = \frac{2k}{n}, \quad k = 1, \ldots, n
+   $$
+
+   Por la derecha, cada rectángulo tiene la altura $f(x_k)$ del extremo derecho.
+2. Suma de Riemann:
+
+   $$
+   R_n = \sum_{k=1}^{n} f(x_k)\,\Delta x = \sum_{k=1}^{n} \frac{4k^2}{n^2} \cdot \frac{2}{n} = \frac{8}{n^3}\sum_{k=1}^{n} k^2
+   $$
+
+3. Fórmula de la suma de cuadrados:
+
+   $$
+   \sum_{k=1}^{n} k^2 = \frac{n(n + 1)(2n + 1)}{6}
+   $$
+
+4. Sustituimos y simplificamos, dividiendo cada factor entre $n$:
+
+   $$
+   R_n = \frac{8}{n^3} \cdot \frac{n(n + 1)(2n + 1)}{6} = \frac{4}{3}\left(1 + \frac{1}{n}\right)\left(2 + \frac{1}{n}\right)
+   $$
+
+5. Límite cuando $n \to \infty$ (los términos $\frac{1}{n}$ tienden a $0$):
+
+   $$
+   \lim_{n \to \infty} R_n = \frac{4}{3} \cdot 1 \cdot 2 = \frac{8}{3}
+   $$
+
+6. Comprobación con la regla de Barrow: $\left[\frac{x^3}{3}\right]_{0}^{2} = \frac{8}{3}$.
 
 **Resultado final:** $\displaystyle \int_{0}^{2} x^2\,dx = \lim_{n \to \infty} R_n = \frac{8}{3}$

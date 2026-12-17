@@ -24,9 +24,19 @@ Calcula el área de la región entre la parábola $y = 4 - x^2$ y el eje $x$, y 
 
 ## Solución
 
-1. Cortes con el eje $x$: $4 - x^2 = 0$, es decir, $x = \pm 2$. En $[-2, 2]$ se cumple $4 - x^2 \ge 0$.
-2. Área: $\int_{-2}^{2}\left(4 - x^2\right)dx$. Como el integrando es par, es igual a $2\int_0^2\left(4 - x^2\right)dx = 2\left[4x - \frac{x^3}{3}\right]_0^2 = 2\left(8 - \frac{8}{3}\right) = \frac{32}{3}$.
-3. Valor promedio: $\bar{f} = \frac{1}{b - a}\int_a^b f(x)\,dx = \frac{1}{4} \cdot \frac{32}{3} = \frac{8}{3}$.
-4. Interpretación: un rectángulo de base $4$ y altura $\frac{8}{3}$ tiene la misma área que la región.
+1. Cortes con el eje $x$: $4 - x^2 = 0 \iff x = \pm 2$. En $[-2, 2]$ se cumple $4 - x^2 \ge 0$, así que el área es directamente la integral.
+2. El integrando es par, así que $\int_{-a}^{a} f = 2\int_{0}^{a} f$:
+
+   $$
+   A = \int_{-2}^{2} \left(4 - x^2\right) dx = 2\int_{0}^{2} \left(4 - x^2\right) dx = 2\left[4x - \frac{x^3}{3}\right]_{0}^{2} = 2\left(8 - \frac{8}{3}\right) = \frac{32}{3}
+   $$
+
+3. Valor promedio de $f$ en $[a, b]$:
+
+   $$
+   \bar{f} = \frac{1}{b - a}\int_{a}^{b} f(x)\,dx = \frac{1}{2 - (-2)} \cdot \frac{32}{3} = \frac{1}{4} \cdot \frac{32}{3} = \frac{8}{3}
+   $$
+
+4. Interpretación: un rectángulo de base $4$ y altura $\frac{8}{3}$ tiene la misma área que la región, $\frac{32}{3}$.
 
 **Resultado final:** Área $= \dfrac{32}{3}$; valor promedio $= \dfrac{8}{3}$.

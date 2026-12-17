@@ -34,9 +34,31 @@ Determina si converge $\displaystyle \int_{1}^{\infty} \frac{dx}{x}$.
 
 ## Solución
 
-1. $\int_1^\infty \frac{dx}{x} = \displaystyle \lim_{b \to \infty}\int_1^b \frac{dx}{x}$.
-2. $\int_1^b \frac{dx}{x} = \left[\ln x\right]_1^b = \ln b$.
-3. $\displaystyle \lim_{b \to \infty}\ln b = \infty$.
-4. La integral diverge. Aunque $\frac{1}{x} \to 0$, no decrece lo bastante rápido; en general, $\int_1^\infty \frac{dx}{x^p}$ converge solo si $p > 1$.
+1. Integral impropia en un intervalo no acotado:
+
+   $$
+   \int_{1}^{\infty} \frac{dx}{x} = \lim_{b \to \infty}\int_{1}^{b} \frac{dx}{x}
+   $$
+
+2. Integral hasta $b$:
+
+   $$
+   \int_{1}^{b} \frac{dx}{x} = \Big[\ln x\Big]_{1}^{b} = \ln b - \ln 1 = \ln b
+   $$
+
+3. Límite:
+
+   $$
+   \lim_{b \to \infty} \ln b = \infty
+   $$
+
+4. El límite no es finito: la integral **diverge**.
+5. Aunque $\frac{1}{x} \to 0$, no decrece lo bastante rápido. En general,
+
+   $$
+   \int_{1}^{\infty} \frac{dx}{x^p} \ \text{converge si y solo si}\ p > 1
+   $$
+
+   Aquí $p = 1$ (diverge); en $\int_{1}^{\infty} \frac{dx}{x^2}$, $p = 2$ (converge).
 
 **Resultado final:** $\displaystyle \int_{1}^{\infty} \frac{dx}{x}$ diverge.

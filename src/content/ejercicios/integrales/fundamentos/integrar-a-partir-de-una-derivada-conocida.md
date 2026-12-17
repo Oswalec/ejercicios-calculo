@@ -17,8 +17,25 @@ $$
 
 ## Solución
 
-1. Si $F'(x) = f(x)$, entonces $\int f(x)\,dx = F(x) + C$: cada fórmula de derivación, leída al revés, da una fórmula de integración.
-2. Como $(\arctan x)' = \frac{1}{1 + x^2}$: $\int \frac{dx}{1 + x^2} = \arctan x + C$.
-3. Como $(\operatorname{arcsen} x)' = \frac{1}{\sqrt{1 - x^2}}$, por linealidad: $\int \frac{5\,dx}{\sqrt{1 - x^2}} = 5\operatorname{arcsen} x + C$, para $|x| < 1$.
+1. Principio: si $F'(x) = f(x)$, entonces
+
+   $$
+   \int f(x)\,dx = F(x) + C
+   $$
+
+   Cada fórmula de derivación, leída al revés, da una fórmula de integración.
+2. Como $(\arctan x)' = \frac{1}{1 + x^2}$:
+
+   $$
+   \int \frac{dx}{1 + x^2} = \arctan x + C
+   $$
+
+3. Como $(\operatorname{arcsen} x)' = \frac{1}{\sqrt{1 - x^2}}$, sacando la constante $5$ por linealidad:
+
+   $$
+   \int \frac{5\,dx}{\sqrt{1 - x^2}} = 5\int \frac{dx}{\sqrt{1 - x^2}} = 5\operatorname{arcsen} x + C, \quad |x| < 1
+   $$
+
+4. Comprobación: $(5\operatorname{arcsen} x)' = \frac{5}{\sqrt{1 - x^2}}$.
 
 **Resultado final:** $\arctan x + C$ y $5\operatorname{arcsen} x + C$

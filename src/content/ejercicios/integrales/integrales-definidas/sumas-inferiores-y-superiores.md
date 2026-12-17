@@ -61,9 +61,26 @@ Para $f(x) = x^2$ en $[0, 2]$ con $n = 4$ subintervalos iguales, calcula la suma
 
 ## Solución
 
-1. $\Delta x = 0.5$; los puntos son $0, 0.5, 1, 1.5, 2$. Como $f$ es creciente en $[0, 2]$, el mínimo de cada subintervalo está a la izquierda y el máximo a la derecha.
-2. Suma inferior: $0.5\left(0 + 0.25 + 1 + 2.25\right) = 0.5 \cdot 3.5 = 1.75$.
-3. Suma superior: $0.5\left(0.25 + 1 + 2.25 + 4\right) = 0.5 \cdot 7.5 = 3.75$.
-4. El valor exacto, $\frac{8}{3} \approx 2.667$, queda entre ambas: $1.75 \le \int_0^2 x^2\,dx \le 3.75$. Al aumentar $n$, las dos sumas se acercan al valor exacto.
+1. Partición: $\Delta x = \frac{2 - 0}{4} = 0.5$, con puntos $0,\ 0.5,\ 1,\ 1.5,\ 2$.
+2. Como $f(x) = x^2$ es creciente en $[0, 2]$, en cada subintervalo el **mínimo** está en el extremo izquierdo y el **máximo** en el derecho.
+3. Suma inferior (alturas mínimas $f(0), f(0.5), f(1), f(1.5)$):
+
+   $$
+   s_4 = 0.5\left(0 + 0.25 + 1 + 2.25\right) = 0.5 \cdot 3.5 = 1.75
+   $$
+
+4. Suma superior (alturas máximas $f(0.5), f(1), f(1.5), f(2)$):
+
+   $$
+   S_4 = 0.5\left(0.25 + 1 + 2.25 + 4\right) = 0.5 \cdot 7.5 = 3.75
+   $$
+
+5. Valor exacto: $\int_{0}^{2} x^2\,dx = \frac{8}{3} \approx 2.667$, que queda entre ambas:
+
+   $$
+   1.75 \le \int_{0}^{2} x^2\,dx \le 3.75
+   $$
+
+6. Al aumentar $n$, las dos sumas se acercan al valor exacto.
 
 **Resultado final:** Suma inferior $1.75$ y suma superior $3.75$; el valor exacto, $\dfrac{8}{3}$, está entre ellas.

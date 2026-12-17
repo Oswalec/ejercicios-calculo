@@ -32,10 +32,26 @@ $$
 
 ## Solución
 
-1. Por el teorema fundamental del cálculo, $\int_{a}^{b} f(x)\,dx = F(b) - F(a)$, donde $F$ es una antiderivada de $f$.
-2. Hallamos una antiderivada con la regla de la potencia: $F(x) = x^3 + x$.
-3. Evaluamos en el límite superior: $F(2) = 2^3 + 2 = 10$.
-4. Evaluamos en el límite inferior: $F(0) = 0^3 + 0 = 0$.
-5. Restamos: $F(2) - F(0) = 10 - 0 = 10$.
+1. Teorema fundamental del cálculo (regla de Barrow): si $F$ es una antiderivada de $f$ en $[a, b]$,
+
+   $$
+   \int_{a}^{b} f(x)\,dx = F(b) - F(a) = \Big[F(x)\Big]_{a}^{b}
+   $$
+
+2. Antiderivada, con la regla de la potencia:
+
+   $$
+   F(x) = \int \left(3x^2 + 1\right) dx = x^3 + x
+   $$
+
+   (en una integral definida no hace falta la constante $C$: se cancela al restar).
+3. Evaluamos en los límites:
+
+   $$
+   F(2) = 2^3 + 2 = 10, \qquad F(0) = 0^3 + 0 = 0
+   $$
+
+4. Restamos: $F(2) - F(0) = 10 - 0 = 10$.
+5. Como $3x^2 + 1 > 0$, el resultado es el área bajo la curva en $[0, 2]$.
 
 **Resultado final:** $\displaystyle \int_{0}^{2} (3x^2 + 1)\,dx = 10$

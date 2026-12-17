@@ -31,9 +31,25 @@ Determina si converge $\displaystyle \int_{0}^{1} \frac{dx}{\sqrt{x}}$ y calcula
 
 ## Solución
 
-1. El integrando no está acotado cerca de $x = 0$ (tiende a $+\infty$): la integral es impropia aunque el intervalo sea finito.
-2. Definición: $\int_0^1 \frac{dx}{\sqrt{x}} = \displaystyle \lim_{a \to 0^+}\int_a^1 x^{-1/2}\,dx$.
-3. $\int_a^1 x^{-1/2}\,dx = \left[2\sqrt{x}\right]_a^1 = 2 - 2\sqrt{a}$.
-4. $\displaystyle \lim_{a \to 0^+}\left(2 - 2\sqrt{a}\right) = 2$. Converge.
+1. El intervalo es finito, pero el integrando no está acotado cerca de $x = 0$: $\frac{1}{\sqrt{x}} \to +\infty$ cuando $x \to 0^+$. La integral es impropia.
+2. Definición: se integra desde $a > 0$ y se toma el límite:
+
+   $$
+   \int_{0}^{1} \frac{dx}{\sqrt{x}} = \lim_{a \to 0^+}\int_{a}^{1} x^{-1/2}\,dx
+   $$
+
+3. Integral desde $a$, con la regla de la potencia ($\int x^{-1/2}\,dx = 2x^{1/2}$):
+
+   $$
+   \int_{a}^{1} x^{-1/2}\,dx = \Big[2\sqrt{x}\Big]_{a}^{1} = 2 - 2\sqrt{a}
+   $$
+
+4. Límite:
+
+   $$
+   \lim_{a \to 0^+}\left(2 - 2\sqrt{a}\right) = 2
+   $$
+
+5. El límite es finito: la integral converge y vale $2$.
 
 **Resultado final:** Converge: $\displaystyle \int_{0}^{1} \frac{dx}{\sqrt{x}} = 2$

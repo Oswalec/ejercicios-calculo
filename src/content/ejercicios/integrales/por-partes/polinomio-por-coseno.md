@@ -13,9 +13,26 @@ Calcula $\displaystyle \int x\cos x\,dx$.
 
 ## Solución
 
-1. Fórmula de integración por partes: $\int u\,dv = uv - \int v\,du$.
-2. Elegimos $u = x$, porque al derivarlo se simplifica, y $dv = \cos x\,dx$. Entonces $du = dx$ y $v = \operatorname{sen} x$.
-3. $\int x\cos x\,dx = x\operatorname{sen} x - \int \operatorname{sen} x\,dx = x\operatorname{sen} x + \cos x + C$.
+1. Producto de un polinomio por una función trigonométrica. Usamos integración por partes:
+
+   $$
+   \int u\,dv = uv - \int v\,du
+   $$
+2. Elegimos $u = x$, que se simplifica al derivar, y $dv = \cos x\,dx$:
+
+   $$
+   \begin{aligned}
+   u &= x & dv &= \cos x\,dx \\
+   du &= dx & v &= \operatorname{sen} x
+   \end{aligned}
+   $$
+
+3. Aplicamos la fórmula:
+
+   $$
+   \int x\cos x\,dx = x\operatorname{sen} x - \int \operatorname{sen} x\,dx = x\operatorname{sen} x + \cos x + C
+   $$
+
 4. Comprobación: $(x\operatorname{sen} x + \cos x)' = \operatorname{sen} x + x\cos x - \operatorname{sen} x = x\cos x$.
 
 **Resultado final:** $\displaystyle \int x\cos x\,dx = x\operatorname{sen} x + \cos x + C$

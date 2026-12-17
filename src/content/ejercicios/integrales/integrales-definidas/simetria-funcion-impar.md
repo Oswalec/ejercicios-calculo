@@ -29,9 +29,20 @@ Calcula $\displaystyle \int_{-2}^{2}\left(x^3\cos x + x^5\right)dx$ sin buscar u
 
 ## Solución
 
-1. Propiedad: si $f$ es continua e impar, $\int_{-a}^{a} f(x)\,dx = 0$, porque las áreas a ambos lados del origen se cancelan.
-2. $x^3\cos x$ es impar (producto de una impar por una par): $(-x)^3\cos(-x) = -x^3\cos x$.
-3. $x^5$ es impar. La suma de impares es impar.
-4. El intervalo $[-2, 2]$ es simétrico, así que la integral vale $0$.
+1. Propiedad: si $f$ es continua e **impar** ($f(-x) = -f(x)$), entonces
+
+   $$
+   \int_{-a}^{a} f(x)\,dx = 0
+   $$
+
+   porque el área a la derecha del origen y la de la izquierda son iguales pero con signo contrario.
+2. $x^3\cos x$ es impar (impar por par):
+
+   $$
+   (-x)^3\cos(-x) = -x^3\cos x
+   $$
+
+3. $x^5$ es impar: $(-x)^5 = -x^5$. La suma de funciones impares es impar.
+4. El intervalo $[-2, 2]$ es simétrico respecto del origen, así que la integral vale $0$ sin calcular ninguna primitiva.
 
 **Resultado final:** $\displaystyle \int_{-2}^{2}\left(x^3\cos x + x^5\right)dx = 0$

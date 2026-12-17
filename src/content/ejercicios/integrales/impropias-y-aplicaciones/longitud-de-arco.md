@@ -34,9 +34,24 @@ Calcula la longitud de la curva $y = \dfrac{2}{3}x^{3/2}$ entre $x = 0$ y $x = 3
 
 ## Solución
 
-1. Fórmula de la longitud de arco: $L = \int_a^b\sqrt{1 + \left[f'(x)\right]^2}\,dx$.
-2. $f'(x) = \frac{2}{3} \cdot \frac{3}{2}x^{1/2} = \sqrt{x}$, así que $1 + \left[f'(x)\right]^2 = 1 + x$.
-3. $L = \int_0^3\sqrt{1 + x}\,dx = \left[\frac{2}{3}(1 + x)^{3/2}\right]_0^3 = \frac{2}{3}\left(8 - 1\right)$.
-4. $L = \frac{14}{3} \approx 4.67$.
+1. Fórmula de la longitud de arco de $y = f(x)$ en $[a, b]$:
+
+   $$
+   L = \int_{a}^{b} \sqrt{1 + \left[f'(x)\right]^2}\,dx
+   $$
+
+2. Derivada:
+
+   $$
+   f'(x) = \frac{2}{3} \cdot \frac{3}{2}x^{1/2} = \sqrt{x} \implies 1 + \left[f'(x)\right]^2 = 1 + x
+   $$
+
+3. Planteamos e integramos (sustitución $u = 1 + x$, $du = dx$):
+
+   $$
+   L = \int_{0}^{3} \sqrt{1 + x}\,dx = \left[\frac{2}{3}(1 + x)^{3/2}\right]_{0}^{3} = \frac{2}{3}\left(4^{3/2} - 1^{3/2}\right) = \frac{2}{3}(8 - 1)
+   $$
+
+4. Resultado: $L = \frac{14}{3} \approx 4.67$.
 
 **Resultado final:** $L = \dfrac{14}{3}$ unidades.

@@ -17,10 +17,22 @@ $$
 
 ## Solución
 
-1. La integral de una suma es la suma de las integrales, y las constantes salen de la integral. Integramos término a término.
-2. Regla de la potencia, $\int x^n\,dx = \frac{x^{n+1}}{n+1} + C$ para $n \neq -1$: $\int 6x^2\,dx = 6 \cdot \frac{x^3}{3} = 2x^3$.
-3. $\int -4x\,dx = -4 \cdot \frac{x^2}{2} = -2x^2$.
-4. $\int 5\,dx = 5x$.
-5. Sumamos y agregamos una sola constante de integración: $2x^3 - 2x^2 + 5x + C$. Comprobación: al derivar se obtiene $6x^2 - 4x + 5$.
+1. Fórmulas que usaremos:
+   - Linealidad: $\int \left[af(x) + bg(x)\right] dx = a\int f(x)\,dx + b\int g(x)\,dx$.
+   - Regla de la potencia: $\displaystyle \int x^n\,dx = \frac{x^{n+1}}{n + 1} + C$, para $n \neq -1$.
+2. Separamos término a término:
+
+   $$
+   \int \left(6x^2 - 4x + 5\right) dx = 6\int x^2\,dx - 4\int x\,dx + 5\int dx
+   $$
+
+3. Aplicamos la regla de la potencia a cada término:
+
+   $$
+   6 \cdot \frac{x^3}{3} - 4 \cdot \frac{x^2}{2} + 5x = 2x^3 - 2x^2 + 5x
+   $$
+
+4. Agregamos una sola constante de integración: $2x^3 - 2x^2 + 5x + C$.
+5. Comprobación: $\left(2x^3 - 2x^2 + 5x\right)' = 6x^2 - 4x + 5$.
 
 **Resultado final:** $\displaystyle \int (6x^2 - 4x + 5)\,dx = 2x^3 - 2x^2 + 5x + C$

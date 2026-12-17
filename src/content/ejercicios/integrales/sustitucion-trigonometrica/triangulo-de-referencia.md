@@ -45,9 +45,29 @@ Calcula $\displaystyle \int \frac{dx}{x^2\sqrt{x^2 + 4}}$, para $x > 0$.
 
 ## Solución
 
-1. $x = 2\tan\theta$ con $\theta \in \left(0, \frac{\pi}{2}\right)$: $dx = 2\sec^2\theta\,d\theta$ y $\sqrt{x^2 + 4} = 2\sec\theta$.
-2. $\int \frac{2\sec^2\theta}{4\tan^2\theta \cdot 2\sec\theta}\,d\theta = \frac{1}{4}\int \frac{\sec\theta}{\tan^2\theta}\,d\theta = \frac{1}{4}\int \frac{\cos\theta}{\operatorname{sen}^2\theta}\,d\theta$.
-3. Con $u = \operatorname{sen}\theta$: $\frac{1}{4}\int u^{-2}\,du = -\frac{1}{4u} = -\frac{1}{4\operatorname{sen}\theta}$.
-4. Triángulo: cateto opuesto $x$, adyacente $2$, hipotenusa $\sqrt{x^2 + 4}$. Entonces $\operatorname{sen}\theta = \frac{x}{\sqrt{x^2 + 4}}$, y el resultado es $-\frac{\sqrt{x^2 + 4}}{4x} + C$.
+1. El radical $\sqrt{x^2 + 4}$ tiene la forma $\sqrt{x^2 + a^2}$ con $a = 2$. Sustitución, con $\theta \in \left(0, \frac{\pi}{2}\right)$ porque $x > 0$:
+
+   $$
+   x = 2\tan\theta \qquad dx = 2\sec^2\theta\,d\theta \qquad \sqrt{x^2 + 4} = 2\sec\theta
+   $$
+
+2. La integral queda en $\theta$:
+
+   $$
+   \int \frac{2\sec^2\theta}{4\tan^2\theta \cdot 2\sec\theta}\,d\theta = \frac{1}{4}\int \frac{\sec\theta}{\tan^2\theta}\,d\theta
+   $$
+
+3. Pasamos a senos y cosenos: $\frac{\sec\theta}{\tan^2\theta} = \frac{1}{\cos\theta} \cdot \frac{\cos^2\theta}{\operatorname{sen}^2\theta} = \frac{\cos\theta}{\operatorname{sen}^2\theta}$.
+4. Sustitución $u = \operatorname{sen}\theta$, $du = \cos\theta\,d\theta$:
+
+   $$
+   \frac{1}{4}\int u^{-2}\,du = -\frac{1}{4u} = -\frac{1}{4\operatorname{sen}\theta}
+   $$
+
+5. Regreso a $x$ con el triángulo de referencia (ver gráfica): $\tan\theta = \frac{x}{2}$ da cateto opuesto $x$, adyacente $2$ e hipotenusa $\sqrt{x^2 + 4}$. Entonces $\operatorname{sen}\theta = \frac{x}{\sqrt{x^2 + 4}}$ y
+
+   $$
+   -\frac{1}{4\operatorname{sen}\theta} = -\frac{\sqrt{x^2 + 4}}{4x}
+   $$
 
 **Resultado final:** $\displaystyle \int \frac{dx}{x^2\sqrt{x^2 + 4}} = -\frac{\sqrt{x^2 + 4}}{4x} + C$

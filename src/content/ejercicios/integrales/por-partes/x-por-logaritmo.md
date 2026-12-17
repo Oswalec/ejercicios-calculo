@@ -13,9 +13,27 @@ Calcula $\displaystyle \int x\ln x\,dx$, para $x > 0$.
 
 ## Solución
 
-1. Aquí conviene $u = \ln x$, porque su derivada es algebraica, y $dv = x\,dx$. Entonces $du = \frac{dx}{x}$ y $v = \frac{x^2}{2}$.
-2. $\int x\ln x\,dx = \frac{x^2}{2}\ln x - \int \frac{x^2}{2} \cdot \frac{1}{x}\,dx = \frac{x^2}{2}\ln x - \int \frac{x}{2}\,dx$.
-3. $\int \frac{x}{2}\,dx = \frac{x^2}{4}$.
-4. Resultado: $\frac{x^2}{2}\ln x - \frac{x^2}{4} + C$.
+1. Usamos integración por partes:
+
+   $$
+   \int u\,dv = uv - \int v\,du
+   $$
+2. Aquí **no** conviene $u = x$, porque habría que integrar $\ln x$ y la integral se complica. Conviene $u = \ln x$, cuya derivada es algebraica:
+
+   $$
+   \begin{aligned}
+   u &= \ln x & dv &= x\,dx \\
+   du &= \frac{dx}{x} & v &= \frac{x^2}{2}
+   \end{aligned}
+   $$
+
+3. Aplicamos la fórmula y simplificamos la nueva integral:
+
+   $$
+   \int x\ln x\,dx = \frac{x^2}{2}\ln x - \int \frac{x^2}{2} \cdot \frac{1}{x}\,dx = \frac{x^2}{2}\ln x - \int \frac{x}{2}\,dx
+   $$
+
+4. Integramos: $\int \frac{x}{2}\,dx = \frac{x^2}{4}$, así que el resultado es $\frac{x^2}{2}\ln x - \frac{x^2}{4} + C$.
+5. Comprobación: $\left(\frac{x^2}{2}\ln x - \frac{x^2}{4}\right)' = x\ln x + \frac{x}{2} - \frac{x}{2} = x\ln x$.
 
 **Resultado final:** $\displaystyle \int x\ln x\,dx = \frac{x^2}{2}\ln x - \frac{x^2}{4} + C$

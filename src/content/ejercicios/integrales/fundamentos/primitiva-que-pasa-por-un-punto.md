@@ -32,8 +32,19 @@ Halla la primitiva de $f(x) = \cos x$ cuya gráfica pasa por el punto $\left(\df
 
 ## Solución
 
-1. Todas las primitivas de $\cos x$ son $F(x) = \operatorname{sen} x + C$, porque $(\operatorname{sen} x)' = \cos x$.
-2. Imponemos $F\left(\frac{\pi}{2}\right) = 3$: $\operatorname{sen}\frac{\pi}{2} + C = 1 + C = 3$.
-3. Entonces $C = 2$.
+1. Familia de primitivas: como $(\operatorname{sen} x)' = \cos x$,
+
+   $$
+   F(x) = \int \cos x\,dx = \operatorname{sen} x + C
+   $$
+
+   Cada valor de $C$ da una curva distinta, desplazada verticalmente (ver gráfica).
+2. Elegimos la curva que pasa por $\left(\frac{\pi}{2}, 3\right)$, es decir, imponemos $F\left(\frac{\pi}{2}\right) = 3$:
+
+   $$
+   \operatorname{sen}\frac{\pi}{2} + C = 3 \implies 1 + C = 3 \implies C = 2
+   $$
+
+3. Comprobación: $F'(x) = \cos x$ y $F\left(\frac{\pi}{2}\right) = 1 + 2 = 3$.
 
 **Resultado final:** $F(x) = \operatorname{sen} x + 2$

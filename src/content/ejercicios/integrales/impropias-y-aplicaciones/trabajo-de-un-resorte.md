@@ -30,9 +30,25 @@ Un resorte tiene constante $k = 200$ N/m. ¿Cuánto trabajo se necesita para est
 
 ## Solución
 
-1. Ley de Hooke: para estirar el resorte $x$ metros se necesita la fuerza $F(x) = kx = 200x$ newtons. La fuerza varía con $x$.
-2. Con una fuerza variable, el trabajo es $W = \int_a^b F(x)\,dx$.
-3. $W = \int_0^{0.3} 200x\,dx = \left[100x^2\right]_0^{0.3} = 100 \cdot 0.09 = 9$.
-4. Las unidades son N·m, es decir, julios.
+1. Ley de Hooke: para mantener el resorte estirado $x$ metros se necesita la fuerza
+
+   $$
+   F(x) = kx = 200x \ \text{N}
+   $$
+
+   La fuerza varía con $x$, así que no basta con «fuerza por distancia».
+2. Con una fuerza variable, el trabajo es la integral de la fuerza:
+
+   $$
+   W = \int_{a}^{b} F(x)\,dx
+   $$
+
+3. Desde la longitud natural ($x = 0$) hasta $x = 0.3$ m:
+
+   $$
+   W = \int_{0}^{0.3} 200x\,dx = \Big[100x^2\Big]_{0}^{0.3} = 100 \cdot 0.09 = 9
+   $$
+
+4. Unidades: N·m, es decir, julios. En la gráfica, el trabajo es el área del triángulo bajo $F(x) = 200x$: $\frac{1}{2} \cdot 0.3 \cdot 60 = 9$.
 
 **Resultado final:** $W = 9$ J.
