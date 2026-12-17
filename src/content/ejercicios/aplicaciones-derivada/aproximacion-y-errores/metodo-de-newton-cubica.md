@@ -1,10 +1,10 @@
 ---
 titulo: "Método de Newton para una ecuación cúbica"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "aproximacion-y-errores"
 dificultad: "avanzado"
 metodo: "Método de Newton-Raphson"
-orden: 9
+orden: 10
 grafica:
   ubicacion: "solucion"
   x: [1.2, 1.6]

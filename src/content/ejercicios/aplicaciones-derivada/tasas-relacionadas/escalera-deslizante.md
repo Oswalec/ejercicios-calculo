@@ -1,7 +1,7 @@
 ---
 titulo: "Escalera que se desliza por una pared"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "tasas-relacionadas"
 dificultad: "basico"
 metodo: "Tasas relacionadas con el teorema de Pitágoras"
 orden: 2

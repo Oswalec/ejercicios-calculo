@@ -1,10 +1,10 @@
 ---
 titulo: "Estimación de sen 31° con diferenciales"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "aproximacion-y-errores"
 dificultad: "intermedio"
 metodo: "Diferenciales con el ángulo en radianes"
-orden: 7
+orden: 4
 ---
 
 ## Enunciado

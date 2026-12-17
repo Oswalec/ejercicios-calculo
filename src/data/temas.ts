@@ -475,8 +475,19 @@ export const temas: readonly Tema[] = [
         ],
       },
       {
-        slug: "trigonometricas-inversas",
+        slug: "derivada-funcion-inversa",
         numero: "4.7",
+        nombre: "Derivada de la función inversa",
+        contenidos: [
+          "Teorema de la derivada de la función inversa",
+          "Derivada de la inversa en un punto sin despejar la inversa",
+          "Recta tangente a la gráfica de la inversa",
+          "Segunda derivada de la función inversa",
+        ],
+      },
+      {
+        slug: "trigonometricas-inversas",
+        numero: "4.8",
         nombre: "Derivadas trigonométricas inversas",
         contenidos: [
           "Derivadas de arcsen x, arccos x y arctan x",
@@ -487,7 +498,7 @@ export const temas: readonly Tema[] = [
       },
       {
         slug: "implicita-y-otras-tecnicas",
-        numero: "4.8",
+        numero: "4.9",
         nombre: "Derivación implícita y otras técnicas",
         contenidos: [
           "Derivación implícita",
@@ -498,8 +509,20 @@ export const temas: readonly Tema[] = [
         ],
       },
       {
+        slug: "derivada-enesima",
+        numero: "4.10",
+        nombre: "Derivada enésima",
+        contenidos: [
+          "Derivadas sucesivas y búsqueda del patrón",
+          "Derivada enésima de exponenciales, logaritmos y potencias",
+          "Derivadas cíclicas de seno y coseno",
+          "Demostración por inducción",
+          "Fracciones parciales y fórmula de Leibniz",
+        ],
+      },
+      {
         slug: "aplicaciones-geometricas",
-        numero: "4.9",
+        numero: "4.11",
         nombre: "Aplicaciones geométricas de la derivada",
         contenidos: [
           "Pendiente y ecuación de la recta tangente",
@@ -511,7 +534,7 @@ export const temas: readonly Tema[] = [
       },
       {
         slug: "aplicaciones-fisicas-diferenciales",
-        numero: "4.10",
+        numero: "4.12",
         nombre: "Aplicaciones físicas y diferenciales",
         contenidos: [
           "Posición, velocidad y aceleración",
@@ -529,7 +552,7 @@ export const temas: readonly Tema[] = [
     numero: 5,
     nombre: "Aplicaciones de la derivada",
     descripcion:
-      "Analizar el crecimiento y la concavidad de funciones, optimizar y resolver tasas relacionadas.",
+      "Analizar el crecimiento y la concavidad de funciones, optimizar, resolver tasas relacionadas, aproximar con diferenciales y polinomios de Taylor y calcular límites con L'Hôpital.",
     orden: 5,
     secciones: [
       {
@@ -567,14 +590,49 @@ export const temas: readonly Tema[] = [
         ],
       },
       {
-        slug: "tasas-relacionadas-aproximacion",
+        slug: "tasas-relacionadas",
         numero: "5.4",
-        nombre: "Tasas relacionadas y aproximación",
+        nombre: "Tasas relacionadas",
         contenidos: [
           "Tasas relacionadas con triángulos y escaleras deslizantes",
           "Variación de volúmenes y áreas",
-          "Aproximación lineal y diferenciales",
+          "Llenado de recipientes",
+          "Distancias y ángulos que cambian con el tiempo",
+        ],
+      },
+      {
+        slug: "aproximacion-y-errores",
+        numero: "5.5",
+        nombre: "Aproximación lineal, diferenciales y errores",
+        contenidos: [
+          "Linealización y diferenciales",
+          "Error absoluto, relativo y porcentual",
+          "Propagación de errores en mediciones",
           "Método de Newton",
+        ],
+      },
+      {
+        slug: "regla-de-lhopital",
+        numero: "5.6",
+        nombre: "Regla de L'Hôpital",
+        contenidos: [
+          "Formas indeterminadas 0/0 e ∞/∞",
+          "Aplicación repetida de la regla",
+          "Formas 0·∞ e ∞ − ∞",
+          "Formas exponenciales 1^∞, 0⁰ e ∞⁰",
+          "Cuándo no se puede aplicar la regla",
+        ],
+      },
+      {
+        slug: "taylor-maclaurin",
+        numero: "5.7",
+        nombre: "Polinomios de Taylor y Maclaurin",
+        contenidos: [
+          "Polinomio de Taylor alrededor de un punto",
+          "Polinomios de Maclaurin de eˣ, sen x, cos x y ln(1 + x)",
+          "Aproximación de valores numéricos",
+          "Residuo de Lagrange y cota del error",
+          "Grado necesario para una precisión dada",
         ],
       },
     ],

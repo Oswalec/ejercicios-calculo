@@ -1,10 +1,10 @@
 ---
 titulo: "Rapidez con que se separan dos autos"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "tasas-relacionadas"
 dificultad: "intermedio"
 metodo: "Tasas relacionadas con el teorema de Pitágoras"
-orden: 10
+orden: 7
 grafica:
   x: [-20, 200]
   y: [-12, 125]

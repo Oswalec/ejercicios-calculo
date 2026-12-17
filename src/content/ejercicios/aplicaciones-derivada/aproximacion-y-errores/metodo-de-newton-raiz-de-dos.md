@@ -1,10 +1,10 @@
 ---
 titulo: "Método de Newton para aproximar √2"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "aproximacion-y-errores"
 dificultad: "intermedio"
 metodo: "Método de Newton-Raphson"
-orden: 8
+orden: 9
 grafica:
   ubicacion: "solucion"
   x: [0.8, 2]

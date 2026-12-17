@@ -1,10 +1,10 @@
 ---
 titulo: "La sombra de una persona que se aleja de un poste"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "tasas-relacionadas"
 dificultad: "intermedio"
 metodo: "Tasas relacionadas con triángulos semejantes"
-orden: 3
+orden: 5
 grafica:
   x: [-1.5, 11]
   y: [-0.8, 7]

@@ -1,10 +1,10 @@
 ---
 titulo: "Llenado de un tanque cónico"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "tasas-relacionadas"
 dificultad: "intermedio"
 metodo: "Tasas relacionadas con volumen y semejanza"
-orden: 4
+orden: 6
 grafica:
   x: [-4, 4]
   y: [-0.3, 4.7]

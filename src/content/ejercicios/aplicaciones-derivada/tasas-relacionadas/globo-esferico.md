@@ -1,10 +1,10 @@
 ---
 titulo: "Inflado de un globo esférico"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "tasas-relacionadas"
 dificultad: "basico"
 metodo: "Tasas relacionadas con el volumen de la esfera"
-orden: 5
+orden: 3
 ---
 
 ## Enunciado

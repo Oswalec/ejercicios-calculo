@@ -1,10 +1,10 @@
 ---
 titulo: "Aproximación lineal de (1.02)⁵"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "aproximacion-y-errores"
 dificultad: "basico"
 metodo: "Linealización en a = 1"
-orden: 6
+orden: 1
 grafica:
   ubicacion: "solucion"
   x: [0.85, 1.15]

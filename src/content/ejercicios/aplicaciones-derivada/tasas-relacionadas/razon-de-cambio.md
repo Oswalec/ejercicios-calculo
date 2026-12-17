@@ -1,7 +1,7 @@
 ---
 titulo: "Razón de cambio relacionada: área de un círculo"
 tema: "aplicaciones-derivada"
-seccion: "tasas-relacionadas-aproximacion"
+seccion: "tasas-relacionadas"
 dificultad: "avanzado"
 metodo: "Tasas relacionadas con la regla de la cadena"
 orden: 1
