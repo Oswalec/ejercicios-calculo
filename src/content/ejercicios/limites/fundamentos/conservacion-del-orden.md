@@ -4,7 +4,7 @@ tema: "limites"
 seccion: "fundamentos"
 dificultad: "intermedio"
 metodo: "Teorema de conservación del orden"
-orden: 9
+orden: 7
 ---
 
 ## Enunciado

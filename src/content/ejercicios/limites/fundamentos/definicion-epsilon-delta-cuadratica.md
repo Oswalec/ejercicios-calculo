@@ -4,7 +4,7 @@ tema: "limites"
 seccion: "fundamentos"
 dificultad: "avanzado"
 metodo: "Definición ε-δ con acotación previa"
-orden: 7
+orden: 10
 ---
 
 ## Enunciado
