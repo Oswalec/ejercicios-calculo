@@ -4,7 +4,7 @@ tema: "limites"
 seccion: "fundamentos"
 dificultad: "avanzado"
 metodo: "Criterio de sucesiones"
-orden: 5
+orden: 10
 grafica:
   ubicacion: "solucion"
   x: [-1, 1]

@@ -4,7 +4,7 @@ tema: "limites"
 seccion: "fundamentos"
 dificultad: "basico"
 metodo: "Teorema del encaje"
-orden: 8
+orden: 7
 grafica:
   ubicacion: "solucion"
   x: [-2, 2]

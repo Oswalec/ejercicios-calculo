@@ -4,7 +4,7 @@ tema: "limites"
 seccion: "fundamentos"
 dificultad: "intermedio"
 metodo: "Definición ε-δ"
-orden: 9
+orden: 8
 grafica:
   ubicacion: "solucion"
   x: [1, 3]

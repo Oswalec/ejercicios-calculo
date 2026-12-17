@@ -4,7 +4,7 @@ tema: "limites"
 seccion: "fundamentos"
 dificultad: "basico"
 metodo: "Límites laterales y unicidad del límite"
-orden: 6
+orden: 5
 ---
 
 ## Enunciado
