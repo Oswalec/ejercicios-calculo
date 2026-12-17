@@ -29,9 +29,9 @@ $$
    |x^2 - 9| = |(x + 3)(x - 3)| = |x + 3|\,|x - 3| \tag{1}
    $$
 
-   El factor $|x - 3|$ lo controla $\delta$; el factor $|x + 3|$ solo tiene una cota superior si limitamos los valores de $x$. Restringimos el dominio a $0 < |x - 3| < \eta$ y, por comodidad, tomamos $\eta = 1$.
+   El factor $|x - 3|$ lo controla $\delta$; el factor $|x + 3|$ solo tiene una cota superior si limitamos los valores de $x$. Restringimos el dominio a $0 < |x - 3| < n$ y, por comodidad, tomamos $n = 1$.
 
-3. **Acotación previa.** Con $\eta = 1$:
+3. **Acotación previa.** Con $n = 1$:
 
    $$
    \begin{aligned}
@@ -73,6 +73,6 @@ $$
    |x^2 - 9| < \varepsilon \quad \text{siempre que} \quad 0 < |x - 3| < \delta = \min\left\{1,\ \frac{\varepsilon}{7}\right\}.
    $$
 
-   Hemos demostrado que $\displaystyle \lim_{x \to 3} x^2 = 9$. $\blacksquare$
+   Hemos demostrado que $\displaystyle \lim_{x \to 3} x^2 = 9$.
 
 **Resultado final:** Para cada $\varepsilon > 0$ basta $\delta = \min\left\{1, \dfrac{\varepsilon}{7}\right\}$; por lo tanto $\displaystyle \lim_{x \to 3} x^2 = 9$.
