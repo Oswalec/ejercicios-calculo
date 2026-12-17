@@ -39,10 +39,52 @@ $$
 
 ## Solución
 
-1. Debemos probar que para todo $\varepsilon > 0$ existe $\delta > 0$ tal que, si $0 < |x - 2| < \delta$, entonces $|(3x - 1) - 5| < \varepsilon$.
-2. Análisis previo: $|(3x - 1) - 5| = |3x - 6| = 3|x - 2|$. Queremos $3|x - 2| < \varepsilon$, es decir, $|x - 2| < \frac{\varepsilon}{3}$.
-3. Elección: dado $\varepsilon > 0$, tomamos $\delta = \frac{\varepsilon}{3}$, que es positivo.
-4. Verificación: si $0 < |x - 2| < \delta$, entonces $|(3x - 1) - 5| = 3|x - 2| < 3\delta = 3 \cdot \frac{\varepsilon}{3} = \varepsilon$.
-5. Como $\varepsilon > 0$ fue arbitrario, se cumple la definición.
+1. **Lo que hay que demostrar.** Según la definición de límite:
+
+   $$
+   \begin{gathered}
+   \forall\, \varepsilon > 0,\ \exists\, \delta > 0 \ \text{tal que} \\
+   |(3x - 1) - 5| < \varepsilon \ \text{siempre que} \ 0 < |x - 2| < \delta.
+   \end{gathered}
+   $$
+
+2. **Simplificación.** Sea $\varepsilon > 0$. Operamos dentro del valor absoluto y sacamos el factor común $3$:
+
+   $$
+   |(3x - 1) - 5| = |3x - 6| = |3(x - 2)| = 3\,|x - 2| \tag{1}
+   $$
+
+   A diferencia de una función cuadrática, aquí no queda ningún factor que dependa de $x$ por acotar: todo se expresa con $|x - 2|$, que es lo que controla $\delta$.
+
+3. **Análisis previo.** Por $(1)$, la condición que buscamos equivale a:
+
+   $$
+   \begin{aligned}
+   |(3x - 1) - 5| < \varepsilon &\iff 3\,|x - 2| < \varepsilon \\
+   &\iff |x - 2| < \frac{\varepsilon}{3}
+   \end{aligned} \tag{2}
+   $$
+
+4. **Elección de $\delta$.** La relación $(2)$ sugiere tomar
+
+   $$
+   \delta = \frac{\varepsilon}{3} \tag{3}
+   $$
+
+   que es positivo porque $\varepsilon > 0$.
+
+5. **Verificación.** Si $0 < |x - 2| < \delta$, por $(1)$ y $(3)$:
+
+   $$
+   |(3x - 1) - 5| = 3\,|x - 2| < 3\delta = 3 \cdot \frac{\varepsilon}{3} = \varepsilon \tag{4}
+   $$
+
+6. **Conclusión.** Como $\varepsilon > 0$ fue arbitrario, por $(4)$:
+
+   $$
+   |(3x - 1) - 5| < \varepsilon \quad \text{siempre que} \quad 0 < |x - 2| < \delta = \frac{\varepsilon}{3}.
+   $$
+
+   Hemos demostrado que $\displaystyle \lim_{x \to 2} (3x - 1) = 5$.
 
 **Resultado final:** Para cada $\varepsilon > 0$ basta $\delta = \dfrac{\varepsilon}{3}$; por lo tanto $\displaystyle \lim_{x \to 2} (3x - 1) = 5$.
