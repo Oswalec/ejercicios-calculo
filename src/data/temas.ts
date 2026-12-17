@@ -705,6 +705,53 @@ export const temas: readonly Tema[] = [
           "Trabajo y aplicaciones físicas",
         ],
       },
+      {
+        slug: "areas",
+        numero: "6.11",
+        nombre: "Áreas",
+        contenidos: [
+          "Área bajo una curva y sobre el eje x",
+          "Área entre dos curvas integrando respecto de x",
+          "Área integrando respecto de y",
+          "Regiones que requieren dividir el intervalo",
+          "Áreas con funciones trigonométricas, exponenciales y logarítmicas",
+        ],
+      },
+      {
+        slug: "volumenes",
+        numero: "6.12",
+        nombre: "Volúmenes",
+        contenidos: [
+          "Método de discos",
+          "Método de arandelas",
+          "Método de capas cilíndricas",
+          "Rotación alrededor de rectas que no son ejes coordenados",
+          "Sólidos con secciones transversales conocidas",
+        ],
+      },
+      {
+        slug: "coordenadas-polares",
+        numero: "6.13",
+        nombre: "Integrales en coordenadas polares",
+        contenidos: [
+          "Área de una región en coordenadas polares",
+          "Rosas, cardioides y caracoles",
+          "Área entre dos curvas polares y puntos de intersección",
+          "Longitud de arco en coordenadas polares",
+        ],
+      },
+      {
+        slug: "longitud-de-arco",
+        numero: "6.14",
+        nombre: "Longitud de arco",
+        contenidos: [
+          "Longitud de arco de y = f(x)",
+          "Longitud de arco de x = g(y)",
+          "Integrandos que forman un cuadrado perfecto",
+          "Longitud de curvas paramétricas",
+          "Función longitud de arco",
+        ],
+      },
     ],
   },
 ];

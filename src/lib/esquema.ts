@@ -28,6 +28,10 @@ const esquemaCartesiana = z
             hasta: z.number().optional(),
             // Más muestras para curvas que oscilan rápido, como sen(1/x).
             muestras: z.number().int().min(100).max(5000).optional(),
+            // Curva polar r = expr, con x como ángulo θ (desde/hasta en radianes).
+            polar: z.boolean().optional(),
+            // Curva paramétrica: x = exprX(t), y = expr(t) (t se escribe como x).
+            exprX: z.string().min(1).optional(),
           })
           .strict(),
       )
@@ -42,6 +46,8 @@ const esquemaCartesiana = z
             desde: z.number(),
             hasta: z.number(),
             estilo: z.enum(["principal", "secundaria"]).optional(),
+            // Región polar entre r = abajo y r = arriba, con θ en [desde, hasta].
+            polar: z.boolean().optional(),
           })
           .strict(),
       )

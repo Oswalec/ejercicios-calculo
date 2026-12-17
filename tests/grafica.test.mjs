@@ -126,3 +126,29 @@ test("la recta numérica dibuja una fila por condición y resalta el dominio", (
   assert.equal((json.match(/"punto--abierto"/g) ?? []).length, 3);
   assert.ok(json.includes("Dom f"));
 });
+
+test("construirGrafica dibuja curvas polares, paramétricas y regiones polares", () => {
+  const figura = construirGrafica({
+    x: [-1.2, 3],
+    y: [-1.3, 1.3],
+    descripcion: "Cardioide y cicloide",
+    curvas: [
+      { expr: "1 + cos(x)", polar: true },
+      { expr: "1 - cos(x)", exprX: "x - sen(x)", desde: 0, hasta: 6.28 },
+    ],
+    regiones: [{ arriba: "1 + cos(x)", desde: 0, hasta: 3.14, polar: true }],
+  });
+  const json = JSON.stringify(figura);
+  assert.ok(json.includes('"region"'), "falta la región polar");
+  const caminos = json.match(/"tagName":"path"/g) ?? [];
+  assert.ok(caminos.length >= 3, "región + dos curvas");
+  // La cardioide pasa por x = 2 en θ = 0: su primer punto está a la derecha del eje y.
+  const curva = figura.children[0].children
+    .find((n) => n.tagName === "g")
+    .children.find((n) => n.properties.className.includes("curva"));
+  const [, xInicial] = curva.properties.d.match(/^M([\d.]+)/);
+  assert.ok(
+    Number(xInicial) > 300,
+    `la cardioide debe empezar en (2, 0): ${xInicial}`,
+  );
+});

@@ -280,6 +280,26 @@ export function construirGrafica(spec) {
     const abajo = compilarExpresion(region.abajo ?? "0");
     const borde = [];
     const vuelta = [];
+    if (region.polar) {
+      // Región polar: entre r = abajo(θ) y r = arriba(θ), con θ en [desde, hasta].
+      for (let i = 0; i <= MUESTRAS; i++) {
+        const th =
+          region.desde + ((region.hasta - region.desde) * i) / MUESTRAS;
+        const r1 = arriba(th);
+        const r2 = abajo(th);
+        if (!Number.isFinite(r1) || !Number.isFinite(r2)) continue;
+        const c = Math.cos(th);
+        const s = Math.sin(th);
+        borde.push(
+          `${borde.length === 0 ? "M" : "L"}${r(px(r1 * c))} ${r(py(r1 * s))}`,
+        );
+        vuelta.unshift(`L${r(px(r2 * c))} ${r(py(r2 * s))}`);
+      }
+      return h("path", {
+        className: ["region", `region--${region.estilo ?? "principal"}`],
+        d: `${borde.join(" ")} ${vuelta.join(" ")} Z`,
+      });
+    }
     for (let i = 0; i <= MUESTRAS; i++) {
       const x = region.desde + ((region.hasta - region.desde) * i) / MUESTRAS;
       const y1 = limitar(arriba(x), ymin, ymax);
@@ -303,15 +323,21 @@ export function construirGrafica(spec) {
   let destacadas = 0;
   (spec.curvas ?? []).forEach((curva) => {
     const f = compilarExpresion(curva.expr);
-    const desde = curva.desde ?? xmin;
-    const hasta = curva.hasta ?? xmax;
+    // Curva polar: la variable x de la fórmula es el ángulo θ y f da el radio r.
+    const polar = curva.polar === true;
+    // Curva paramétrica: x = exprX(t), y = expr(t), escritas con la variable x como t.
+    const fx = curva.exprX ? compilarExpresion(curva.exprX) : null;
+    const desde = curva.desde ?? (polar ? 0 : xmin);
+    const hasta = curva.hasta ?? (polar ? 2 * Math.PI : xmax);
     const muestras = curva.muestras ?? MUESTRAS;
     const tramos = [];
     let actual = [];
     let anterior = null;
     for (let i = 0; i <= muestras; i++) {
-      const x = desde + ((hasta - desde) * i) / muestras;
-      const y = f(x);
+      const u = desde + ((hasta - desde) * i) / muestras;
+      const radio = polar ? f(u) : 0;
+      const x = polar ? radio * Math.cos(u) : fx ? fx(u) : u;
+      const y = polar ? radio * Math.sin(u) : f(u);
       const valido =
         Number.isFinite(y) && y > ymin - margenY && y < ymax + margenY;
       const salto = anterior !== null && Math.abs(y - anterior) > ymax - ymin;
