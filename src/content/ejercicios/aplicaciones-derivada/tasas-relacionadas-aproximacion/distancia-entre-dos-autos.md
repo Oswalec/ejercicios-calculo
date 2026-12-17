@@ -45,9 +45,24 @@ Dos autos parten del mismo punto: uno hacia el norte a $60$ km/h y otro hacia el
 
 ## Solución
 
-1. Sean $y$ y $x$ las distancias recorridas hacia el norte y hacia el este, y $D$ la distancia entre los autos: $D^2 = x^2 + y^2$.
-2. Derivamos: $2D\frac{dD}{dt} = 2x\frac{dx}{dt} + 2y\frac{dy}{dt}$, de donde $\frac{dD}{dt} = \frac{x\frac{dx}{dt} + y\frac{dy}{dt}}{D}$.
-3. A las $2$ h: $x = 160$, $y = 120$ y $D = \sqrt{160^2 + 120^2} = 200$ km.
-4. $\frac{dD}{dt} = \frac{160 \cdot 80 + 120 \cdot 60}{200} = \frac{12800 + 7200}{200} = 100$ km/h.
+1. **Datos**: $y$ y $x$ son las distancias recorridas hacia el norte y hacia el este. $\frac{dy}{dt} = 60$ km/h y $\frac{dx}{dt} = 80$ km/h. **Se pide**: $\frac{dD}{dt}$ a las $2$ h.
+2. **Ecuación** (las direcciones son perpendiculares, Pitágoras):
+
+   $$
+   D^2 = x^2 + y^2
+   $$
+
+3. **Derivamos respecto de $t$**:
+
+   $$
+   2D\frac{dD}{dt} = 2x\frac{dx}{dt} + 2y\frac{dy}{dt} \implies \frac{dD}{dt} = \frac{x\frac{dx}{dt} + y\frac{dy}{dt}}{D}
+   $$
+
+4. **Instante pedido** ($t = 2$ h): $x = 160$ km, $y = 120$ km y $D = \sqrt{160^2 + 120^2} = 200$ km.
+5. **Sustituimos**:
+
+   $$
+   \frac{dD}{dt} = \frac{160 \cdot 80 + 120 \cdot 60}{200} = \frac{12\,800 + 7200}{200} = 100 \ \text{km/h}
+   $$
 
 **Resultado final:** La distancia aumenta a $100$ km/h.

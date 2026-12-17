@@ -30,9 +30,18 @@ Halla el punto de la parábola $f(x) = x^2 - 3x$ donde la recta tangente es para
 
 ## Solución
 
-1. Las rectas paralelas tienen la misma pendiente. La recta dada tiene pendiente $5$.
-2. Pendiente de la tangente: $f'(x) = 2x - 3$.
-3. Igualamos: $2x - 3 = 5$, de donde $x = 4$.
-4. Ordenada: $f(4) = 16 - 12 = 4$. La tangente allí es $y - 4 = 5(x - 4)$, es decir, $y = 5x - 16$.
+1. Dos rectas son paralelas si tienen la misma pendiente. La recta $y = 5x + 2$ tiene pendiente $5$.
+2. La pendiente de la tangente en $x$ es $f'(x) = 2x - 3$. Igualamos:
+
+   $$
+   2x - 3 = 5 \implies x = 4
+   $$
+
+3. Ordenada del punto: $f(4) = 16 - 12 = 4$. El punto es $(4, 4)$.
+4. Recta tangente con pendiente $5$:
+
+   $$
+   y - 4 = 5(x - 4) \implies y = 5x - 16
+   $$
 
 **Resultado final:** El punto es $(4, 4)$, con tangente $y = 5x - 16$.

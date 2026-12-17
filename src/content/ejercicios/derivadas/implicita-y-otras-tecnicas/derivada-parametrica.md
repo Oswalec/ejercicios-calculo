@@ -32,9 +32,28 @@ Una curva está dada por $x = t^2$, $y = t^3 - 3t$. Halla $\dfrac{dy}{dx}$ en fu
 
 ## Solución
 
-1. Para una curva paramétrica, si $\frac{dx}{dt} \neq 0$: $\frac{dy}{dx} = \frac{dy/dt}{dx/dt}$.
-2. $\frac{dx}{dt} = 2t$ y $\frac{dy}{dt} = 3t^2 - 3$.
-3. $\frac{dy}{dx} = \frac{3t^2 - 3}{2t}$, para $t \neq 0$.
-4. En $t = 2$ (el punto $(4, 2)$): $\frac{dy}{dx} = \frac{12 - 3}{4} = \frac{9}{4}$.
+1. Para una curva paramétrica, si $\frac{dx}{dt} \neq 0$:
+
+   $$
+   \frac{dy}{dx} = \frac{dy/dt}{dx/dt}
+   $$
+
+2. Derivamos cada coordenada respecto de $t$:
+
+   $$
+   \frac{dx}{dt} = 2t, \qquad \frac{dy}{dt} = 3t^2 - 3
+   $$
+
+3. Dividimos (para $t \neq 0$):
+
+   $$
+   \frac{dy}{dx} = \frac{3t^2 - 3}{2t}
+   $$
+
+4. En $t = 2$, el punto es $(x, y) = (4, 8 - 6) = (4, 2)$ y la pendiente es
+
+   $$
+   \frac{dy}{dx}\Big|_{t = 2} = \frac{3(4) - 3}{2(2)} = \frac{9}{4}
+   $$
 
 **Resultado final:** $\dfrac{dy}{dx} = \dfrac{3t^2 - 3}{2t}$; en $t = 2$ vale $\dfrac{9}{4}$.

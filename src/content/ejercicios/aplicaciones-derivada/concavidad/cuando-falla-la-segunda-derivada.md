@@ -25,9 +25,21 @@ Sea $f(x) = x^4$. Muestra que la prueba de la segunda derivada no decide en $x =
 
 ## Solución
 
-1. $f'(x) = 4x^3$, que se anula en $x = 0$. Además $f''(x) = 12x^2$, así que $f''(0) = 0$.
-2. Si $f''(c) = 0$, la prueba de la segunda derivada no concluye: el punto puede ser máximo, mínimo o ninguno.
-3. Usamos la primera derivada: $f'(x) = 4x^3$ es negativa para $x < 0$ y positiva para $x > 0$.
-4. $f'$ pasa de negativa a positiva: hay un **mínimo local** (de hecho absoluto) en $x = 0$, con $f(0) = 0$. En cambio, $g(x) = x^3$ también cumple $g'(0) = g''(0) = 0$ y no tiene extremo allí.
+1. Número crítico y segunda derivada:
+
+   $$
+   f'(x) = 4x^3 = 0 \implies x = 0, \qquad f''(x) = 12x^2 \implies f''(0) = 0
+   $$
+
+2. Si $f''(c) = 0$, la prueba de la segunda derivada **no concluye**: el punto puede ser máximo, mínimo o ninguno.
+3. Usamos entonces la prueba de la primera derivada:
+
+   | Intervalo | $f'(x) = 4x^3$ | $f$ |
+   | --- | --- | --- |
+   | $(-\infty, 0)$ | $-$ | decrece |
+   | $(0, \infty)$ | $+$ | crece |
+
+4. $f'$ pasa de $-$ a $+$: hay un **mínimo local** (de hecho absoluto) en $x = 0$, con $f(0) = 0$.
+5. Contraejemplo de que la segunda derivada no basta: $g(x) = x^3$ también cumple $g'(0) = g''(0) = 0$, y no tiene extremo allí.
 
 **Resultado final:** $f''(0) = 0$ no permite decidir; por la primera derivada, $x = 0$ es un mínimo de $x^4$.

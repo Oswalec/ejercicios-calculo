@@ -13,8 +13,19 @@ Deriva $f(x) = \operatorname{sen}\left(3x^2\right)$.
 
 ## Solución
 
-1. Con $u = 3x^2$: $\frac{d}{dx}\operatorname{sen} u = \cos u \cdot u'$.
-2. $u' = 6x$.
-3. Entonces $f'(x) = \cos\left(3x^2\right) \cdot 6x = 6x\cos\left(3x^2\right)$.
+1. Regla de la cadena para el seno:
+
+   $$
+   \frac{d}{dx}\operatorname{sen} u = \cos u \cdot u'
+   $$
+
+   El argumento no cambia; se multiplica por su derivada.
+2. Argumento y su derivada:
+
+   $$
+   u = 3x^2 \qquad u' = 6x
+   $$
+
+3. Sustituimos: $f'(x) = \cos\left(3x^2\right) \cdot 6x = 6x\cos\left(3x^2\right)$.
 
 **Resultado final:** $f'(x) = 6x\cos\left(3x^2\right)$

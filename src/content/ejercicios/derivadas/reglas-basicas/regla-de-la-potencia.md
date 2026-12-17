@@ -17,11 +17,24 @@ $$
 
 ## Solución
 
-1. La derivada de una suma es la suma de las derivadas, y las constantes que multiplican salen de la derivada. Derivamos término a término.
-2. Regla de la potencia, $\frac{d}{dx} x^n = n x^{n-1}$: $\frac{d}{dx}\left(4x^5\right) = 4 \cdot 5x^4 = 20x^4$.
-3. $\frac{d}{dx}\left(-3x^2\right) = -3 \cdot 2x = -6x$.
-4. $\frac{d}{dx}(7x) = 7$, porque $\frac{d}{dx} x = 1$.
-5. La derivada de una constante es cero: $\frac{d}{dx}(-2) = 0$.
-6. Sumamos los resultados: $f'(x) = 20x^4 - 6x + 7$.
+1. Reglas que usaremos:
+
+   $$
+   \frac{d}{dx}\left(x^n\right) = nx^{n-1}, \qquad \frac{d}{dx}(c) = 0, \qquad \frac{d}{dx}\left[cf(x)\right] = c\,f'(x)
+   $$
+
+   y la derivada de una suma es la suma de las derivadas.
+2. Derivamos término a término:
+
+   $$
+   \begin{aligned}
+   \frac{d}{dx}\left(4x^5\right) &= 4 \cdot 5x^4 = 20x^4 \\
+   \frac{d}{dx}\left(-3x^2\right) &= -3 \cdot 2x = -6x \\
+   \frac{d}{dx}(7x) &= 7 \\
+   \frac{d}{dx}(-2) &= 0
+   \end{aligned}
+   $$
+
+3. Sumamos: $f'(x) = 20x^4 - 6x + 7$.
 
 **Resultado final:** $f'(x) = 20x^4 - 6x + 7$

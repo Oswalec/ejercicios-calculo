@@ -13,9 +13,24 @@ Demuestra por definición que $\dfrac{d}{dx}\left(x^2\right) = 2x$.
 
 ## Solución
 
-1. $f'(x) = \displaystyle \lim_{h \to 0} \frac{(x + h)^2 - x^2}{h}$.
-2. Desarrollamos: $(x + h)^2 - x^2 = x^2 + 2xh + h^2 - x^2 = 2xh + h^2$.
-3. Para $h \neq 0$: $\frac{2xh + h^2}{h} = 2x + h$.
-4. Cuando $h \to 0$: $2x + h \to 2x$.
+1. Definición, con $f(x) = x^2$:
+
+   $$
+   f'(x) = \lim_{h \to 0} \frac{(x + h)^2 - x^2}{h}
+   $$
+
+2. Desarrollamos el cuadrado y restamos:
+
+   $$
+   (x + h)^2 - x^2 = x^2 + 2xh + h^2 - x^2 = 2xh + h^2
+   $$
+
+3. Dividimos entre $h \neq 0$:
+
+   $$
+   \frac{2xh + h^2}{h} = \frac{h(2x + h)}{h} = 2x + h
+   $$
+
+4. Tomamos el límite: $\lim_{h \to 0} (2x + h) = 2x$.
 
 **Resultado final:** $\dfrac{d}{dx}\left(x^2\right) = 2x$

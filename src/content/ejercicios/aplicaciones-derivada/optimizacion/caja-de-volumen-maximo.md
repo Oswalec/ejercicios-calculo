@@ -104,9 +104,26 @@ De una lámina cuadrada de $20$ cm de lado se recortan cuadrados de lado $x$ en 
 
 ## Solución
 
-1. Volumen: $V(x) = x(20 - 2x)^2$, con $0 < x < 10$.
-2. Derivamos con la regla del producto: $V'(x) = (20 - 2x)^2 + x \cdot 2(20 - 2x)(-2) = (20 - 2x)(20 - 6x)$.
-3. En $(0, 10)$, $V'(x) = 0$ solo si $20 - 6x = 0$, es decir, $x = \frac{10}{3}$. $V'$ es positiva antes y negativa después: máximo.
-4. $V\left(\frac{10}{3}\right) = \frac{10}{3}\left(\frac{40}{3}\right)^2 = \frac{16000}{27} \approx 592.6$ cm³.
+1. **Variables**: $x$ es el lado de los cuadrados recortados (la altura de la caja). La base queda de $(20 - 2x) \times (20 - 2x)$.
+2. **Dominio**: hace falta $x > 0$ y $20 - 2x > 0$, es decir, $0 < x < 10$.
+3. **Función objetivo** (volumen = base × altura):
+
+   $$
+   V(x) = x(20 - 2x)^2
+   $$
+
+4. **Punto crítico**, con la regla del producto y factorizando $(20 - 2x)$:
+
+   $$
+   V'(x) = (20 - 2x)^2 + x \cdot 2(20 - 2x)(-2) = (20 - 2x)\left[(20 - 2x) - 4x\right] = (20 - 2x)(20 - 6x)
+   $$
+
+   En $(0, 10)$, el primer factor no se anula; $V'(x) = 0$ solo si $x = \frac{10}{3}$.
+5. **Verificación** (primera derivada): $V' > 0$ antes de $\frac{10}{3}$ y $V' < 0$ después, así que es un máximo.
+6. **Respuesta**:
+
+   $$
+   V\left(\frac{10}{3}\right) = \frac{10}{3}\left(\frac{40}{3}\right)^2 = \frac{16\,000}{27} \approx 592.6 \ \text{cm}^3
+   $$
 
 **Resultado final:** $x = \dfrac{10}{3} \approx 3.33$ cm, con volumen máximo $\dfrac{16000}{27} \approx 592.6$ cm³.

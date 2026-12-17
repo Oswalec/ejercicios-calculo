@@ -28,9 +28,22 @@ Halla los extremos locales de $f(x) = \dfrac{x}{x^2 + 1}$.
 
 ## Solución
 
-1. Regla del cociente: $f'(x) = \frac{(x^2 + 1) - x \cdot 2x}{(x^2 + 1)^2} = \frac{1 - x^2}{(x^2 + 1)^2}$.
-2. $f'(x) = 0$ si $x = \pm 1$. El denominador es siempre positivo.
-3. Signo de $1 - x^2$: negativo en $(-\infty, -1)$, positivo en $(-1, 1)$ y negativo en $(1, \infty)$.
-4. Mínimo local en $x = -1$: $f(-1) = -\frac{1}{2}$. Máximo local en $x = 1$: $f(1) = \frac{1}{2}$.
+1. Derivamos con la regla del cociente:
+
+   $$
+   f'(x) = \frac{1 \cdot \left(x^2 + 1\right) - x \cdot 2x}{\left(x^2 + 1\right)^2} = \frac{1 - x^2}{\left(x^2 + 1\right)^2}
+   $$
+
+2. Números críticos: el denominador nunca se anula, así que solo $1 - x^2 = 0$, es decir, $x = \pm 1$.
+3. Tabla de signos (el denominador es positivo; el signo lo da $1 - x^2 = (1 - x)(1 + x)$):
+
+   | Intervalo | $1 + x$ | $1 - x$ | $f'(x)$ | $f$ |
+   | --- | --- | --- | --- | --- |
+   | $(-\infty, -1)$ | $-$ | $+$ | $-$ | decrece |
+   | $(-1, 1)$ | $+$ | $+$ | $+$ | crece |
+   | $(1, \infty)$ | $+$ | $-$ | $-$ | decrece |
+
+4. En $x = -1$, $f'$ pasa de $-$ a $+$: mínimo local, $f(-1) = -\frac{1}{2}$.
+5. En $x = 1$, $f'$ pasa de $+$ a $-$: máximo local, $f(1) = \frac{1}{2}$.
 
 **Resultado final:** Mínimo local $\left(-1, -\dfrac{1}{2}\right)$ y máximo local $\left(1, \dfrac{1}{2}\right)$.

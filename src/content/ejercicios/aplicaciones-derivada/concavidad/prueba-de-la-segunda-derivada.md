@@ -28,9 +28,21 @@ Clasifica los puntos críticos de $f(x) = 2x^3 - 3x^2 - 12x$ con la prueba de la
 
 ## Solución
 
-1. $f'(x) = 6x^2 - 6x - 12 = 6(x - 2)(x + 1)$. Números críticos: $x = -1$ y $x = 2$.
-2. Prueba: si $f'(c) = 0$ y $f''(c) < 0$, hay un máximo local; si $f''(c) > 0$, un mínimo local. Aquí $f''(x) = 12x - 6$.
-3. $f''(-1) = -18 < 0$: máximo local, con $f(-1) = -2 - 3 + 12 = 7$.
-4. $f''(2) = 18 > 0$: mínimo local, con $f(2) = 16 - 12 - 24 = -20$.
+1. Prueba de la segunda derivada: si $f'(c) = 0$ y $f''(c) < 0$, hay un máximo local en $c$; si $f''(c) > 0$, un mínimo local.
+2. Números críticos:
+
+   $$
+   f'(x) = 6x^2 - 6x - 12 = 6(x - 2)(x + 1) = 0 \implies x = -1,\ x = 2
+   $$
+
+3. Segunda derivada: $f''(x) = 12x - 6$.
+4. Evaluamos en cada número crítico:
+
+   | $c$ | $f''(c)$ | Conclusión | $f(c)$ |
+   | --- | --- | --- | --- |
+   | $-1$ | $-18 < 0$ | máximo local | $-2 - 3 + 12 = 7$ |
+   | $2$ | $18 > 0$ | mínimo local | $16 - 12 - 24 = -20$ |
+
+5. Intuición: $f'' < 0$ significa que la curva es cóncava hacia abajo («sombrero»), así que el punto crítico es una cima.
 
 **Resultado final:** Máximo local $(-1, 7)$; mínimo local $(2, -20)$.

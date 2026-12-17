@@ -13,9 +13,20 @@ El lado de un cuadrado crece a razón de $3$ cm/s. ¿A qué rapidez crece su ár
 
 ## Solución
 
-1. Área en función del lado: $A = \ell^2$, donde $\ell$ y $A$ dependen del tiempo $t$.
-2. Derivamos respecto de $t$ con la regla de la cadena: $\frac{dA}{dt} = 2\ell\frac{d\ell}{dt}$.
-3. Datos: $\ell = 10$ cm y $\frac{d\ell}{dt} = 3$ cm/s.
-4. $\frac{dA}{dt} = 2(10)(3) = 60$ cm²/s.
+1. Relación entre las variables: el área del cuadrado es $A = \ell^2$, y tanto $\ell$ como $A$ dependen del tiempo $t$.
+2. Derivamos respecto de $t$ con la regla de la cadena:
+
+   $$
+   \frac{dA}{dt} = 2\ell\frac{d\ell}{dt}
+   $$
+
+3. Datos en el instante pedido: $\ell = 10$ cm y $\frac{d\ell}{dt} = 3$ cm/s.
+4. Sustituimos:
+
+   $$
+   \frac{dA}{dt} = 2(10)(3) = 60 \ \text{cm}^2/\text{s}
+   $$
+
+5. La rapidez del área depende del tamaño: con un lado mayor, el área crece más rápido aunque el lado crezca al mismo ritmo.
 
 **Resultado final:** El área crece a $60$ cm²/s.

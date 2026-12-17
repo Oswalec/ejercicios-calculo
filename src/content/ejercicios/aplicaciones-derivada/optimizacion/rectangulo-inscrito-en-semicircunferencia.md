@@ -39,9 +39,26 @@ Halla el rectángulo de área máxima inscrito en la semicircunferencia $y = \sq
 
 ## Solución
 
-1. Por simetría, los vértices son $(\pm x, 0)$ y $\left(\pm x, \sqrt{25 - x^2}\right)$, con $0 < x < 5$. Área: $A(x) = 2x\sqrt{25 - x^2}$.
-2. Como $A > 0$, maximizar $A$ equivale a maximizar $A^2 = 4x^2(25 - x^2)$. Con $u = x^2 \in (0, 25)$: $h(u) = 4(25u - u^2)$.
-3. $h'(u) = 4(25 - 2u) = 0$ en $u = \frac{25}{2}$, y $h''(u) = -8 < 0$: máximo.
-4. Entonces $x = \frac{5}{\sqrt{2}}$ y la altura es $\sqrt{25 - \frac{25}{2}} = \frac{5}{\sqrt{2}}$. Área: $2 \cdot \frac{5}{\sqrt{2}} \cdot \frac{5}{\sqrt{2}} = 25$.
+1. **Variables**: por simetría, los vértices son $(\pm x, 0)$ y $\left(\pm x, \sqrt{25 - x^2}\right)$, con $0 < x < 5$. La base mide $2x$ y la altura $\sqrt{25 - x^2}$.
+2. **Función objetivo**:
+
+   $$
+   A(x) = 2x\sqrt{25 - x^2}
+   $$
+
+3. **Simplificación**: como $A > 0$, maximizar $A$ equivale a maximizar $A^2 = 4x^2\left(25 - x^2\right)$. Con $u = x^2 \in (0, 25)$:
+
+   $$
+   h(u) = 4\left(25u - u^2\right)
+   $$
+
+4. **Punto crítico**:
+
+   $$
+   h'(u) = 4(25 - 2u) = 0 \implies u = \frac{25}{2}
+   $$
+
+5. **Verificación**: $h''(u) = -8 < 0$: máximo.
+6. **Respuesta**: $x = \sqrt{\frac{25}{2}} = \frac{5}{\sqrt{2}}$, así que la base es $2x = 5\sqrt{2}$ y la altura $\sqrt{25 - \frac{25}{2}} = \frac{5}{\sqrt{2}}$. Área: $5\sqrt{2} \cdot \frac{5}{\sqrt{2}} = 25$.
 
 **Resultado final:** Base $5\sqrt{2}$ y altura $\dfrac{5}{\sqrt{2}}$; área máxima $25$.

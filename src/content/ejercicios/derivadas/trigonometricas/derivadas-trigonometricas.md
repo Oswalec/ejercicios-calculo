@@ -17,10 +17,27 @@ $$
 
 ## Solución
 
-1. $f$ es el producto de $u(x) = \operatorname{sen} x$ y $v(x) = \cos x$. Usamos la regla del producto: $(uv)' = u'v + uv'$.
-2. Recordamos las derivadas básicas: $\frac{d}{dx} \operatorname{sen} x = \cos x$ y $\frac{d}{dx} \cos x = -\operatorname{sen} x$.
-3. Aplicamos la regla: $f'(x) = \cos x \cdot \cos x + \operatorname{sen} x \cdot (-\operatorname{sen} x)$.
-4. Simplificamos: $f'(x) = \cos^2 x - \operatorname{sen}^2 x$.
-5. Por la identidad del ángulo doble, $\cos^2 x - \operatorname{sen}^2 x = \cos(2x)$.
+1. $f$ es un producto. Regla del producto:
+
+   $$
+   (uv)' = u'v + uv'
+   $$
+
+2. Identificamos y derivamos, con $(\operatorname{sen} x)' = \cos x$ y $(\cos x)' = -\operatorname{sen} x$:
+
+   $$
+   \begin{aligned}
+   u &= \operatorname{sen} x & v &= \cos x \\
+   u' &= \cos x & v' &= -\operatorname{sen} x
+   \end{aligned}
+   $$
+
+3. Aplicamos la regla:
+
+   $$
+   f'(x) = \cos x \cdot \cos x + \operatorname{sen} x \cdot \left(-\operatorname{sen} x\right) = \cos^2 x - \operatorname{sen}^2 x
+   $$
+
+4. Identidad del ángulo doble: $\cos^2 x - \operatorname{sen}^2 x = \cos(2x)$.
 
 **Resultado final:** $f'(x) = \cos^2 x - \operatorname{sen}^2 x = \cos(2x)$

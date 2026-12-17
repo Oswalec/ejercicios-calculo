@@ -27,9 +27,30 @@ Usa la aproximación lineal de $f(x) = \sqrt{x}$ en $a = 4$ para estimar $\sqrt{
 
 ## Solución
 
-1. La linealización de $f$ en $a$ es $L(x) = f(a) + f'(a)(x - a)$: la recta tangente usada como aproximación.
-2. $f(4) = 2$ y $f'(x) = \frac{1}{2\sqrt{x}}$, así que $f'(4) = \frac{1}{4}$.
-3. $L(x) = 2 + \frac{1}{4}(x - 4)$.
-4. $\sqrt{4.1} \approx L(4.1) = 2 + \frac{0.1}{4} = 2.025$. El valor real es $\approx 2.02485$, con un error menor que $0.0002$.
+1. Linealización de $f$ en $a$: la recta tangente usada como aproximación cerca de $a$:
+
+   $$
+   L(x) = f(a) + f'(a)(x - a)
+   $$
+
+2. Elegimos $a = 4$ porque $\sqrt{4}$ es exacta y $4.1$ está cerca:
+
+   $$
+   f(4) = 2, \qquad f'(x) = \frac{1}{2\sqrt{x}} \implies f'(4) = \frac{1}{4}
+   $$
+
+3. Linealización:
+
+   $$
+   L(x) = 2 + \frac{1}{4}(x - 4)
+   $$
+
+4. Estimamos:
+
+   $$
+   \sqrt{4.1} \approx L(4.1) = 2 + \frac{0.1}{4} = 2.025
+   $$
+
+5. El valor real es $\approx 2.02485$: el error es menor que $0.0002$.
 
 **Resultado final:** $\sqrt{4.1} \approx 2.025$

@@ -28,9 +28,25 @@ Estudia la concavidad de $f(x) = xe^{x}$ y halla su punto de inflexión.
 
 ## Solución
 
-1. $f'(x) = e^{x} + xe^{x} = e^{x}(1 + x)$.
-2. $f''(x) = e^{x}(1 + x) + e^{x} = e^{x}(2 + x)$.
-3. Como $e^{x} > 0$, el signo de $f''$ es el de $x + 2$: negativo para $x < -2$ y positivo para $x > -2$.
-4. La concavidad cambia en $x = -2$, y $f(-2) = -2e^{-2} = -\frac{2}{e^2}$.
+1. Primera derivada, con la regla del producto:
+
+   $$
+   f'(x) = e^{x} + xe^{x} = e^{x}(1 + x)
+   $$
+
+2. Segunda derivada, otra vez con la regla del producto:
+
+   $$
+   f''(x) = e^{x}(1 + x) + e^{x} \cdot 1 = e^{x}(2 + x)
+   $$
+
+3. Como $e^{x} > 0$, el signo de $f''$ es el de $x + 2$:
+
+   | Intervalo | $x + 2$ | $f''(x)$ | Concavidad |
+   | --- | --- | --- | --- |
+   | $(-\infty, -2)$ | $-$ | $-$ | hacia abajo |
+   | $(-2, \infty)$ | $+$ | $+$ | hacia arriba |
+
+4. La concavidad cambia en $x = -2$, con $f(-2) = -2e^{-2} = -\frac{2}{e^2}$: ese es el punto de inflexión.
 
 **Resultado final:** Cóncava hacia abajo en $(-\infty, -2)$ y hacia arriba en $(-2, \infty)$; inflexión en $\left(-2, -\dfrac{2}{e^2}\right)$.

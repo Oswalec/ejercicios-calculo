@@ -42,9 +42,25 @@ Una escalera de $5$ m está apoyada en una pared. Su base se aleja de la pared a
 
 ## Solución
 
-1. Sea $x$ la distancia de la base a la pared e $y$ la altura del extremo superior. Por Pitágoras: $x^2 + y^2 = 25$.
-2. Derivamos respecto de $t$: $2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0$, de donde $\frac{dy}{dt} = -\frac{x}{y}\frac{dx}{dt}$.
-3. Con $x = 3$: $y = \sqrt{25 - 9} = 4$. Además $\frac{dx}{dt} = 0.5$.
-4. $\frac{dy}{dt} = -\frac{3}{4}(0.5) = -0.375$ m/s. El signo negativo indica que la altura disminuye.
+1. **Datos**: $x$ es la distancia de la base a la pared e $y$ la altura del extremo superior. $\frac{dx}{dt} = 0.5$ m/s y $x = 3$ m. **Se pide**: $\frac{dy}{dt}$.
+2. **Ecuación** (Pitágoras, la escalera mide $5$):
+
+   $$
+   x^2 + y^2 = 25
+   $$
+
+3. **Derivamos respecto de $t$**:
+
+   $$
+   2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0 \implies \frac{dy}{dt} = -\frac{x}{y}\frac{dx}{dt}
+   $$
+
+4. **Instante pedido**: con $x = 3$, $y = \sqrt{25 - 9} = 4$. Sustituimos:
+
+   $$
+   \frac{dy}{dt} = -\frac{3}{4}(0.5) = -0.375 \ \text{m/s}
+   $$
+
+5. El signo negativo indica que la altura disminuye: el extremo superior baja a $0.375$ m/s.
 
 **Resultado final:** El extremo superior baja a $0.375$ m/s.

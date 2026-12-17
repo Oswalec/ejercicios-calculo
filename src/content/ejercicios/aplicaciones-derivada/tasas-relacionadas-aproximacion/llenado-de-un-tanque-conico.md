@@ -51,9 +51,24 @@ Un tanque tiene forma de cono invertido, con radio superior de $2$ m y altura de
 
 ## Solución
 
-1. Volumen del agua: $V = \frac{1}{3}\pi r^2 h$, donde $r$ y $h$ son el radio y la altura de la superficie del agua.
-2. Por semejanza con el cono completo: $\frac{r}{h} = \frac{2}{4}$, de donde $r = \frac{h}{2}$. Entonces $V = \frac{1}{3}\pi\frac{h^2}{4}h = \frac{\pi h^3}{12}$.
-3. Derivamos: $\frac{dV}{dt} = \frac{\pi h^2}{4}\frac{dh}{dt}$.
-4. Con $\frac{dV}{dt} = 2$ y $h = 3$: $2 = \frac{9\pi}{4}\frac{dh}{dt}$, de donde $\frac{dh}{dt} = \frac{8}{9\pi} \approx 0.283$ m/min.
+1. **Datos**: $\frac{dV}{dt} = 2$ m³/min y $h = 3$ m. **Se pide**: $\frac{dh}{dt}$.
+2. **Ecuación**: volumen del agua, $V = \frac{1}{3}\pi r^2h$, con $r$ y $h$ el radio y la altura de la superficie del agua.
+3. **Eliminamos $r$** por semejanza con el cono completo (radio $2$, altura $4$):
+
+   $$
+   \frac{r}{h} = \frac{2}{4} \implies r = \frac{h}{2} \implies V = \frac{1}{3}\pi\frac{h^2}{4}h = \frac{\pi h^3}{12}
+   $$
+
+4. **Derivamos respecto de $t$**:
+
+   $$
+   \frac{dV}{dt} = \frac{\pi h^2}{4}\frac{dh}{dt}
+   $$
+
+5. **Sustituimos** y despejamos:
+
+   $$
+   2 = \frac{9\pi}{4}\frac{dh}{dt} \implies \frac{dh}{dt} = \frac{8}{9\pi} \approx 0.283 \ \text{m/min}
+   $$
 
 **Resultado final:** El nivel sube a $\dfrac{8}{9\pi} \approx 0.283$ m/min.

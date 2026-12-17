@@ -28,9 +28,21 @@ Halla los puntos de la gráfica de $f(x) = x^3 - 3x^2 - 9x + 1$ donde la recta t
 
 ## Solución
 
-1. La tangente es horizontal donde su pendiente es $0$, es decir, donde $f'(x) = 0$.
-2. $f'(x) = 3x^2 - 6x - 9 = 3(x^2 - 2x - 3) = 3(x - 3)(x + 1)$.
-3. $f'(x) = 0$ si $x = 3$ o $x = -1$.
-4. Ordenadas: $f(3) = 27 - 27 - 27 + 1 = -26$ y $f(-1) = -1 - 3 + 9 + 1 = 6$.
+1. Una tangente es horizontal cuando su pendiente es $0$, es decir, donde $f'(x) = 0$.
+2. Derivamos y factorizamos:
+
+   $$
+   f'(x) = 3x^2 - 6x - 9 = 3\left(x^2 - 2x - 3\right) = 3(x - 3)(x + 1)
+   $$
+
+3. Resolvemos $f'(x) = 0$: $x = 3$ o $x = -1$.
+4. Calculamos las ordenadas:
+
+   $$
+   \begin{aligned}
+   f(-1) &= -1 - 3 + 9 + 1 = 6 \\
+   f(3) &= 27 - 27 - 27 + 1 = -26
+   \end{aligned}
+   $$
 
 **Resultado final:** Tangente horizontal en $(-1, 6)$ y en $(3, -26)$.

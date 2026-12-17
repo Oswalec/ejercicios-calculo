@@ -13,10 +13,20 @@ El radio de un círculo crece a razón de $2\,\text{cm/s}$. ¿A qué razón crec
 
 ## Solución
 
-1. El área de un círculo es $A = \pi r^2$, donde $r$ y $A$ dependen del tiempo $t$.
-2. Derivamos ambos lados respecto de $t$ con la regla de la cadena: $\frac{dA}{dt} = 2\pi r \frac{dr}{dt}$.
-3. Datos: $\frac{dr}{dt} = 2\,\text{cm/s}$ y $r = 5\,\text{cm}$.
-4. Sustituimos: $\frac{dA}{dt} = 2\pi (5)(2) = 20\pi$.
-5. Las unidades son $\text{cm} \cdot \text{cm/s} = \text{cm}^2/\text{s}$, así que el área crece a $20\pi \approx 62.83\,\text{cm}^2/\text{s}$.
+1. **Datos**: $\frac{dr}{dt} = 2$ cm/s y $r = 5$ cm. **Se pide**: $\frac{dA}{dt}$ en ese instante.
+2. **Ecuación** que relaciona las variables: $A = \pi r^2$, donde $r$ y $A$ dependen de $t$.
+3. **Derivamos respecto de $t$** con la regla de la cadena:
+
+   $$
+   \frac{dA}{dt} = 2\pi r\frac{dr}{dt}
+   $$
+
+4. **Sustituimos** el instante pedido:
+
+   $$
+   \frac{dA}{dt} = 2\pi(5)(2) = 20\pi
+   $$
+
+5. Unidades: $\text{cm} \cdot \text{cm/s} = \text{cm}^2/\text{s}$. El área crece a $20\pi \approx 62.83$ cm²/s.
 
 **Resultado final:** $\dfrac{dA}{dt} = 20\pi\,\text{cm}^2/\text{s}$

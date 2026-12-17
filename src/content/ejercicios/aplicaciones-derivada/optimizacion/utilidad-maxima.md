@@ -27,9 +27,26 @@ Una empresa vende $q$ unidades al precio $p = 100 - 0.5q$ soles, y su costo es $
 
 ## Solución
 
-1. Ingreso: $I(q) = pq = 100q - 0.5q^2$. Utilidad: $U(q) = I(q) - C(q) = 80q - 0.5q^2 - 500$.
-2. $U'(q) = 80 - q = 0$ en $q = 80$. Como $U''(q) = -1 < 0$, es un máximo.
-3. Precio: $p = 100 - 0.5(80) = 60$ soles.
-4. Utilidad máxima: $U(80) = 6400 - 3200 - 500 = 2700$ soles. Equivalentemente, en el óptimo el ingreso marginal ($100 - q = 20$) iguala al costo marginal ($20$).
+1. **Ingreso**: precio por cantidad.
+
+   $$
+   I(q) = pq = (100 - 0.5q)q = 100q - 0.5q^2
+   $$
+
+2. **Función objetivo** (utilidad = ingreso − costo):
+
+   $$
+   U(q) = 100q - 0.5q^2 - (20q + 500) = 80q - 0.5q^2 - 500
+   $$
+
+3. **Punto crítico**:
+
+   $$
+   U'(q) = 80 - q = 0 \implies q = 80
+   $$
+
+4. **Verificación**: $U''(q) = -1 < 0$: máximo.
+5. **Respuesta**: precio $p = 100 - 0.5(80) = 60$ soles y utilidad $U(80) = 6400 - 3200 - 500 = 2700$ soles.
+6. Interpretación económica: en el óptimo, el ingreso marginal ($I'(80) = 100 - 80 = 20$) es igual al costo marginal ($C'(q) = 20$).
 
 **Resultado final:** $q = 80$ unidades a S/ 60; utilidad máxima de S/ 2700.

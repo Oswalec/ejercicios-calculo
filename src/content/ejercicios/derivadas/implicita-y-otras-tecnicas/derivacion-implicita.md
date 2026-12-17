@@ -40,10 +40,25 @@ halla $\frac{dy}{dx}$ y evalúala en el punto $(3, 4)$.
 
 ## Solución
 
-1. Consideramos $y$ como función de $x$ y derivamos ambos lados respecto de $x$. Por la regla de la cadena, $\frac{d}{dx}\left(y^2\right) = 2y \frac{dy}{dx}$.
-2. Derivamos: $2x + 2y \frac{dy}{dx} = 0$, porque la derivada de la constante $25$ es $0$.
-3. Despejamos: $2y \frac{dy}{dx} = -2x$, de donde $\frac{dy}{dx} = -\frac{x}{y}$ (para $y \neq 0$).
-4. Comprobamos que $(3, 4)$ está en la curva: $3^2 + 4^2 = 9 + 16 = 25$.
-5. Evaluamos en $(3, 4)$: $\frac{dy}{dx} = -\frac{3}{4}$.
+1. Idea: no despejamos $y$. Consideramos $y = y(x)$ y derivamos ambos lados respecto de $x$. Por la regla de la cadena:
+
+   $$
+   \frac{d}{dx}\left(y^2\right) = 2y\frac{dy}{dx}
+   $$
+
+2. Derivamos la ecuación (la derivada de la constante $25$ es $0$):
+
+   $$
+   2x + 2y\frac{dy}{dx} = 0
+   $$
+
+3. Despejamos $\frac{dy}{dx}$ (para $y \neq 0$):
+
+   $$
+   2y\frac{dy}{dx} = -2x \implies \frac{dy}{dx} = -\frac{x}{y}
+   $$
+
+4. Comprobamos que $(3, 4)$ está en la curva: $3^2 + 4^2 = 25$.
+5. Evaluamos: $\frac{dy}{dx}\Big|_{(3, 4)} = -\frac{3}{4}$. Es la pendiente de la tangente a la circunferencia en ese punto (ver gráfica).
 
 **Resultado final:** $\dfrac{dy}{dx} = -\dfrac{x}{y}$; en $(3, 4)$ vale $-\dfrac{3}{4}$

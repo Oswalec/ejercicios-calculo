@@ -25,8 +25,21 @@ Determina los intervalos de crecimiento y decrecimiento de $f(x) = x^3 - 3x$.
 ## Solución
 
 1. Criterio: si $f'(x) > 0$ en un intervalo, $f$ es creciente allí; si $f'(x) < 0$, es decreciente.
-2. $f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$, que se anula en $x = -1$ y en $x = 1$.
-3. Signo de $f'$: positivo en $(-\infty, -1)$, negativo en $(-1, 1)$ y positivo en $(1, \infty)$.
-4. Por lo tanto, $f$ crece, decrece y vuelve a crecer en esos intervalos.
+2. Derivamos y factorizamos:
+
+   $$
+   f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)
+   $$
+
+3. Puntos críticos: $f'(x) = 0$ en $x = -1$ y $x = 1$. Dividen la recta en tres intervalos.
+4. Tabla de signos:
+
+   | Intervalo | $x + 1$ | $x - 1$ | $f'(x)$ | $f$ |
+   | --- | --- | --- | --- | --- |
+   | $(-\infty, -1)$ | $-$ | $-$ | $+$ | crece |
+   | $(-1, 1)$ | $+$ | $-$ | $-$ | decrece |
+   | $(1, \infty)$ | $+$ | $+$ | $+$ | crece |
+
+5. Conclusión: crece en $(-\infty, -1)$ y $(1, \infty)$, y decrece en $(-1, 1)$.
 
 **Resultado final:** Creciente en $(-\infty, -1)$ y $(1, \infty)$; decreciente en $(-1, 1)$.

@@ -37,9 +37,25 @@ Demuestra que $f$ es derivable en $x = 0$ y halla $f'(0)$.
 
 ## Solución
 
-1. En $x = 0$ no se pueden usar las reglas de derivación (la fórmula no vale allí), así que usamos la definición: $f'(0) = \displaystyle \lim_{h \to 0} \frac{f(h) - f(0)}{h}$.
-2. Para $h \neq 0$: $\frac{h^2\operatorname{sen}(1/h) - 0}{h} = h\operatorname{sen}\left(\frac{1}{h}\right)$.
-3. Como $\left|\operatorname{sen}\left(\frac{1}{h}\right)\right| \le 1$: $-|h| \le h\operatorname{sen}\left(\frac{1}{h}\right) \le |h|$, y ambas cotas tienden a $0$.
-4. Por el teorema del encaje, el límite es $0$: $f$ es derivable en $0$, con $f'(0) = 0$.
+1. En $x = 0$ las reglas de derivación no sirven (la fórmula $x^2\operatorname{sen}\frac{1}{x}$ no vale allí). Usamos la definición:
+
+   $$
+   f'(0) = \lim_{h \to 0} \frac{f(h) - f(0)}{h}
+   $$
+
+2. Para $h \neq 0$:
+
+   $$
+   \frac{h^2\operatorname{sen}\left(\frac{1}{h}\right) - 0}{h} = h\operatorname{sen}\left(\frac{1}{h}\right)
+   $$
+
+3. $\operatorname{sen}\frac{1}{h}$ oscila y no tiene límite, pero está acotado: $\left|\operatorname{sen}\frac{1}{h}\right| \le 1$. Entonces
+
+   $$
+   -|h| \le h\operatorname{sen}\left(\frac{1}{h}\right) \le |h|
+   $$
+
+4. Las dos cotas tienden a $0$. Por el teorema del encaje, el cociente también tiende a $0$.
+5. Conclusión: $f$ es derivable en $0$ y $f'(0) = 0$.
 
 **Resultado final:** $f$ es derivable en $x = 0$ y $f'(0) = 0$.

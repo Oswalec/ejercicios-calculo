@@ -57,9 +57,27 @@ Una planta está en la orilla de un río recto de $1$ km de ancho. Hay que lleva
 
 ## Solución
 
-1. La tubería cruza el río en diagonal hasta un punto a $x$ km río abajo (en la otra orilla) y sigue por tierra los $4 - x$ km restantes, con $0 \le x \le 4$.
-2. Costo (miles de soles): $C(x) = 5\sqrt{1 + x^2} + 3(4 - x)$.
-3. $C'(x) = \frac{5x}{\sqrt{1 + x^2}} - 3 = 0$, es decir, $5x = 3\sqrt{1 + x^2}$. Elevando al cuadrado: $25x^2 = 9 + 9x^2$, de donde $x = \frac{3}{4}$ (positivo).
-4. $C\left(\frac{3}{4}\right) = 5 \cdot \frac{5}{4} + 3 \cdot \frac{13}{4} = \frac{25 + 39}{4} = 16$. En los extremos: $C(0) = 17$ y $C(4) = 5\sqrt{17} \approx 20.6$. El mínimo es $16$.
+1. **Variable**: la tubería cruza el río en diagonal hasta un punto a $x$ km río abajo, en la otra orilla, y sigue por tierra los $4 - x$ km restantes, con $0 \le x \le 4$.
+2. **Longitudes**: el tramo bajo el agua es la hipotenusa de un triángulo de catetos $1$ y $x$, es decir, $\sqrt{1 + x^2}$; el tramo por tierra mide $4 - x$.
+3. **Función objetivo** (costo en miles de soles):
+
+   $$
+   C(x) = 5\sqrt{1 + x^2} + 3(4 - x)
+   $$
+
+4. **Punto crítico**:
+
+   $$
+   C'(x) = \frac{5x}{\sqrt{1 + x^2}} - 3 = 0 \implies 5x = 3\sqrt{1 + x^2}
+   $$
+
+   Elevando al cuadrado: $25x^2 = 9 + 9x^2 \implies x^2 = \frac{9}{16} \implies x = \frac{3}{4}$ (positivo).
+5. **Verificación** (método del intervalo cerrado):
+
+   | $x$ | $0$ | $\frac{3}{4}$ | $4$ |
+   | --- | --- | --- | --- |
+   | $C(x)$ | $17$ | $5 \cdot \frac{5}{4} + 3 \cdot \frac{13}{4} = 16$ | $5\sqrt{17} \approx 20.6$ |
+
+6. **Respuesta**: el mínimo es $16$ mil soles, cruzando hasta $0.75$ km río abajo.
 
 **Resultado final:** Cruzar en diagonal hasta $0.75$ km río abajo y seguir por tierra; costo mínimo de S/ 16 000.

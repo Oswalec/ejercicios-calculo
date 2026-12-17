@@ -17,9 +17,25 @@ $$
 
 ## Solución
 
-1. $f$ es el producto de $u(x) = e^{2x}$ y $v(x) = \ln x$. Usamos la regla del producto: $(uv)' = u'v + uv'$.
-2. Derivamos $u$ con la regla de la cadena: $\frac{d}{dx} e^{2x} = e^{2x} \cdot 2 = 2e^{2x}$.
-3. Derivamos $v$: $\frac{d}{dx} \ln x = \frac{1}{x}$, para $x > 0$.
-4. Aplicamos la regla: $f'(x) = 2e^{2x} \ln x + e^{2x} \cdot \frac{1}{x}$.
+1. $f$ es un producto. Regla del producto:
+
+   $$
+   (uv)' = u'v + uv'
+   $$
+
+2. Identificamos y derivamos; para $u'$ usamos la cadena ($e^{2x}$ por la derivada del exponente, $2$):
+
+   $$
+   \begin{aligned}
+   u &= e^{2x} & v &= \ln x \\
+   u' &= 2e^{2x} & v' &= \frac{1}{x}
+   \end{aligned}
+   $$
+
+3. Aplicamos la regla:
+
+   $$
+   f'(x) = 2e^{2x}\ln x + e^{2x} \cdot \frac{1}{x} = 2e^{2x}\ln x + \frac{e^{2x}}{x}
+   $$
 
 **Resultado final:** $f'(x) = 2e^{2x} \ln x + \dfrac{e^{2x}}{x}$

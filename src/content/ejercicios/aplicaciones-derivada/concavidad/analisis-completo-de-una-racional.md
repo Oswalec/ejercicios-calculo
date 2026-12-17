@@ -25,10 +25,29 @@ Haz el análisis completo de $f(x) = \dfrac{x^2}{x^2 - 1}$: dominio, simetría, 
 
 ## Solución
 
-1. Dominio: $\mathbb{R} \setminus \{-1, 1\}$. Como $f(-x) = f(x)$, es par (simétrica respecto del eje $y$). Corta los ejes solo en $(0, 0)$.
-2. Asíntotas: verticales $x = \pm 1$ (numerador $1 \neq 0$ y denominador $0$); horizontal $y = 1$, porque $\displaystyle \lim_{x \to \pm\infty} f(x) = 1$.
-3. $f'(x) = \frac{2x(x^2 - 1) - x^2 \cdot 2x}{(x^2 - 1)^2} = \frac{-2x}{(x^2 - 1)^2}$. Positiva para $x < 0$ y negativa para $x > 0$ (fuera de $\pm 1$): crece en $(-\infty, -1)$ y $(-1, 0)$, decrece en $(0, 1)$ y $(1, \infty)$. Máximo local en $(0, 0)$.
-4. $f''(x) = \frac{6x^2 + 2}{(x^2 - 1)^3}$. El numerador es siempre positivo; el signo lo da $(x^2 - 1)^3$: cóncava hacia arriba para $|x| > 1$ y hacia abajo para $|x| < 1$.
-5. No hay puntos de inflexión: la concavidad cambia en $x = \pm 1$, pero esos puntos no pertenecen al dominio.
+1. **Dominio y simetría**: el denominador se anula en $x = \pm 1$, así que el dominio es $\mathbb{R} \setminus \{-1, 1\}$. Como $f(-x) = f(x)$, es par (simétrica respecto del eje $y$). Solo corta los ejes en $(0, 0)$.
+2. **Asíntotas**:
+   - Verticales $x = \pm 1$: el denominador es $0$ y el numerador vale $1 \neq 0$.
+   - Horizontal $y = 1$, porque $\lim_{x \to \pm\infty} \frac{x^2}{x^2 - 1} = 1$.
+3. **Crecimiento** (cociente):
+
+   $$
+   f'(x) = \frac{2x\left(x^2 - 1\right) - x^2 \cdot 2x}{\left(x^2 - 1\right)^2} = \frac{-2x}{\left(x^2 - 1\right)^2}
+   $$
+
+   | Intervalo | $(-\infty, -1)$ | $(-1, 0)$ | $(0, 1)$ | $(1, \infty)$ |
+   | --- | --- | --- | --- | --- |
+   | $f'(x)$ | $+$ | $+$ | $-$ | $-$ |
+   | $f$ | crece | crece | decrece | decrece |
+
+   Máximo local en $(0, 0)$.
+4. **Concavidad**:
+
+   $$
+   f''(x) = \frac{6x^2 + 2}{\left(x^2 - 1\right)^3}
+   $$
+
+   El numerador es siempre positivo; el signo lo da $\left(x^2 - 1\right)^3$: positivo (hacia arriba) si $|x| > 1$ y negativo (hacia abajo) si $|x| < 1$.
+5. **Inflexiones**: no hay. La concavidad cambia en $x = \pm 1$, pero esos puntos no pertenecen al dominio.
 
 **Resultado final:** Par; asíntotas $x = \pm 1$ e $y = 1$; máximo local $(0, 0)$; cóncava hacia abajo en $(-1, 1)$ y hacia arriba en $|x| > 1$; sin puntos de inflexión.

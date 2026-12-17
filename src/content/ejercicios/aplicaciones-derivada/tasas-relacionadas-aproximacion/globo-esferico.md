@@ -13,9 +13,20 @@ Se infla un globo esférico de modo que su volumen aumenta $100$ cm³/s. ¿Con q
 
 ## Solución
 
-1. $V = \frac{4}{3}\pi r^3$.
-2. Derivamos respecto de $t$: $\frac{dV}{dt} = 4\pi r^2\frac{dr}{dt}$.
-3. Con $\frac{dV}{dt} = 100$ y $r = 5$: $100 = 4\pi(25)\frac{dr}{dt} = 100\pi\frac{dr}{dt}$.
-4. $\frac{dr}{dt} = \frac{1}{\pi} \approx 0.318$ cm/s.
+1. **Datos**: $\frac{dV}{dt} = 100$ cm³/s y $r = 5$ cm. **Se pide**: $\frac{dr}{dt}$.
+2. **Ecuación**: $V = \frac{4}{3}\pi r^3$.
+3. **Derivamos respecto de $t$**:
+
+   $$
+   \frac{dV}{dt} = 4\pi r^2\frac{dr}{dt}
+   $$
+
+4. **Sustituimos** y despejamos:
+
+   $$
+   100 = 4\pi(25)\frac{dr}{dt} = 100\pi\frac{dr}{dt} \implies \frac{dr}{dt} = \frac{1}{\pi} \approx 0.318 \ \text{cm/s}
+   $$
+
+5. Interpretación: aunque el volumen crece a ritmo constante, el radio crece cada vez más despacio, porque $\frac{dr}{dt} = \frac{100}{4\pi r^2}$ disminuye con $r$.
 
 **Resultado final:** El radio crece a $\dfrac{1}{\pi} \approx 0.318$ cm/s.

@@ -44,9 +44,26 @@ Un agricultor tiene $120$ m de cerca para un corral rectangular junto a un río,
 
 ## Solución
 
-1. Sea $x$ el largo de cada lado perpendicular al río e $y$ el lado paralelo. Restricción: $2x + y = 120$, de donde $y = 120 - 2x$, con $0 < x < 60$.
-2. Área: $A(x) = x(120 - 2x) = 120x - 2x^2$.
-3. $A'(x) = 120 - 4x = 0$ en $x = 30$, y $A''(x) = -4 < 0$: máximo.
-4. Entonces $y = 120 - 60 = 60$, y el área es $30 \cdot 60 = 1800$ m².
+1. **Variables**: $x$ es cada lado perpendicular al río e $y$ el lado paralelo, en metros. El lado junto al río no lleva cerca.
+2. **Restricción** (cerca disponible):
+
+   $$
+   2x + y = 120 \implies y = 120 - 2x, \qquad 0 < x < 60
+   $$
+
+3. **Función objetivo**:
+
+   $$
+   A(x) = x(120 - 2x) = 120x - 2x^2
+   $$
+
+4. **Punto crítico**:
+
+   $$
+   A'(x) = 120 - 4x = 0 \implies x = 30
+   $$
+
+5. **Verificación**: $A''(x) = -4 < 0$: máximo.
+6. **Respuesta**: $y = 120 - 60 = 60$ m, y el área es $30 \cdot 60 = 1800$ m². El lado paralelo al río mide el doble que cada lado perpendicular.
 
 **Resultado final:** Lados perpendiculares de $30$ m y lado paralelo de $60$ m; área máxima de $1800$ m².

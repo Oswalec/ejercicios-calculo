@@ -17,10 +17,28 @@ $$
 
 ## Solución
 
-1. $f$ es una composición: la función externa es $g(u) = u^4$ y la interna es $u(x) = 3x^2 - 1$. Usamos la regla de la cadena: $f'(x) = g'(u(x)) \cdot u'(x)$.
-2. Derivada de la externa: $g'(u) = 4u^3$.
-3. Derivada de la interna: $u'(x) = 6x$.
-4. Multiplicamos: $f'(x) = 4(3x^2 - 1)^3 \cdot 6x$.
-5. Ordenamos la constante: $f'(x) = 24x(3x^2 - 1)^3$.
+1. $f$ es una composición: una potencia aplicada a un polinomio. Regla de la cadena:
+
+   $$
+   \frac{d}{dx}\Big[g\big(u(x)\big)\Big] = g'\big(u(x)\big) \cdot u'(x)
+   $$
+
+2. Separamos las capas:
+
+   $$
+   \text{externa: } g(u) = u^4 \qquad \text{interna: } u(x) = 3x^2 - 1
+   $$
+
+3. Derivamos cada una:
+
+   $$
+   g'(u) = 4u^3, \qquad u'(x) = 6x
+   $$
+
+4. Multiplicamos, dejando la interna sin tocar dentro de $g'$:
+
+   $$
+   f'(x) = 4\left(3x^2 - 1\right)^3 \cdot 6x = 24x\left(3x^2 - 1\right)^3
+   $$
 
 **Resultado final:** $f'(x) = 24x(3x^2 - 1)^3$
